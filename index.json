@@ -6,6 +6,8 @@
       "id": "bicol-channel",
       "name": "Bicol Channel",
       "family": "nuts",
+      "file": "talkers/bicol-channel.json",
+      "notes": null,
       "hosts": [
         {
           "host": "bc.kelotz.net",
@@ -18,6 +20,8 @@
       "id": "brigandine",
       "name": "Brigandine",
       "family": "ewtoo",
+      "file": "talkers/brigandine.json",
+      "notes": "notes/brigandine.md",
       "hosts": [
         {
           "host": "brigandine.org",
@@ -30,6 +34,8 @@
       "id": "chatmud",
       "name": "ChatMUD",
       "family": null,
+      "file": "talkers/chatmud.json",
+      "notes": null,
       "hosts": [
         {
           "host": "chatmud.com",
@@ -42,6 +48,8 @@
       "id": "cotn",
       "name": "Children of the Night",
       "family": "nuts",
+      "file": "talkers/cotn.json",
+      "notes": "notes/cotn.md",
       "hosts": [
         {
           "host": "cotn.subnigra.com",
@@ -54,6 +62,8 @@
       "id": "crystal-palace",
       "name": "Crystal Palace",
       "family": null,
+      "file": "talkers/crystal-palace.json",
+      "notes": "notes/crystal-palace.md",
       "hosts": [
         {
           "host": "cptalker.com",
@@ -66,6 +76,8 @@
       "id": "cuban-bar",
       "name": "Cuban Bar",
       "family": "nuts",
+      "file": "talkers/cuban-bar.json",
+      "notes": "notes/cuban-bar.md",
       "hosts": [
         {
           "host": "cubanbar.hochstenbach.net",
@@ -78,6 +90,8 @@
       "id": "ds",
       "name": "Dark Shadows",
       "family": null,
+      "file": "talkers/ds.json",
+      "notes": "notes/ds.md",
       "hosts": [
         {
           "host": "ds.enyc.org.uk",
@@ -90,6 +104,8 @@
       "id": "ei",
       "name": "Emerald Isle",
       "family": null,
+      "file": "talkers/ei.json",
+      "notes": "notes/ei.md",
       "hosts": [
         {
           "host": "emisle.hostdango.com",
@@ -102,6 +118,8 @@
       "id": "eutsii",
       "name": "Enchantment Under The Sea",
       "family": null,
+      "file": "talkers/eutsii.json",
+      "notes": "notes/eutsii.md",
       "hosts": [
         {
           "host": "euts.org",
@@ -114,6 +132,8 @@
       "id": "foothills-web",
       "name": "Foothills (web)",
       "family": null,
+      "file": "talkers/foothills-web.json",
+      "notes": "notes/foothills-web.md",
       "hosts": [
         {
           "host": "foothills.chat",
@@ -126,6 +146,8 @@
       "id": "haven",
       "name": "Haven",
       "family": "ewtoo",
+      "file": "talkers/haven.json",
+      "notes": "notes/haven.md",
       "hosts": [
         {
           "host": "haven.enyc.org.uk",
@@ -138,6 +160,8 @@
       "id": "hot-mess",
       "name": "Hot Mess",
       "family": null,
+      "file": "talkers/hot-mess.json",
+      "notes": null,
       "hosts": [
         {
           "host": "hot-mess.net",
@@ -150,6 +174,8 @@
       "id": "isl",
       "name": "Island",
       "family": "ewtoo",
+      "file": "talkers/isl.json",
+      "notes": "notes/isl.md",
       "hosts": [
         {
           "host": "island.subnigra.com",
@@ -162,6 +188,8 @@
       "id": "republic",
       "name": "Republic",
       "family": null,
+      "file": "talkers/republic.json",
+      "notes": "notes/republic.md",
       "hosts": [
         {
           "host": "republic.snowplains.org",
@@ -174,6 +202,8 @@
       "id": "selva-virtual",
       "name": "Selva Virtual",
       "family": "nuts",
+      "file": "talkers/selva-virtual.json",
+      "notes": null,
       "hosts": [
         {
           "host": "portugal-virtual.org",
@@ -191,6 +221,8 @@
       "id": "sp",
       "name": "Snowplains",
       "family": "ewtoo",
+      "file": "talkers/sp.json",
+      "notes": "notes/sp.md",
       "hosts": [
         {
           "host": "snowplains.org",
@@ -203,6 +235,8 @@
       "id": "swix-chat",
       "name": "SWiX-Chat",
       "family": null,
+      "file": "talkers/swix-chat.json",
+      "notes": null,
       "hosts": [
         {
           "host": "swix.ch",
@@ -215,6 +249,8 @@
       "id": "the-bottomless-pit",
       "name": "The Bottomless Pit",
       "family": "ewtoo",
+      "file": "talkers/the-bottomless-pit.json",
+      "notes": "notes/the-bottomless-pit.md",
       "hosts": [
         {
           "host": "pit.enyc.org.uk",
@@ -227,6 +263,8 @@
       "id": "the-chatting-zone",
       "name": "The Chatting Zone",
       "family": null,
+      "file": "talkers/the-chatting-zone.json",
+      "notes": null,
       "hosts": [
         {
           "host": "thechattingzone.uk",
@@ -239,6 +277,8 @@
       "id": "the-dating-game",
       "name": "The Dating Game",
       "family": "nuts",
+      "file": "talkers/the-dating-game.json",
+      "notes": "notes/the-dating-game.md",
       "hosts": [
         {
           "host": "the-dating-game.net",
@@ -251,6 +291,8 @@
       "id": "the-gathering",
       "name": "The Gathering",
       "family": null,
+      "file": "talkers/the-gathering.json",
+      "notes": "notes/the-gathering.md",
       "hosts": [
         {
           "host": "gathering.org.uk",
@@ -263,6 +305,8 @@
       "id": "truefriends",
       "name": "TrueFriends",
       "family": "ewtoo",
+      "file": "talkers/truefriends.json",
+      "notes": null,
       "hosts": [
         {
           "host": "mr-chatterbox.allness.net",
@@ -280,6 +324,8 @@
       "id": "trump",
       "name": "FurryMUCK",
       "family": null,
+      "file": "talkers/trump.json",
+      "notes": null,
       "hosts": [
         {
           "host": "furrymuck.com",
@@ -292,6 +338,8 @@
       "id": "turf",
       "name": "Turf",
       "family": null,
+      "file": "talkers/turf.json",
+      "notes": null,
       "hosts": [
         {
           "host": "turf.org",
@@ -304,6 +352,8 @@
       "id": "twd",
       "name": "The World",
       "family": "ewtoo",
+      "file": "talkers/twd.json",
+      "notes": "notes/twd.md",
       "hosts": [
         {
           "host": "slack.nosuchluck.net",
@@ -316,6 +366,8 @@
       "id": "typo-town",
       "name": "Typo Town",
       "family": "nuts",
+      "file": "talkers/typo-town.json",
+      "notes": "notes/typo-town.md",
       "hosts": [
         {
           "host": "typotown.net",
@@ -328,6 +380,8 @@
       "id": "uber",
       "name": "Uberworld",
       "family": "ewtoo",
+      "file": "talkers/uber.json",
+      "notes": "notes/uber.md",
       "hosts": [
         {
           "host": "uberworld.org",
@@ -345,6 +399,8 @@
       "id": "wank",
       "name": "FurToonia",
       "family": "tinymud",
+      "file": "talkers/wank.json",
+      "notes": "notes/wank.md",
       "hosts": [
         {
           "host": "ft.furtoonia.net",
@@ -357,6 +413,8 @@
       "id": "waste",
       "name": "Cultural Wasteland",
       "family": null,
+      "file": "talkers/waste.json",
+      "notes": null,
       "hosts": [
         {
           "host": "culturalwasteland.tv",
@@ -369,6 +427,8 @@
       "id": "winter-s-edge",
       "name": "Winter's Edge",
       "family": null,
+      "file": "talkers/winter-s-edge.json",
+      "notes": null,
       "hosts": [
         {
           "host": "winter.mushpark.com",
@@ -381,6 +441,8 @@
       "id": "zp",
       "name": "zmc-place",
       "family": "ewtoo",
+      "file": "talkers/zp.json",
+      "notes": null,
       "hosts": [
         {
           "host": "zmc-place.enyc.org.uk",

@@ -1,1 +1,0 @@
-Admins: Chaz, FanCan, Michelle

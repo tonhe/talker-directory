@@ -1,1 +1,0 @@
-Admins: Cerberus, Grorin, Sententia

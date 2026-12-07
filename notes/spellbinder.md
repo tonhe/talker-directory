@@ -1,1 +1,0 @@
-Admins: Oracle, Mickey, Delilah

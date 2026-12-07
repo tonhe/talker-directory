@@ -1,2 +1,0 @@
-Admins: Kesey
-Coders: Kesey

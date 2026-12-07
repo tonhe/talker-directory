@@ -1,1 +1,0 @@
-Admins: Gabby, Hercules, Xena

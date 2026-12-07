@@ -1,1 +1,0 @@
-The first NUTS talker.

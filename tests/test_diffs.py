@@ -34,13 +34,17 @@ class DiffTest(unittest.TestCase):
         # Unchanged files are not rewritten either, so their times stay.
         self.assertEqual({p: os.stat(self.tb.path(p)).st_mtime_ns for p in before}, mtimes)
 
-    def test_host_going_down_touches_only_its_talker(self):
+    def test_talker_going_down_loses_its_files(self):
         before = self.tb.snapshot()
         active = fixture("active.json")
         active["talkers"] = [a for a in active["talkers"] if a["name"] != "Bar"]
         self.assertTrue(self.tb.run(active=active))
-        self.assertEqual(changed(before, self.tb.snapshot()), {
+        after = self.tb.snapshot()
+        self.assertNotIn(os.path.join("talkers", "bar.json"), after)
+        self.assertNotIn(os.path.join("notes", "bar.md"), after)
+        self.assertEqual(changed(before, after), {
             os.path.join("talkers", "bar.json"),
+            os.path.join("notes", "bar.md"),
             "index.json",
             os.path.join("data", "source", "sha256.json"),
         })

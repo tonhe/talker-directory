@@ -26,10 +26,9 @@ class Index(unittest.TestCase):
         for entry in self.index["talkers"]:
             self.assertEqual(list(entry), ["id", "name", "family", "hosts"])
 
-    def test_sorted_all_unmerged(self):
+    def test_sorted_online_unmerged(self):
         ids = [e["id"] for e in self.index["talkers"]]
-        self.assertEqual(ids, ["bar", "blocked-one", "castle", "castle-two", "foo", "no-port",
-                               "shared-a", "shared-b", "shell-talker"])
+        self.assertEqual(ids, ["bar", "foo", "shared-a", "shared-b"])
 
     def test_only_up_hosts(self):
         up = {(e["id"], h["host"], h["port"]) for e in self.index["talkers"] for h in e["hosts"]}

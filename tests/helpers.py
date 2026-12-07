@@ -26,6 +26,19 @@ def load_json(path):
         return json.load(f)
 
 
+def all_up(talkers=None):
+    """The fixture feed plus every host of every visible talker, so all are online.
+    talkers defaults to the fixture archive."""
+    active = fixture("active.json")
+    for t in (talkers or fixture("talkers.json"))["talkers"]:
+        if t.get("hide"):
+            continue
+        for h in t.get("hosts", []):
+            active["talkers"].append({"name": t["name"], "hostname": h["hostname"],
+                                      "port": h.get("port")})
+    return active
+
+
 class TempBuild:
     """A throwaway output directory with its own merges file."""
 

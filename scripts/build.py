@@ -421,21 +421,43 @@ def build(talkers_doc, active_doc, out_dir, families_path=None, merges_path=None
                         for h in old.get("hosts", [])]
         records[tid] = old
 
+    # Only talkers the feed saw up are published. An offline talker keeps its id in the
+    # registry and its host history in state, so its file returns unchanged when it does.
+    online = {tid for tid, r in records.items() if any(h["status"] == "up" for h in r["hosts"])}
+
     index = {"schemaVersion": SCHEMA_VERSION, "updated": checked, "talkers": [
         {"id": tid, "name": r["name"], "family": r["codebase"]["family"],
          "hosts": [{"host": h["host"], "port": h["port"], "lastUp": h["lastUp"]}
                    for h in r["hosts"] if h["status"] == "up"]}
-        for tid, r in sorted(records.items()) if r["mergedInto"] is None]}
+        for tid, r in sorted(records.items()) if tid in online and r["mergedInto"] is None]}
 
-    outputs = {os.path.join("talkers", tid + ".json"): dump(r) for tid, r in records.items()}
-    outputs.update({os.path.join("notes", tid + ".md"): text for tid, text in notes.items()})
+    outputs = {os.path.join("talkers", tid + ".json"): dump(records[tid]) for tid in online}
+    outputs.update({os.path.join("notes", tid + ".md"): text
+                    for tid, text in notes.items() if tid in online})
     outputs["index.json"] = dump(index)
     outputs[os.path.join("data", "ids.json")] = dump(registry, sort_keys=True)
     outputs[os.path.join("data", "state.json")] = dump(state, sort_keys=True)
     outputs[os.path.join("data", "source", "sha256.json")] = dump(sums, sort_keys=True)
     for rel in sorted(outputs):
         write_if_changed(os.path.join(out_dir, rel), outputs[rel])
+    remove_stale(out_dir, outputs)
     return True
+
+
+def remove_stale(out_dir, outputs):
+    """@brief Delete talker and note files this build did not write, such as an offline talker's.
+    @param out_dir the repository root (or a test directory)
+    @param outputs the relative paths this build wrote, mapped to their text
+    @return nothing. Only talkers/*.json and notes/*.md are touched, never other files there."""
+    for sub, suffix in (("talkers", ".json"), ("notes", ".md")):
+        folder = os.path.join(out_dir, sub)
+        if not os.path.isdir(folder):
+            continue
+        for name in sorted(os.listdir(folder)):
+            rel = os.path.join(sub, name)
+            path = os.path.join(folder, name)
+            if name.endswith(suffix) and rel not in outputs and os.path.isfile(path):
+                os.remove(path)
 
 
 def main(argv=None):

@@ -1,8 +1,6 @@
 name: daily
 
 on:
-  schedule:
-    - cron: "30 4 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -54,7 +52,7 @@ jobs:
 
       - name: Assemble site
         run: |
-          mkdir -p _site
+          mkdir -p _site talkers notes
           cp site/index.html index.json _site/
           cp -r talkers notes schema _site/
           touch _site/.nojekyll

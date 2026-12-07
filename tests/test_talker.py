@@ -1,11 +1,12 @@
 import os
 import unittest
 
-from helpers import TempBuild, check_schema, schema
+from helpers import TempBuild, all_up, check_schema, schema
 
 ORDER = ["id", "name", "formerNames", "mergedInto", "codebase", "description",
          "website", "opened", "closed", "hosts"]
-EXPECTED_IDS = ["bar", "blocked-one", "castle", "castle-two", "foo", "no-port",
+# Every visible talker is online in all_up() except Blocked One, whose only host is blocked.
+EXPECTED_IDS = ["bar", "castle", "castle-two", "foo", "no-port",
                 "shared-a", "shared-b", "shell-talker"]
 
 
@@ -13,7 +14,7 @@ class Talker(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.t = TempBuild()
-        cls.t.run()
+        cls.t.run(active=all_up())
 
     @classmethod
     def tearDownClass(cls):

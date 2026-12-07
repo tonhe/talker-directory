@@ -1,6 +1,7 @@
+import os
 import unittest
 
-from helpers import TempBuild
+from helpers import TempBuild, all_up, load_json
 
 T = "2026-12-07T03:00:00.000Z"
 D = "2026-12-07"
@@ -42,14 +43,25 @@ class Hosts(unittest.TestCase):
     def test_feed_match_case_and_string_port(self):
         self.assertEqual(self.hosts("bar"), [up("bar.example", 7000)])
 
-    def test_blocked_is_unknown(self):
-        self.assertEqual(self.hosts("blocked-one"), [unknown("blocked.example", 6000)])
+    def test_blocked_is_never_up(self):
+        t = TempBuild()
+        try:
+            t.run(active=all_up())
+            self.assertFalse(os.path.exists(t.path("talkers", "blocked-one.json")))
+            state = load_json(t.path("data", "state.json"))
+            self.assertEqual(state["blocked.example:6000"], {"firstSeen": D, "lastUp": None})
+        finally:
+            t.cleanup()
 
-    def test_no_port(self):
-        self.assertEqual(self.hosts("no-port"), [unknown("noport.example", None)])
-
-    def test_talker_level_ssh(self):
-        self.assertEqual(self.hosts("shell-talker"), [unknown("shell.example", 22, protocols=["ssh"])])
+    def test_no_port_and_talker_level_ssh(self):
+        t = TempBuild()
+        try:
+            t.run(active=all_up())
+            self.assertEqual(t.talker("no-port")["hosts"], [up("noport.example", None)])
+            self.assertEqual(t.talker("shell-talker")["hosts"],
+                             [up("shell.example", 22, protocols=["ssh"])])
+        finally:
+            t.cleanup()
 
     def test_shared_host_both_up(self):
         self.assertEqual(self.hosts("shared-a"), [up("shared.example", 8000)])
@@ -61,9 +73,11 @@ class Hosts(unittest.TestCase):
         talkers["talkers"] = [{"name": "Two", "ssl": True, "hosts": [
             {"hostname": "b.example", "port": 2}, {"hostname": "a.example", "port": None},
             {"hostname": "A.example"}, {"hostname": "a.example", "port": 1}]}]
+        active = fixture("active.json")
+        active["talkers"].append({"name": "Two", "hostname": "b.example", "port": 2})
         t = TempBuild()
         try:
-            t.run(talkers=talkers)
+            t.run(talkers=talkers, active=active)
             hosts = t.talker("two")["hosts"]
             self.assertEqual([(h["host"], h["port"]) for h in hosts],
                              [("a.example", None), ("a.example", 1), ("b.example", 2)])
@@ -72,7 +86,6 @@ class Hosts(unittest.TestCase):
             t.cleanup()
 
     def test_state(self):
-        from helpers import load_json
         state = load_json(self.t.path("data", "state.json"))
         self.assertEqual(state["foo.example:4000"], {"firstSeen": D, "lastUp": T})
         self.assertEqual(state["noport.example:"], {"firstSeen": D, "lastUp": None})

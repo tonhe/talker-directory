@@ -11,12 +11,14 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "name", "family", "hosts"],
+        "required": ["id", "name", "family", "file", "notes", "hosts"],
         "additionalProperties": false,
         "properties": {
           "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
           "name": {"type": "string"},
           "family": {"type": ["string", "null"]},
+          "file": {"type": "string", "pattern": "^talkers/[a-z0-9][a-z0-9-]*\\.json$"},
+          "notes": {"type": ["string", "null"], "pattern": "^notes/[a-z0-9][a-z0-9-]*\\.md$"},
           "hosts": {
             "type": "array",
             "items": {

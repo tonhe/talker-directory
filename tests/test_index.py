@@ -24,7 +24,7 @@ class Index(unittest.TestCase):
         self.assertEqual(self.index["schemaVersion"], 1)
         self.assertEqual(self.index["updated"], T)
         for entry in self.index["talkers"]:
-            self.assertEqual(list(entry), ["id", "name", "family", "hosts"])
+            self.assertEqual(list(entry), ["id", "name", "family", "file", "notes", "hosts"])
 
     def test_sorted_online_unmerged(self):
         ids = [e["id"] for e in self.index["talkers"]]
@@ -37,7 +37,23 @@ class Index(unittest.TestCase):
                               ("shared-b", "shared.example", 8000)})
         foo = next(e for e in self.index["talkers"] if e["id"] == "foo")
         self.assertEqual(foo, {"id": "foo", "name": "Foo Talker", "family": "ewtoo",
+                               "file": "talkers/foo.json", "notes": foo["notes"],
                                "hosts": [{"host": "foo.example", "port": 4000, "lastUp": T}]})
+
+    def test_paths_point_at_published_files(self):
+        import os
+        with_notes = 0
+        for e in self.index["talkers"]:
+            self.assertEqual(e["file"], "talkers/%s.json" % e["id"])
+            self.assertTrue(os.path.isfile(self.t.path(e["file"])))
+            notes = self.t.path("notes", e["id"] + ".md")
+            if os.path.isfile(notes):
+                with_notes += 1
+                self.assertEqual(e["notes"], "notes/%s.md" % e["id"])
+            else:
+                self.assertIsNone(e["notes"])
+        # Control: the fixtures must exercise both branches.
+        self.assertTrue(0 < with_notes < len(self.index["talkers"]))
 
     def test_merged_left_out(self):
         t = TempBuild()

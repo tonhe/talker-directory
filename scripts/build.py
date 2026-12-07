@@ -427,6 +427,8 @@ def build(talkers_doc, active_doc, out_dir, families_path=None, merges_path=None
 
     index = {"schemaVersion": SCHEMA_VERSION, "updated": checked, "talkers": [
         {"id": tid, "name": r["name"], "family": r["codebase"]["family"],
+         "file": "talkers/%s.json" % tid,
+         "notes": "notes/%s.md" % tid if tid in notes else None,
          "hosts": [{"host": h["host"], "port": h["port"], "lastUp": h["lastUp"]}
                    for h in r["hosts"] if h["status"] == "up"]}
         for tid, r in sorted(records.items()) if tid in online and r["mergedInto"] is None]}

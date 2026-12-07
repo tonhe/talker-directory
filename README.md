@@ -15,12 +15,14 @@ This job sends no traffic to any talker. A host's status comes from the feed onl
 
 | Path | What it holds |
 |---|---|
-| `index.json` | Every talker online now and not merged into another, with its family and the hosts the feed saw up |
+| `index.json` | Every talker online now and not merged into another, with its family, the paths of its files and the hosts the feed saw up |
 | `talkers/<id>.json` | One file per online talker: names, codebase, years, website and every known host |
 | `notes/<id>.md` | The archive's notes, admins and coders for an online talker, when it has any |
 | `schema/` | JSON Schemas for `index.json` and the talker files |
 | `data/ids.json` | The id registry |
 | `data/merges.json` | Talkers merged into another, kept by hand |
+
+Each `index.json` entry gives `file`, the path of its talker file, and `notes`, the path of its notes or `null`. Both are relative to `index.json`.
 
 `index.json` starts with `schemaVersion`, and the version goes up only when its shape changes in a way that breaks readers.
 

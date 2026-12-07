@@ -1,0 +1,40 @@
+{
+  "id": "the-vineyard",
+  "name": "The Vineyard",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "207.89.0.40.",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "thevineyard.org",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "vineyard.igc.net",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

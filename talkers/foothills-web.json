@@ -1,0 +1,28 @@
+{
+  "id": "foothills-web",
+  "name": "Foothills (web)",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "The classic internet talker, reborn for the modern web.\nThis is a throwback to the text-based social communities of the early internet — real-time chat rooms, lasting friendships, and a command line where anyone could belong.",
+  "website": "https://foothills.chat/",
+  "opened": 2026,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "foothills.chat",
+      "port": 443,
+      "protocols": [
+        "tls",
+        "web"
+      ],
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

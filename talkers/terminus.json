@@ -1,0 +1,24 @@
+{
+  "id": "terminus",
+  "name": "Terminus",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "Good staff, great residents, excellent code, basically we're fantastic!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "amber.org.uk",
+      "port": 6556,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

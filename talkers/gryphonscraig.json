@@ -1,0 +1,24 @@
+{
+  "id": "gryphonscraig",
+  "name": "Gryphonscraig",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "Gryphonscraig is a NUTS-based talker set in a medieval town where people are free to explore their inner, and often outward, desires to live a D/s lifestyle. Many of the people visiting and inhabiting the town of Gryphonscraig, its governing castle and surrounding woods are doing just that: living the life of a Dominant Citizen or a submissive servant, or simply living the life of a courtesan, neither Dominant nor submissive.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "lynsey.df.lth.se",
+      "port": 4000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

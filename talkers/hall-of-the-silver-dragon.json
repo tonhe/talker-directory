@@ -1,0 +1,34 @@
+{
+  "id": "hall-of-the-silver-dragon",
+  "name": "Hall of the Silver Dragon",
+  "formerNames": [
+    "The Silver Dragon"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "realms",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": 1997,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dragon.palni.edu",
+      "port": 9889,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "dragon.talkernet.net",
+      "port": 9889,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

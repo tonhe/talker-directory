@@ -1,0 +1,24 @@
+{
+  "id": "paradise-lost",
+  "name": "Paradise Lost",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "deneb.infinet.com",
+      "port": 6777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

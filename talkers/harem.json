@@ -1,0 +1,24 @@
+{
+  "id": "harem",
+  "name": "Harem",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Harem is a talker for adults 18 and over. Harem is a mature atmosphere, dedicated to alternitive life-styles, role-play and interacting with others.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 6200,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

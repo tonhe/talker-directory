@@ -1,0 +1,40 @@
+{
+  "id": "cats-cradle",
+  "name": "Cat's Cradle",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "cats.megalinx.net",
+      "port": 4444,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "phoenix.lsds.com",
+      "port": 9876,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "user1.megalinx.net",
+      "port": 4444,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "house-of-ska",
+  "name": "House of Ska",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "camelot.wwi.net",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

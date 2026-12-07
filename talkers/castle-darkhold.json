@@ -1,0 +1,34 @@
+{
+  "id": "castle-darkhold",
+  "name": "Castle DarkHold",
+  "formerNames": [
+    "DarkHold"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "spodbox.ehche.ac.uk",
+      "port": 1995,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "spodbox.linux.org.uk",
+      "port": 1995,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

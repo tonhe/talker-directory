@@ -1,0 +1,35 @@
+{
+  "id": "the-downtown",
+  "name": "The Downtown",
+  "formerNames": [
+    "Down Town",
+    "DownTown"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "downtown.notnet.co.uk",
+      "port": 5051,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 8500,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

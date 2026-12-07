@@ -1,0 +1,32 @@
+{
+  "id": "excalibur",
+  "name": "Excalibur",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "Brilliant pgplus talker, based on Excalibur",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "ads.vl.ro",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "amber.org.uk",
+      "port": 3333,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

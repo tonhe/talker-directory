@@ -1,0 +1,24 @@
+{
+  "id": "unicorn-haven",
+  "name": "Unicorn Haven",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "bigmouth.hot1.net",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

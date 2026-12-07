@@ -1,0 +1,24 @@
+{
+  "id": "jutukas-nimetu",
+  "name": "Jutukas Nimetu",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "sneezy.net.ut.ee",
+      "port": 4002,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

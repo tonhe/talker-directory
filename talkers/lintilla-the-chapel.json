@@ -1,0 +1,24 @@
+{
+  "id": "lintilla-the-chapel",
+  "name": "Lintilla The Chapel",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "lintilla.df.lth.se",
+      "port": 5005,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

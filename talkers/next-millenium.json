@@ -1,0 +1,24 @@
+{
+  "id": "next-millenium",
+  "name": "Next Millenium",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talkers.skl.com",
+      "port": 2544,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

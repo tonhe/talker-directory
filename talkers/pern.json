@@ -1,0 +1,32 @@
+{
+  "id": "pern",
+  "name": "Pern",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "joot",
+    "family": null
+  },
+  "description": "Pern is a chat server modeled after the world created by Anne McCaffrey in her series The DragonRiders of Pern. It's a friendly place dedicated to chatting and meeting people the world over.\nYou'll find a lot of friendly people there. Pern is hosted by Cubby and Thangalin. Our coders are Dave Xavier and Ken Savage and the site is courtesy of MadPoet and the Loopers. Special thanks to Bono in developing programs for user utilites on the OOT code and for the Pern maps. You will also find a friendly and helpful team of wizards. We pride ourselves on our friendly and diverse user base.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "pern.dhs.org",
+      "port": 1234,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "sidhe.wonderd.com",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

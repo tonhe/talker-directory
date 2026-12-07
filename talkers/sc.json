@@ -1,0 +1,40 @@
+{
+  "id": "sc",
+  "name": "Scarlet Citadel",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "A friendly place to chitchat.\nScarlet is a medieval themed talker that has been running for around 8 years now.\nThe chat comes from our wide and ever growing user base. Scarlet has over 100 users, from different backgrounds and countries. Everyone is welcome to join in, which makes the topic of conversation diverse and always interesting.\nScarlet has lots of fun features including, Objects, Socials, Internal/External emails, Ranks and privs and bots.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "amber.org.uk",
+      "port": 2000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "scarlet-citadel.co.uk",
+      "port": 2000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "scarlet.eu.org",
+      "port": 2000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

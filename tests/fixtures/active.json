@@ -1,0 +1,11 @@
+{
+  "dateChecked": "2026-12-07T03:00:00.000Z",
+  "talkers": [
+    {"name": "Foo", "hostname": "foo.example", "port": 4000, "isConnectable": true, "codebase": "pgplus", "detailsUpdated": "2026-01-01"},
+    {"name": "Bar", "hostname": "BAR.example", "port": "7000", "isConnectable": true},
+    {"name": "Blocked", "hostname": "blocked.example", "port": 6000, "isConnectable": true},
+    {"name": "Shared", "hostname": "shared.example", "port": 8000, "isConnectable": true},
+    {"name": "Hidden", "hostname": "hidden.example", "port": 9000, "isConnectable": true},
+    {"name": "Stranger", "hostname": "nowhere.example", "port": 1111, "isConnectable": true}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "bicol-channel",
+  "name": "Bicol Channel",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "bc.kelotz.net",
+      "port": 2018,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

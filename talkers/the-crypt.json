@@ -1,0 +1,40 @@
+{
+  "id": "the-crypt",
+  "name": "The Crypt",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "crypt",
+    "family": null
+  },
+  "description": "The Crypt is a multiuser talker, with a gothic theme.\nIt is mainly used by students at UK universities but also has users from the USA, Russia, Sweden, Norway amongst others.",
+  "website": null,
+  "opened": 1994,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "amber.org.uk",
+      "port": 6660,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "churchnet2.uscm.ac.uk",
+      "port": 6660,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "mamaclaus.opup.org",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

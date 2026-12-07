@@ -1,0 +1,24 @@
+{
+  "id": "the-urge",
+  "name": "The Urge",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "moenuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 4567,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "hysteria",
+  "name": "Hysteria",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": 1998,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "hysteria.sk",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

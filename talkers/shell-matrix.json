@@ -1,0 +1,40 @@
+{
+  "id": "shell-matrix",
+  "name": "Shell Matrix",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "Shell-Matrix Talker is designed for a chatter of all ages and all sexual orientation, who are looking for a different kind of chat room.\nThe talker's theme is based on both magic and cybertechnology; it's a world within a world, and it keeps on expanding. In this system you can be a normal person who conforms to everything or you can be a warrior whose combat skills make him the ultimate warrior or perhaps a magician, possessing magical energies that once blanketed the world of long ago.\nMake your mark and become a legend.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "chat.shell-matrix.com",
+      "port": 2223,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "shellmatrix.ovh",
+      "port": 2223,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "sm.kelotz.net",
+      "port": 2223,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

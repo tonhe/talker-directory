@@ -1,0 +1,24 @@
+{
+  "id": "gateway-st-louis-at-night",
+  "name": "Gateway: St Louis at Night",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "gateway.talker.com",
+      "port": 8770,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

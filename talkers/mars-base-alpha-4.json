@@ -1,0 +1,43 @@
+{
+  "id": "mars-base-alpha-4",
+  "name": "Mars Base Alpha 4",
+  "formerNames": [
+    "Alpha 4",
+    "MBA4"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "alpha4.com",
+      "port": 3214,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "jumper.mcc.ac.uk",
+      "port": 3214,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "mba4.org",
+      "port": 3214,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "fantasia-buccaneers",
+  "name": "Fantasia Buccaneers",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Bold & Daring!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "fantasia.galaxynet.com",
+      "port": 4030,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "lintilla.df.lth.se",
+      "port": 4030,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

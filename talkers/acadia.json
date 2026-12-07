@@ -1,0 +1,24 @@
+{
+  "id": "acadia",
+  "name": "Acadia",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "Acadia is a NUTS based talker with modifications being done by Jeff. The main theme of Acadia is that of a small community making it a very friendly place to have a chat.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "zeek.murlin.com",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

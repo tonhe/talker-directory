@@ -1,0 +1,24 @@
+{
+  "id": "talk-of-the-town",
+  "name": "Talk of the Town",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": 2015,
+  "hosts": [
+    {
+      "host": "tott.enyc.org.uk",
+      "port": 8688,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

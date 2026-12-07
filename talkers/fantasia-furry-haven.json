@@ -1,0 +1,24 @@
+{
+  "id": "fantasia-furry-haven",
+  "name": "Fantasia Furry Haven",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "You find yourself in the center of a large, lush valley...looking out over a peaceful lake. A clear, cold mountain stream flows into the lake from the east. On all sides of the valley are virgin forests with trails leading into and through them. Snow-capped mountains are visible in the distance, beyond the forest. The scent of wild-flowers floats on the soft breezes. Friendship and harmony reign here, as all creatures of the land gather to converse or play. Enter and be at peace...for all are welcomed here...",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "fantasia.galaxynet.com",
+      "port": 9000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

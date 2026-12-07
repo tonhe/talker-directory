@@ -1,0 +1,40 @@
+{
+  "id": "way-of-the-force",
+  "name": "Way of the Force",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "interport.net",
+      "port": 4000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talkernet.net",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "vega",
+  "name": "Vega$",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "plplus",
+    "family": "ewtoo"
+  },
+  "description": "The most friendly talker out there, everyone is welcome. Join us to have fun, chat, play games, and just be.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "vegas.cep.net",
+      "port": 7979,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

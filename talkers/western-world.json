@@ -1,0 +1,24 @@
+{
+  "id": "western-world",
+  "name": "Western World",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pg96",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "western.mytalker.org",
+      "port": 2010,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

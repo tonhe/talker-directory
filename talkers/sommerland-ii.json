@@ -1,0 +1,24 @@
+{
+  "id": "sommerland-ii",
+  "name": "Sommerland II",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": "Sommerland is a talker open to anyone who has an open mind and isn't oppressed by people of different sexual orientations. This is not a sex talker, but rather a place for people to relax, have fun, and discuss issues in a themepark setting.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 5555,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

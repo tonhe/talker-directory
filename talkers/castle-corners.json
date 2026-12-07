@@ -1,0 +1,24 @@
+{
+  "id": "castle-corners",
+  "name": "Castle Corners",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "crypt",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 6789,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

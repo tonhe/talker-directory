@@ -1,0 +1,24 @@
+{
+  "id": "bare-necessities",
+  "name": "Bare Necessities",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "In a cyberspace world that has been corrupted by net.sexers and idlers.. We introduce a revolutional talker. Bare Necessities, is just that.\nBack to the basics What made talkers so popular?. A place where people from all over the world could come togather to chat in a \"real time\" enviroment. It almost seems primative in this cyberspace of socials, colours and games. Why re-invent the wheel?.\nOur users are actively chatting in the main room. Come on in and dare to be different.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "subnigra.com",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

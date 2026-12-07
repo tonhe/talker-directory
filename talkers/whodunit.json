@@ -1,0 +1,24 @@
+{
+  "id": "whodunit",
+  "name": "WhoDunIt",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "talkeros",
+    "family": "nuts"
+  },
+  "description": "WhoDunIt. A talker with a twist. Come solve the mystery of Who Dun It (the murder), what room, and with what weapon. If this is not your cup of tea, please come and enjoy the chat and all the neat features in this new talker.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 4260,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "law-and-order",
+  "name": "Law And Order",
+  "formerNames": [
+    "Law&Order"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "eeek.org.uk",
+      "port": 3000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

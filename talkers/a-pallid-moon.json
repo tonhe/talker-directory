@@ -1,0 +1,26 @@
+{
+  "id": "a-pallid-moon",
+  "name": "A Pallid Moon",
+  "formerNames": [
+    "A Pallid Moonlight"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "tangent.dune.net",
+      "port": 8352,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

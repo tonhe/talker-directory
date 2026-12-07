@@ -1,0 +1,32 @@
+{
+  "id": "tasmania",
+  "name": "Tasmania",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": 1999,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "draconic.fyremoon.net",
+      "port": 2424,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "ncoharmuta.com",
+      "port": 2424,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

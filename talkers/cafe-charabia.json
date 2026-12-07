@@ -1,0 +1,24 @@
+{
+  "id": "cafe-charabia",
+  "name": "Cafe Charabia",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "iforms",
+    "family": "iforms"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "frodo.inxpress.co.uk",
+      "port": 3000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

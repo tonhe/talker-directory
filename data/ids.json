@@ -1,0 +1,6666 @@
+{
+  "14ad": {
+    "hosts": [
+      "ad14.megalinx.net:3003",
+      "clark.net:5057"
+    ],
+    "name": "14AD - The Roman World"
+  },
+  "36-chambers": {
+    "hosts": [
+      "valinor.rivendel.com:4000"
+    ],
+    "name": "36 Chambers"
+  },
+  "50-miles-underground": {
+    "hosts": [
+      "50miles.thegeek.net:5050"
+    ],
+    "name": "50 Miles Underground"
+  },
+  "a-good-buzz": {
+    "hosts": [
+      "houdka.chem.ucla.edu:5555"
+    ],
+    "name": "A Good Buzz"
+  },
+  "a-pallid-moon": {
+    "hosts": [
+      "tangent.dune.net:8352"
+    ],
+    "name": "A Pallid Moon"
+  },
+  "abbey-road": {
+    "hosts": [
+      "talker.com:2500",
+      "talker.com:2502"
+    ],
+    "name": "Abbey Road"
+  },
+  "aberration": {
+    "hosts": [
+      "dune.net:2345"
+    ],
+    "name": "Aberration"
+  },
+  "above-the-clouds": {
+    "hosts": [
+      "talker.com:2707"
+    ],
+    "name": "Above The Clouds"
+  },
+  "absolute": {
+    "hosts": [
+      "question.ml.org:8000"
+    ],
+    "name": "Absolute"
+  },
+  "acadia": {
+    "hosts": [
+      "zeek.murlin.com:5000"
+    ],
+    "name": "Acadia"
+  },
+  "acme-looniversity": {
+    "hosts": [
+      "207.211.60.224:5500"
+    ],
+    "name": "Acme Looniversity"
+  },
+  "addicted": {
+    "hosts": [
+      "addicted.notbbc.co.uk:4444",
+      "mudhole.spodnet.uk.com:4444",
+      "sun1.gwent.ac.uk:6666"
+    ],
+    "name": "Addicted"
+  },
+  "addictive": {
+    "hosts": [
+      "lod.com:9090"
+    ],
+    "name": "Addictive"
+  },
+  "aetheria": {
+    "hosts": [
+      "emc2.caltech.edu:9390"
+    ],
+    "name": "Aetheria"
+  },
+  "afmp": {
+    "hosts": [
+      "204.248.169.7:3003"
+    ],
+    "name": "AFMP"
+  },
+  "afterdark": {
+    "hosts": [
+      "afterdark.dragonfire.cx:8000",
+      "emisle.com:8000"
+    ],
+    "name": "AfterDARK"
+  },
+  "afterdeath": {
+    "hosts": [
+      "talker.com:5678"
+    ],
+    "name": "AfterDEATH"
+  },
+  "airshow": {
+    "hosts": [
+      "myanmar.dynip.com:9213"
+    ],
+    "name": "Airshow"
+  },
+  "alcatraz": {
+    "hosts": [
+      "talkers.skl.com:7777"
+    ],
+    "name": "Alcatraz"
+  },
+  "alexandria": {
+    "hosts": [
+      "alexandria.betterbox.net:9999"
+    ],
+    "name": "Alexandria: of the Flesh and Spirit"
+  },
+  "alice-s-looking-glass": {
+    "hosts": [
+      "alg.dune.net:4405",
+      "dune.net:4405",
+      "talker.com:4405",
+      "talker.net:4405"
+    ],
+    "name": "Alice's Looking Glass"
+  },
+  "alien-nation": {
+    "hosts": [
+      "tb.dynip.com:7070"
+    ],
+    "name": "Alien Nation"
+  },
+  "allisonia": {
+    "hosts": [
+      "darkfantastic.net:3030"
+    ],
+    "name": "Allisonia"
+  },
+  "alpha-chat": {
+    "hosts": [
+      "alphalink.com.au:7000"
+    ],
+    "name": "Alpha Chat"
+  },
+  "alpha-house": {
+    "hosts": [
+      "talker.com:8040"
+    ],
+    "name": "Alpha House"
+  },
+  "altered-beasts": {
+    "hosts": [
+      "ab.spod.org:6000"
+    ],
+    "name": "AlTeReD BeAsTs"
+  },
+  "amazon": {
+    "hosts": [
+      "snafu.net.au:5555"
+    ],
+    "name": "Amazon"
+  },
+  "america": {
+    "hosts": [
+      "thereeses.net:4040"
+    ],
+    "name": "America"
+  },
+  "american-romance": {
+    "hosts": [
+      "talker.com:4305"
+    ],
+    "name": "American Romance"
+  },
+  "amiga-forever": {
+    "hosts": [
+      "amber.org.uk:1200"
+    ],
+    "name": "Amiga Forever"
+  },
+  "amnesia-house": {
+    "hosts": [
+      "ah.cannock.ac.uk:2222",
+      "ah.talkers.org:2222",
+      "amnesiahouse.org:2222",
+      "mytalker.org:2222",
+      "trollied.org:2222"
+    ],
+    "name": "Amnesia House"
+  },
+  "anarchy": {
+    "hosts": [
+      "deemon.kuusalu.edu.ee:7000"
+    ],
+    "name": "Anarchy"
+  },
+  "ancient-realms": {
+    "hosts": [],
+    "name": "Ancient Realms"
+  },
+  "ancient-worlds": {
+    "hosts": [
+      "talker.com:4113"
+    ],
+    "name": "Ancient Worlds"
+  },
+  "animal-house": {
+    "hosts": [
+      "animal.megalinx.net:3456",
+      "spotted.alfred.edu:3456",
+      "talker.com:3456"
+    ],
+    "name": "Animal House"
+  },
+  "ansalon": {
+    "hosts": [
+      "pi.dune.net:7679"
+    ],
+    "name": "Ansalon"
+  },
+  "anukka": {
+    "hosts": [
+      "tcz.anglianet.co.uk:8342"
+    ],
+    "name": "Anukka"
+  },
+  "aotearoa": {
+    "hosts": [
+      "ncohafmuta.com:4444"
+    ],
+    "name": "Aotearoa"
+  },
+  "aphrodite": {
+    "hosts": [
+      "ncohafmuta.com:1978"
+    ],
+    "name": "ApHrOdItE"
+  },
+  "appeal-s-chat-rooms": {
+    "hosts": [
+      "dark.x.dtu.dk:"
+    ],
+    "name": "Appeal's chat rooms"
+  },
+  "area-51": {
+    "hosts": [
+      "darktalker.org:6000"
+    ],
+    "name": "Area 51"
+  },
+  "argoed": {
+    "hosts": [
+      "argoed.ilserv.com:3000",
+      "zippy.spods.dcs.kcl.ac.uk:3000"
+    ],
+    "name": "Argoed"
+  },
+  "astral-planes": {
+    "hosts": [
+      "215.233.242.2:2323",
+      "madrory.com:4444"
+    ],
+    "name": "Astral Planes"
+  },
+  "asylum": {
+    "hosts": [
+      "asylum.ewtoo.org:4242",
+      "premis.lod.com:4242",
+      "shore3.intercom.net:4242"
+    ],
+    "name": "Asylum"
+  },
+  "ateam": {
+    "hosts": [
+      "amber.org.uk:1972",
+      "ateam.darksilence.net:1972"
+    ],
+    "name": "The A-Team"
+  },
+  "atlantis": {
+    "hosts": [
+      "atlantis.sk:7000"
+    ],
+    "name": "Atlantis (SK)"
+  },
+  "atlantis-ii": {
+    "hosts": [
+      "acad.stewards.edu:4040",
+      "atlantis.midsouth.net:3030",
+      "atlantis.sysnet.net:4040"
+    ],
+    "name": "Atlantis II"
+  },
+  "atlantis-org": {
+    "hosts": [
+      "atlantis.org.uk:5050",
+      "atlantis.talkers.uk.com:5050",
+      "mopemansions.org:5050",
+      "yuss.org:5050"
+    ],
+    "name": "Atlantis"
+  },
+  "atomic-gardens": {
+    "hosts": [
+      "morgon.dyndns.org:"
+    ],
+    "name": "Atomic Gardens"
+  },
+  "attitude": {
+    "hosts": [
+      "ewtoo.org:4000"
+    ],
+    "name": "Attitude"
+  },
+  "aurora": {
+    "hosts": [
+      "wisdom.psinet.net.au:2010"
+    ],
+    "name": "Aurora"
+  },
+  "austin-chat": {
+    "hosts": [
+      "ezchat.net:7000",
+      "talker.com:4400"
+    ],
+    "name": "Austin Chat"
+  },
+  "australia": {
+    "hosts": [
+      "129.78.64.1:4000"
+    ],
+    "name": "Australia"
+  },
+  "avalon": {
+    "hosts": [
+      "dabirds.com:4242",
+      "falkor.hacks.arizona.edu:5000"
+    ],
+    "name": "Avalon"
+  },
+  "avalon-isle": {
+    "hosts": [
+      "talker.com:7050"
+    ],
+    "name": "Avalon Isle"
+  },
+  "avalon-mists": {
+    "hosts": [
+      "talker.jasc.net:6900"
+    ],
+    "name": "Avalon Mists"
+  },
+  "averis": {
+    "hosts": [
+      "averis.org:9999"
+    ],
+    "name": "Averis"
+  },
+  "b-h-s": {
+    "hosts": [
+      "yerevan.acp.da.ru:7777"
+    ],
+    "name": "B.H.S."
+  },
+  "babylon": {
+    "hosts": [
+      "mudhole.spodnet.uk.com:5000"
+    ],
+    "name": "Babylon"
+  },
+  "backstage": {
+    "hosts": [
+      "petri.cs.louisville.edu:6969"
+    ],
+    "name": "Backstage"
+  },
+  "backyard": {
+    "hosts": [
+      "amarerasu.math.orst.edu:1996"
+    ],
+    "name": "Backyard"
+  },
+  "bag-end": {
+    "hosts": [
+      "bagend.tzo.org:2060"
+    ],
+    "name": "Bag End"
+  },
+  "ballpark": {
+    "hosts": [
+      "armstrong.cs.buffalo.edu:9595"
+    ],
+    "name": "Ballpark"
+  },
+  "bare-necessities": {
+    "hosts": [
+      "subnigra.com:8888"
+    ],
+    "name": "Bare Necessities"
+  },
+  "baren-touhk": {
+    "hosts": [
+      "barentouhk.com:3050"
+    ],
+    "name": "Baren Touhk"
+  },
+  "barenaked-on-ice": {
+    "hosts": [
+      "snafu.net.au:4321"
+    ],
+    "name": "Barenaked On Ice"
+  },
+  "batcave": {
+    "hosts": [
+      "interline.com.au:4545"
+    ],
+    "name": "Batcave"
+  },
+  "battletech-the-frontier-lands": {
+    "hosts": [
+      "btech-online.net:5555"
+    ],
+    "name": "Battletech: The Frontier Lands"
+  },
+  "bc": {
+    "hosts": [
+      "blamecanada.bering.gl:1977"
+    ],
+    "name": "Blame Canada"
+  },
+  "beach": {
+    "hosts": [
+      "134.241.143.4:6969"
+    ],
+    "name": "Beach"
+  },
+  "beatbox": {
+    "hosts": [
+      "beatbox.ml.org:4321"
+    ],
+    "name": "Beatbox"
+  },
+  "bedlam": {
+    "hosts": [
+      "calvin.docunetworks.com:3000"
+    ],
+    "name": "Bedlam"
+  },
+  "belle-s-sanctuary": {
+    "hosts": [
+      "talker.com:2535"
+    ],
+    "name": "Belle's Sanctuary"
+  },
+  "beyond-the-grave": {
+    "hosts": [
+      "elwood.pionet.net:7276"
+    ],
+    "name": "Beyond the Grave"
+  },
+  "bhs": {
+    "hosts": [
+      "yerevan.acp.da.ru:7777"
+    ],
+    "name": "BHS"
+  },
+  "bicol-channel": {
+    "hosts": [
+      "bc.kelotz.net:2018"
+    ],
+    "name": "Bicol Channel"
+  },
+  "big-top": {
+    "hosts": [
+      "wynch.dazone.com:3000"
+    ],
+    "name": "Big Top"
+  },
+  "bimini-bay": {
+    "hosts": [
+      "talker.com:2222"
+    ],
+    "name": "Bimini Bay"
+  },
+  "black-forest": {
+    "hosts": [
+      "slack.net:9050"
+    ],
+    "name": "Black Forest"
+  },
+  "black-hawk": {
+    "hosts": [
+      "ouabache.abcs.com:6000"
+    ],
+    "name": "Black Hawk"
+  },
+  "black-jade": {
+    "hosts": [
+      "talker.com:9910"
+    ],
+    "name": "Black Jade"
+  },
+  "blink": {
+    "hosts": [
+      "ewtoo.org:2000"
+    ],
+    "name": "Blink"
+  },
+  "bloodrose-manor": {
+    "hosts": [
+      "dune.net:7700"
+    ],
+    "name": "Bloodrose Manor"
+  },
+  "bloodstones-gorean-haven": {
+    "hosts": [
+      "dune.net:8114"
+    ],
+    "name": "Bloodstone's Gorean Haven"
+  },
+  "blue-juice": {
+    "hosts": [
+      "bluejuice.ewtoo.org:5559"
+    ],
+    "name": "Blue Juice"
+  },
+  "blue-note": {
+    "hosts": [
+      "ncohafmuta.com:4000"
+    ],
+    "name": "Blue Note"
+  },
+  "blue-ridge": {
+    "hosts": [
+      "talker.com:2614"
+    ],
+    "name": "Blue Ridge"
+  },
+  "boar-s-nest": {
+    "hosts": [
+      "kharduin.net:4444"
+    ],
+    "name": "Boar's Nest"
+  },
+  "boardwalk": {
+    "hosts": [
+      "lod.com:6969"
+    ],
+    "name": "Boardwalk"
+  },
+  "bobnet": {
+    "hosts": [
+      "cheekynet.com.au:4242"
+    ],
+    "name": "BOBNet"
+  },
+  "bohemia": {
+    "hosts": [
+      "mud.inna.net:7000"
+    ],
+    "name": "Bohemia"
+  },
+  "bombay": {
+    "hosts": [
+      "ccwf.cc.utexas.edu:8888"
+    ],
+    "name": "Bombay"
+  },
+  "bondage-bay": {
+    "hosts": [
+      "bondagebay.dune.net:6006"
+    ],
+    "name": "Bondage Bay"
+  },
+  "bonds-of-beauty": {
+    "hosts": [
+      "beauty.binhost.com:7878",
+      "beauty.dune.net:7878"
+    ],
+    "name": "Bonds of Beauty"
+  },
+  "bored-the-talker": {
+    "hosts": [
+      "hambleton.net:1111"
+    ],
+    "name": "Bored, The Talker"
+  },
+  "brecktown": {
+    "hosts": [
+      "talker.com:5000"
+    ],
+    "name": "Brecktown"
+  },
+  "brew-city": {
+    "hosts": [
+      "talker.com:6886"
+    ],
+    "name": "Brew City"
+  },
+  "brigandine": {
+    "hosts": [
+      "bandicoot.merseine.nu:9390",
+      "brigandine.black-ops.net:9390",
+      "brigandine.org:9390",
+      "kepler.midco.net:9390"
+    ],
+    "name": "Brigandine"
+  },
+  "brock-university": {
+    "hosts": [
+      "locutus.ac.brocku.ca:8888"
+    ],
+    "name": "Brock University"
+  },
+  "budweiser": {
+    "hosts": [
+      "curryco.com:3333"
+    ],
+    "name": "Budweiser"
+  },
+  "burbs": {
+    "hosts": [
+      "burbs.org:4567",
+      "toybox.infomagic.com:4567"
+    ],
+    "name": "The 'Burbs"
+  },
+  "cactus": {
+    "hosts": [
+      "acad.stewards.edu:5000",
+      "cactus.org:5000"
+    ],
+    "name": "Cactus"
+  },
+  "cactus-creek": {
+    "hosts": [
+      "bugsy.it.gvsu.edu:4681"
+    ],
+    "name": "Cactus Creek"
+  },
+  "cafe": {
+    "hosts": [
+      "cafe.ee:"
+    ],
+    "name": "Cafe"
+  },
+  "cafe-charabia": {
+    "hosts": [
+      "frodo.inxpress.co.uk:3000"
+    ],
+    "name": "Cafe Charabia"
+  },
+  "caged-heat": {
+    "hosts": [
+      "dune.net:9500"
+    ],
+    "name": "Caged Heat"
+  },
+  "caliburn": {
+    "hosts": [
+      "bbs.signwave.com:8888",
+      "caliburn.signwave.com:8888",
+      "galjoen.cs.vu.ml:8888",
+      "kits.cs.vu.ml:8888",
+      "server.seis.com:8888",
+      "user1.megalinx.net:8888"
+    ],
+    "name": "Caliburn"
+  },
+  "callyn": {
+    "hosts": [
+      "callyn.com:333"
+    ],
+    "name": "Callyn"
+  },
+  "camelot": {
+    "hosts": [
+      "204.248.169.7:4242",
+      "camelot.megalinx.net:4242",
+      "camelot.subnigra.com:8888",
+      "talker.com:3000",
+      "talkernet.net:3500",
+      "tangent.dune.net:3333",
+      "user1.megalinx.net:4242",
+      "vampire.dune.net:3333"
+    ],
+    "name": "Camelot"
+  },
+  "camp-looney": {
+    "hosts": [
+      "talker.org:2225"
+    ],
+    "name": "Camp Looney"
+  },
+  "candlelight-masquerade": {
+    "hosts": [
+      "stjames.ml.org:2022"
+    ],
+    "name": "Candlelight Masquerade"
+  },
+  "candyland": {
+    "hosts": [
+      "candyland.compu-aid.net:7575",
+      "candylandtalker.org:7575",
+      "talker.com:7575",
+      "talker.com:7577"
+    ],
+    "name": "Candyland"
+  },
+  "capsi": {
+    "hosts": [
+      "capsi.cx:2300"
+    ],
+    "name": "Capsi"
+  },
+  "carnival": {
+    "hosts": [],
+    "name": "Carnival"
+  },
+  "carrier-direct": {
+    "hosts": [
+      "carrier-direct.ml.org:4321"
+    ],
+    "name": "Carrier Direct"
+  },
+  "casino": {
+    "hosts": [
+      "bungle.spods.dcs.kcl.ac.uk:2000",
+      "paintbox.dircon.co.uk:9999"
+    ],
+    "name": "Casino"
+  },
+  "casino-classic": {
+    "hosts": [
+      "vmg.vil.ee:8888"
+    ],
+    "name": "Casino Classic"
+  },
+  "castle": {
+    "hosts": [
+      "castle2k.org.uk:5050"
+    ],
+    "name": "Castle"
+  },
+  "castle-corners": {
+    "hosts": [
+      "talker.com:6789"
+    ],
+    "name": "Castle Corners"
+  },
+  "castle-darkhold": {
+    "hosts": [
+      "spodbox.ehche.ac.uk:1995",
+      "spodbox.linux.org.uk:1995"
+    ],
+    "name": "Castle DarkHold"
+  },
+  "castle-funky": {
+    "hosts": [
+      "lintilla.df.lth.se:6000"
+    ],
+    "name": "Castle Funky"
+  },
+  "castle-greens": {
+    "hosts": [
+      "sherwood.brevard.com:6969"
+    ],
+    "name": "Castle Greens"
+  },
+  "castle-keep": {
+    "hosts": [
+      "talker.com:3100"
+    ],
+    "name": "Castle Keep"
+  },
+  "castle-of-desire": {
+    "hosts": [
+      "abyss.bcl.net:7000",
+      "dune.net:4748",
+      "phoenix.bcl.net:7000",
+      "russville.com:7900"
+    ],
+    "name": "Castle of Desire"
+  },
+  "castle-of-lost-dreams": {
+    "hosts": [
+      "cold.agm.net:5678"
+    ],
+    "name": "Castle of Lost Dreams"
+  },
+  "cat-chat": {
+    "hosts": [],
+    "name": "Cat Chat"
+  },
+  "cats-cradle": {
+    "hosts": [
+      "cats.megalinx.net:4444",
+      "phoenix.lsds.com:9876",
+      "user1.megalinx.net:4444"
+    ],
+    "name": "Cat's Cradle"
+  },
+  "caverns": {
+    "hosts": [
+      "caverns.citycom.net:5050"
+    ],
+    "name": "Caverns"
+  },
+  "caves": {
+    "hosts": [
+      "caves.ilserv.com:5000",
+      "caves.tf:5000",
+      "caves.uk.net:5000"
+    ],
+    "name": "Caves"
+  },
+  "cecelia": {
+    "hosts": [
+      "darkfantastic.net:7100"
+    ],
+    "name": "Cecelia"
+  },
+  "celtic-mist": {
+    "hosts": [
+      "209.12.127.21:4500"
+    ],
+    "name": "Celtic Mist"
+  },
+  "cemetery-gates": {
+    "hosts": [
+      "talker.mozdom.com:2113"
+    ],
+    "name": "Cemetery Gates"
+  },
+  "ceridwen-s-cauldron": {
+    "hosts": [
+      "cauldron.offswn.net:3333"
+    ],
+    "name": "Ceridwen's Cauldron"
+  },
+  "cerulean-skies": {
+    "hosts": [
+      "starpilot.com:4242"
+    ],
+    "name": "Cerulean Skies"
+  },
+  "chakrams-scrolls": {
+    "hosts": [
+      "talker.com:8000"
+    ],
+    "name": "Chakrams & Scrolls"
+  },
+  "chaos": {
+    "hosts": [
+      "darkstar.cortland.edu:4242"
+    ],
+    "name": "Chaos!"
+  },
+  "chaos-ad": {
+    "hosts": [
+      "cannabis.ml.org:6900"
+    ],
+    "name": "Chaos AD"
+  },
+  "chapel-of-love": {
+    "hosts": [
+      "lintilla.df.lth.se:4080"
+    ],
+    "name": "Chapel of Love"
+  },
+  "chardonnay": {
+    "hosts": [
+      "niagara.com:1234"
+    ],
+    "name": "Chardonnay"
+  },
+  "chat-manila": {
+    "hosts": [
+      "buten.mozcom.com:8787",
+      "chat.mozcom.com:8787"
+    ],
+    "name": "Chat Manila"
+  },
+  "chateau-noir": {
+    "hosts": [
+      "209.12.127.21:4200"
+    ],
+    "name": "Chateau Noir"
+  },
+  "chatmud": {
+    "hosts": [
+      "chatmud.com:7443",
+      "chatmud.com:7777"
+    ],
+    "name": "ChatMUD"
+  },
+  "cheese-factory": {
+    "hosts": [
+      "darkstar.cortland.edu:2222",
+      "endor.cfni.com:2222"
+    ],
+    "name": "Cheese Factory"
+  },
+  "cheeseplant-s-house": {
+    "hosts": [
+      "orchid.warwick.ac.uk:2001"
+    ],
+    "name": "Cheeseplant's House"
+  },
+  "chicago": {
+    "hosts": [
+      "www.chicagoll.com:1919",
+      "www.nsgso.co.uk:1929"
+    ],
+    "name": "Chicago"
+  },
+  "cicely-s-place": {
+    "hosts": [
+      "vivid.net:4040"
+    ],
+    "name": "Cicely's Place"
+  },
+  "circuit-board": {
+    "hosts": [
+      "circuitb.microserve.com:3000"
+    ],
+    "name": "Circuit Board"
+  },
+  "circus-world": {
+    "hosts": [
+      "tamarisk.ab.ca:1414"
+    ],
+    "name": "Circus World"
+  },
+  "cirque-de-chaos": {
+    "hosts": [
+      "dune.net:6969"
+    ],
+    "name": "Cirque De Chaos"
+  },
+  "cirrus-nebula": {
+    "hosts": [
+      "cn.talkers.org:4040",
+      "flames.trentu.ca:4040",
+      "helix.net:4040"
+    ],
+    "name": "Cirrus Nebula"
+  },
+  "city-of-dreams": {
+    "hosts": [
+      "dreams.talker.com:4605"
+    ],
+    "name": "City Of Dreams"
+  },
+  "city-of-love": {
+    "hosts": [
+      "198.188.136.7:7000"
+    ],
+    "name": "City Of Love"
+  },
+  "civil-anarchy": {
+    "hosts": [
+      "bird.ml.org:1998"
+    ],
+    "name": "CiViL aNaRcHy"
+  },
+  "civil-anarchy-ii": {
+    "hosts": [
+      "joelville.muc.edu:2010"
+    ],
+    "name": "Civil Anarchy ]["
+  },
+  "clepto-s-castle": {
+    "hosts": [
+      "cleptoscastle.com:3000"
+    ],
+    "name": "Clepto's Castle"
+  },
+  "cloud-city": {
+    "hosts": [
+      "mw65-3.cov.ac.uk:9000"
+    ],
+    "name": "Cloud City"
+  },
+  "clouds": {
+    "hosts": [
+      "clouds.megalinx.net:5010",
+      "darkstar.cortland.edu:4242"
+    ],
+    "name": "Clouds"
+  },
+  "club-40": {
+    "hosts": [
+      "talker.com:4050"
+    ],
+    "name": "Club 40"
+  },
+  "club-infinity": {
+    "hosts": [
+      "talker.org:2000"
+    ],
+    "name": "Club Infinity"
+  },
+  "club-life": {
+    "hosts": [
+      "tdf.ca:7000"
+    ],
+    "name": "Club Life"
+  },
+  "cnc": {
+    "hosts": [
+      "cnc.ewtoo.org:7111"
+    ],
+    "name": "CNC"
+  },
+  "cntprk": {
+    "hosts": [
+      "centralperk.us:2323",
+      "presidium.org:2222"
+    ],
+    "name": "Central Perk"
+  },
+  "coastchat": {
+    "hosts": [
+      "coastart.dune.net:7900"
+    ],
+    "name": "CoastChat"
+  },
+  "coder-s-paradise": {
+    "hosts": [
+      "tdf.ca:6669"
+    ],
+    "name": "Coder's Paradise"
+  },
+  "comatose-blissful-sleep": {
+    "hosts": [
+      "comatose.mytalker.org:9999",
+      "mysterious.mytalker.org:9999"
+    ],
+    "name": "Comatose: Blissful Sleep"
+  },
+  "comix": {
+    "hosts": [
+      "sunfire.org:4321"
+    ],
+    "name": "Comix"
+  },
+  "computer-chat": {
+    "hosts": [
+      "talker.com:4321"
+    ],
+    "name": "Computer Chat"
+  },
+  "computerlink": {
+    "hosts": [
+      "chat.compulink.com:9000"
+    ],
+    "name": "ComputerLink"
+  },
+  "computers-world": {
+    "hosts": [
+      "193.226.155.2:5000"
+    ],
+    "name": "Computer's World"
+  },
+  "confirmed-oblivion": {
+    "hosts": [
+      "figz.com:9900"
+    ],
+    "name": "Confirmed ObLiVioN"
+  },
+  "cool-guy": {
+    "hosts": [
+      "206.205.135.2:1234"
+    ],
+    "name": "Cool Guy"
+  },
+  "corporate-america": {
+    "hosts": [
+      "patriot.net:5000"
+    ],
+    "name": "Corporate America"
+  },
+  "cotalk": {
+    "hosts": [
+      "dingo.smig.net:3000"
+    ],
+    "name": "Cotalk"
+  },
+  "cotn": {
+    "hosts": [
+      "62.49.231.25:6969",
+      "cn.talkers.org:4040",
+      "cotn.subnigra.com:6969",
+      "cotn.tetsuo.cx:6969"
+    ],
+    "name": "Children of the Night"
+  },
+  "coyote-ugly": {
+    "hosts": [
+      "talker.com:6886"
+    ],
+    "name": "Coyote Ugly"
+  },
+  "crafti": {
+    "hosts": [
+      "crafti.com.au:7000"
+    ],
+    "name": "Crafti"
+  },
+  "crazy-family": {
+    "hosts": [
+      "155.185.1.15:7576"
+    ],
+    "name": "Crazy Family"
+  },
+  "crazy-talker": {
+    "hosts": [
+      "fornax.elf.stuba.sk:6666"
+    ],
+    "name": "Crazy Talker"
+  },
+  "crazylands": {
+    "hosts": [
+      "crazy.skl.com:6969",
+      "crazylands.org:6969",
+      "kdcol.com:6969"
+    ],
+    "name": "Crazylands"
+  },
+  "creepy-castle": {
+    "hosts": [
+      "dune.net:2468"
+    ],
+    "name": "Creepy Castle"
+  },
+  "crime-city": {
+    "hosts": [
+      "averis.org:9999"
+    ],
+    "name": "Crime City"
+  },
+  "crimson-dawn": {
+    "hosts": [
+      "crimson.talker.com:7404",
+      "talker.com:7414"
+    ],
+    "name": "Crimson Dawn"
+  },
+  "crimson-talendar": {
+    "hosts": [
+      "talker.ironrose.org:3050"
+    ],
+    "name": "Crimson Talendar"
+  },
+  "crossroads": {
+    "hosts": [],
+    "name": "CrossRoads"
+  },
+  "crossroads-the-next-generation": {
+    "hosts": [
+      "talker.com:5150"
+    ],
+    "name": "Crossroads, the Next Generation"
+  },
+  "crosstalker": {
+    "hosts": [
+      "derrecklowe.name:1337"
+    ],
+    "name": "CrossTalker"
+  },
+  "cruiser": {
+    "hosts": [
+      "cruiser.vo.com:3000"
+    ],
+    "name": "Cruiser"
+  },
+  "crystal-ball": {
+    "hosts": [
+      "talker.com:2030"
+    ],
+    "name": "Crystal Ball"
+  },
+  "crystal-dawn": {
+    "hosts": [
+      "doggie.axionet.com:7000"
+    ],
+    "name": "Crystal Dawn"
+  },
+  "crystal-forest": {
+    "hosts": [
+      "205.161.214.30:3000",
+      "205.161.214.69:3000",
+      "crystal.signwave.com:3000"
+    ],
+    "name": "Crystal Forest"
+  },
+  "crystal-palace": {
+    "hosts": [
+      "cptalker.com:9900",
+      "talker.com:9900"
+    ],
+    "name": "Crystal Palace"
+  },
+  "cuban-bar": {
+    "hosts": [
+      "cubanbar.hochstenbach.net:1234"
+    ],
+    "name": "Cuban Bar"
+  },
+  "cuckoos-nest": {
+    "hosts": [
+      "server.seis.com:3000"
+    ],
+    "name": "Cuckoo's Next"
+  },
+  "cut": {
+    "hosts": [
+      "143.117.5.31:4040",
+      "cut.pre.org:4040",
+      "mayhem.chu.cam.ac.uk:3030"
+    ],
+    "name": "Cut"
+  },
+  "cyber-city": {
+    "hosts": [
+      "lama.wild.net:6969",
+      "talker.com:3030"
+    ],
+    "name": "Cyber City"
+  },
+  "cyber-love-boat": {
+    "hosts": [
+      "abyss.bvl.net:4000"
+    ],
+    "name": "Cyber Love Boat"
+  },
+  "cyber-manhatten": {
+    "hosts": [
+      "talker.com:4321"
+    ],
+    "name": "Cyber Manhatten"
+  },
+  "cyber-space": {
+    "hosts": [
+      "bill.newaygo.mi.us:3000"
+    ],
+    "name": "Cyber Space"
+  },
+  "cyberciist": {
+    "hosts": [
+      "alfa.ist.utl.pt:5555"
+    ],
+    "name": "CyberCiist"
+  },
+  "cybercoven": {
+    "hosts": [
+      "amber.org.uk:9669",
+      "cybercoven.com:9669"
+    ],
+    "name": "CyberCoven"
+  },
+  "cybereden": {
+    "hosts": [
+      "208.200.226.2:5000"
+    ],
+    "name": "CyberEden"
+  },
+  "cybermanhattan": {
+    "hosts": [
+      "talker.dhs.org:4321"
+    ],
+    "name": "Cybermanhattan"
+  },
+  "cyberscape": {
+    "hosts": [
+      "talkernet.net:8888"
+    ],
+    "name": "CyberScape"
+  },
+  "cyberwaves": {
+    "hosts": [
+      "cyberwaves.cgl.com:5500"
+    ],
+    "name": "Cyberwaves"
+  },
+  "da-luv-thing": {
+    "hosts": [
+      "dlt.tcat.ac.uk:1708",
+      "phymat.bham.ac.uk:1708",
+      "phymat.bham.ac.uk:2111",
+      "talker.com:8071"
+    ],
+    "name": "Da Luv Thing"
+  },
+  "da-place": {
+    "hosts": [
+      "daplace.intercom.no:5000"
+    ],
+    "name": "Da Place"
+  },
+  "daggers-den-of-iniquity": {
+    "hosts": [
+      "talker.com:4279"
+    ],
+    "name": "Dagger's Den of Iniquity"
+  },
+  "dark-bindings": {
+    "hosts": [
+      "dune.net:2370"
+    ],
+    "name": "Dark Bindings"
+  },
+  "dark-dreams": {
+    "hosts": [
+      "dreams.dune.net:9696"
+    ],
+    "name": "Dark Dreams"
+  },
+  "dark-realms": {
+    "hosts": [
+      "darkrealm.amused.net:4242"
+    ],
+    "name": "Dark Realms"
+  },
+  "dark-side": {
+    "hosts": [
+      "linex1.linex.com:9000"
+    ],
+    "name": "Dark Side"
+  },
+  "dark-sins": {
+    "hosts": [
+      "tdf.ca:8888"
+    ],
+    "name": "Dark Sins"
+  },
+  "dark-sun": {
+    "hosts": [
+      "funcity.ml.org:1673"
+    ],
+    "name": "Dark Sun"
+  },
+  "dark-tower": {
+    "hosts": [
+      "dt.compu-aid.com:3000",
+      "talker.com:5432"
+    ],
+    "name": "Dark Tower"
+  },
+  "dark-visions": {
+    "hosts": [
+      "numb.selah.net:4747"
+    ],
+    "name": "Dark Visions"
+  },
+  "darkcastle": {
+    "hosts": [
+      "talker.com:5700"
+    ],
+    "name": "DarkCastle"
+  },
+  "darkhaven": {
+    "hosts": [
+      "darkhaven.auburn.net:23"
+    ],
+    "name": "DarkHaven"
+  },
+  "darknyte-manor": {
+    "hosts": [
+      "darkfantastic.net:3333",
+      "darknyte.com:3333"
+    ],
+    "name": "Darknyte Manor"
+  },
+  "darkrealm": {
+    "hosts": [
+      "145.24.247.103:7000"
+    ],
+    "name": "DarkRealm"
+  },
+  "darkside": {
+    "hosts": [
+      "linex1.linex.com:9000"
+    ],
+    "name": "Darkside"
+  },
+  "darkside-of-the-force": {
+    "hosts": [
+      "talker.com:8888"
+    ],
+    "name": "Darkside of the Force"
+  },
+  "darkstar": {
+    "hosts": [
+      "88.net:8888"
+    ],
+    "name": "Darkstar"
+  },
+  "davenport-beach": {
+    "hosts": [
+      "129.74.80.116:3371"
+    ],
+    "name": "Davenport Beach"
+  },
+  "daves-world": {
+    "hosts": [
+      "unix4.darkstar.net:5000"
+    ],
+    "name": "Dave's World"
+  },
+  "dc-52-mux": {
+    "hosts": [
+      "tangent.dune.net:7070"
+    ],
+    "name": "DC: 52 Mux"
+  },
+  "dci-chat": {
+    "hosts": [
+      "user1.megalinx.net:7000"
+    ],
+    "name": "DCI Chat"
+  },
+  "de": {
+    "hosts": [
+      "talkersworld.com:3669"
+    ],
+    "name": "De"
+  },
+  "deep-space-36": {
+    "hosts": [
+      "globegate.utm.edu:9624"
+    ],
+    "name": "Deep Space 36"
+  },
+  "deep-space-9": {
+    "hosts": [
+      "208.200.226.2:3000",
+      "amber.org.uk:9000"
+    ],
+    "name": "Deep Space 9"
+  },
+  "deep-space-gamma": {
+    "hosts": [
+      "205.197.159.2:6000"
+    ],
+    "name": "Deep Space Gamma"
+  },
+  "delerium": {
+    "hosts": [
+      "brockhouse.com:7000",
+      "grasshopper.iliad.com:5000"
+    ],
+    "name": "Delerium"
+  },
+  "delta-force": {
+    "hosts": [
+      "amber.org.uk:7890"
+    ],
+    "name": "Delta Force"
+  },
+  "depot": {
+    "hosts": [
+      "depot.signwave.com:4000"
+    ],
+    "name": "Depot"
+  },
+  "depravity": {
+    "hosts": [
+      "css.tuu.utas.edu.au:6565"
+    ],
+    "name": "Depravity"
+  },
+  "detroit-city": {
+    "hosts": [
+      "benland.muc.edu:4567"
+    ],
+    "name": "Detroit City"
+  },
+  "diamond-dust-inn": {
+    "hosts": [
+      "darkfantastic.net:7100"
+    ],
+    "name": "Diamond Dust Inn"
+  },
+  "dimensions": {
+    "hosts": [
+      "dimensions.eni.net:4444",
+      "dm.trica.com:8888"
+    ],
+    "name": "Dimensions"
+  },
+  "dimensions-mux": {
+    "hosts": [
+      "174.143.215.206:1331"
+    ],
+    "name": "Dimensions MUX"
+  },
+  "diversity-university": {
+    "hosts": [
+      "moo.du.org:8888"
+    ],
+    "name": "Diversity University"
+  },
+  "dixieland": {
+    "hosts": [
+      "dixieland.intercom.no:3002"
+    ],
+    "name": "Dixieland"
+  },
+  "dolphim": {
+    "hosts": [
+      "host213-1-81-219.btinternet.com:5555"
+    ],
+    "name": "Dolphim"
+  },
+  "dolphin-cove": {
+    "hosts": [
+      "dolphin.ju.edu:7000"
+    ],
+    "name": "Dolphin Cove"
+  },
+  "dome": {
+    "hosts": [
+      "andromeda.mt.ic.ac.uk:3003",
+      "fgate.flevel.co.uk:3003",
+      "spod.org:3003"
+    ],
+    "name": "The Pleasuredome"
+  },
+  "dominia": {
+    "hosts": [
+      "spellcrafter.net:1418"
+    ],
+    "name": "Dominia"
+  },
+  "dotuk": {
+    "hosts": [
+      "bungle.spods.dcs.kcl.ac.uk:6543",
+      "dotuk.org.uk:2131",
+      "dotuk.org.uk:6543",
+      "zippy.spods.dcs.kcl.ac.uk:2131"
+    ],
+    "name": "DotUK"
+  },
+  "down-under": {
+    "hosts": [
+      "du.kelotz.net:2003",
+      "snafu.net.au:6000"
+    ],
+    "name": "Down Under"
+  },
+  "dpanic": {
+    "hosts": [
+      "amber.org.uk:4242"
+    ],
+    "name": "Don't Panic"
+  },
+  "dracosia": {
+    "hosts": [
+      "dracosia.dune.net:1977"
+    ],
+    "name": "Dracosia"
+  },
+  "dragon-s-cove": {
+    "hosts": [
+      "leodas.com:6980"
+    ],
+    "name": "Dragon's Cove"
+  },
+  "dragon-s-cove-2": {
+    "hosts": [
+      "ramtits.ca:6980"
+    ],
+    "name": "Dragon's Cove 2"
+  },
+  "dragon-s-realm": {
+    "hosts": [
+      "delphis.ict.org:7700",
+      "dr.arthurian.nu:7700"
+    ],
+    "name": "Dragon's Realm"
+  },
+  "dragons-dawn": {
+    "hosts": [
+      "dialnet.net:6505"
+    ],
+    "name": "Dragon's Dawn"
+  },
+  "dragons-isle": {
+    "hosts": [
+      "shell.acmenet.net:7050"
+    ],
+    "name": "Dragon's Isle"
+  },
+  "dragons-lair": {
+    "hosts": [
+      "208.200.226.2:7777",
+      "dragonslair.talker.com:3131",
+      "rivendel.com:7777"
+    ],
+    "name": "Dragon's Lair"
+  },
+  "dragonsbane": {
+    "hosts": [
+      "dragon.yavapai.cc.az.us:6677",
+      "dragonsbane.skl.com:6677"
+    ],
+    "name": "Dragonsbane"
+  },
+  "dragonsfire": {
+    "hosts": [
+      "204.122.16.31:7777"
+    ],
+    "name": "DragonsFire"
+  },
+  "dragonsloft": {
+    "hosts": [
+      "dragonsloft.dune.net:6263"
+    ],
+    "name": "Dragonsloft"
+  },
+  "dream-island": {
+    "hosts": [
+      "dream.custarg.org:2222",
+      "dream.eni.net:7777"
+    ],
+    "name": "Dream Island"
+  },
+  "dreamers": {
+    "hosts": [
+      "talker.com:6969"
+    ],
+    "name": "Dreamers"
+  },
+  "dreamland": {
+    "hosts": [
+      "talkers.skl.com:6669"
+    ],
+    "name": "Dreamland"
+  },
+  "dreamscape": {
+    "hosts": [
+      "cps217.cps.cmich.edu:6969"
+    ],
+    "name": "Dreamscape"
+  },
+  "dreamscape-bernstein": {
+    "hosts": [
+      "dreamscape.bernstein.com:4040"
+    ],
+    "name": "Dreamscape"
+  },
+  "ds": {
+    "hosts": [
+      "ds.enyc.org.uk:8688",
+      "ds.mudservices.com:2323",
+      "paradise.ashpool.com:3456",
+      "shadows.megalinx.net:1509",
+      "talon.wolfpaw.net:2323"
+    ],
+    "name": "Dark Shadows"
+  },
+  "ds-dreams": {
+    "hosts": [
+      "lightninghawk.org:6900"
+    ],
+    "name": "D/s Dreams"
+  },
+  "ds-wonderland": {
+    "hosts": [
+      "dswonderland.com:6969"
+    ],
+    "name": "DS Wonderland"
+  },
+  "dusk-till-dawn": {
+    "hosts": [
+      "duskdawn.mytalker.org:4444",
+      "hemi.com:6776"
+    ],
+    "name": "Dusk Till Dawn"
+  },
+  "dyslexicon": {
+    "hosts": [
+      "chat.passport.ca:3000"
+    ],
+    "name": "Dyslexicon"
+  },
+  "e-cafe": {
+    "hosts": [
+      "pseudoreality.com:8888"
+    ],
+    "name": "e-Cafe"
+  },
+  "eagles-nest": {
+    "hosts": [
+      "eagle.ibc.edu:2525"
+    ],
+    "name": "Eagle's Nest"
+  },
+  "east-bay": {
+    "hosts": [
+      "leodas.com:4100"
+    ],
+    "name": "East Bay"
+  },
+  "eastbay": {
+    "hosts": [
+      "talker.com:4100"
+    ],
+    "name": "Eastbay"
+  },
+  "eclipse": {
+    "hosts": [
+      "eclipse.muve.ml.org:7777"
+    ],
+    "name": "Eclipse"
+  },
+  "ecstasy": {
+    "hosts": [
+      "ecstasy-online.ml.org:3456"
+    ],
+    "name": "Ecstasy"
+  },
+  "eden": {
+    "hosts": [
+      "msen.net:6660"
+    ],
+    "name": "Eden"
+  },
+  "edge-of-twilight": {
+    "hosts": [
+      "edgeoftwilight.net:2005"
+    ],
+    "name": "Edge of Twilight"
+  },
+  "ei": {
+    "hosts": [
+      "emisle.com:5000",
+      "emisle.hostdango.com:443",
+      "talker.org:5000"
+    ],
+    "name": "Emerald Isle"
+  },
+  "eire": {
+    "hosts": [
+      "tb.dynip.com:1221",
+      "tb.yi.org:1221"
+    ],
+    "name": "Eire"
+  },
+  "ektosphere": {
+    "hosts": [
+      "ekto.org:7070"
+    ],
+    "name": "Ektosphere"
+  },
+  "elemental-world": {
+    "hosts": [
+      "elementalworld.net:5555"
+    ],
+    "name": "Elemental World"
+  },
+  "elenia": {
+    "hosts": [
+      "ewtoo.org:4444"
+    ],
+    "name": "Elenia"
+  },
+  "elite": {
+    "hosts": [
+      "amber.org.uk:8000",
+      "elite.snowplains.org:8000"
+    ],
+    "name": "Elite"
+  },
+  "elsewhere": {
+    "hosts": [
+      "lily.warwick.ac.uk:2010"
+    ],
+    "name": "Elsewhere"
+  },
+  "elsewhere-genesis": {
+    "hosts": [
+      "genesis.skl.com:4444"
+    ],
+    "name": "Elsewhere"
+  },
+  "elysium": {
+    "hosts": [
+      "hal.sir.arizona.edu:5000"
+    ],
+    "name": "Elysium"
+  },
+  "embers": {
+    "hosts": [
+      "skl.com:5000",
+      "talkers.skl.com:5000"
+    ],
+    "name": "Embers"
+  },
+  "en": {
+    "hosts": [
+      "eeek.org.uk:4242"
+    ],
+    "name": "Eternal Night"
+  },
+  "enchanted-bayou": {
+    "hosts": [
+      "cafe.mudservices.com:4567"
+    ],
+    "name": "Enchanted Bayou"
+  },
+  "enchanted-castle": {
+    "hosts": [
+      "dune.net:4444"
+    ],
+    "name": "Enchanted Castle"
+  },
+  "end-of-the-line": {
+    "hosts": [
+      "eol.qns.com:3000"
+    ],
+    "name": "End of the Line"
+  },
+  "energy": {
+    "hosts": [
+      "energy.talker.ee:5555"
+    ],
+    "name": "E N E R G Y"
+  },
+  "english-crumpet": {
+    "hosts": [
+      "crumpet.infonaut.org:3143"
+    ],
+    "name": "English Crumpet"
+  },
+  "eniac": {
+    "hosts": [
+      "eniac.inesc.pt:3000"
+    ],
+    "name": "Eniac"
+  },
+  "enterprise": {
+    "hosts": [
+      "trek.sirens.net:5000"
+    ],
+    "name": "Enterprise"
+  },
+  "entropy": {
+    "hosts": [
+      "entropy.muc.muohio.edu:5000",
+      "gadget.newaygo.mi.us:8000"
+    ],
+    "name": "Entropy"
+  },
+  "envirochat": {
+    "hosts": [
+      "chat.envirolink.org:2000"
+    ],
+    "name": "Envirochat"
+  },
+  "escape-from-reality": {
+    "hosts": [
+      "bbs.signwave.com:4500"
+    ],
+    "name": "Escape from Reality"
+  },
+  "eternal-covenant": {
+    "hosts": [
+      "tangent.dune.net:2001"
+    ],
+    "name": "Eternal Covenant"
+  },
+  "eternity": {
+    "hosts": [
+      "ewtoo.org:5559"
+    ],
+    "name": "Eternity"
+  },
+  "euclid-bullet": {
+    "hosts": [
+      "euclid.earth.ox.ac.uk:23"
+    ],
+    "name": "Euclid Bullet"
+  },
+  "europa": {
+    "hosts": [
+      "europa.dei.uc.pt:5000"
+    ],
+    "name": "Europa"
+  },
+  "eutsii": {
+    "hosts": [
+      "dune.net:1998",
+      "euts.org:1997",
+      "euts.org:2000"
+    ],
+    "name": "Enchantment Under The Sea"
+  },
+  "evolution": {
+    "hosts": [
+      "buri.kuentos.guam.net:3000",
+      "huego.guam.net:2000"
+    ],
+    "name": "Evolution"
+  },
+  "excalibur": {
+    "hosts": [
+      "ads.vl.ro:7000",
+      "amber.org.uk:3333"
+    ],
+    "name": "Excalibur"
+  },
+  "eye-of-the-world": {
+    "hosts": [
+      "talker.com:9502",
+      "user1.megalinx.net:9001"
+    ],
+    "name": "Eye of the World"
+  },
+  "fallen-angels": {
+    "hosts": [
+      "137.229.130.134:4242"
+    ],
+    "name": "Fallen Angels"
+  },
+  "fallout-zone": {
+    "hosts": [
+      "meep.org:7979"
+    ],
+    "name": "Fallout Zone"
+  },
+  "fantasia-ancient-rome": {
+    "hosts": [
+      "lintilla.df.lth.se:4020"
+    ],
+    "name": "Fantasia Ancient Rome"
+  },
+  "fantasia-black-velvet": {
+    "hosts": [
+      "lintilla.df.lth.se:4070"
+    ],
+    "name": "Fantasia Black Velvet"
+  },
+  "fantasia-bourbon-street": {
+    "hosts": [
+      "bigun.c-gate.net:6969",
+      "lintilla.df.lth.se:4010"
+    ],
+    "name": "Fantasia Bourbon Street"
+  },
+  "fantasia-buccaneers": {
+    "hosts": [
+      "fantasia.galaxynet.com:4030",
+      "lintilla.df.lth.se:4030"
+    ],
+    "name": "Fantasia Buccaneers"
+  },
+  "fantasia-carnal-voyage": {
+    "hosts": [
+      "lintilla.df.lth.se:4090"
+    ],
+    "name": "Fantasia Carnal Voyage"
+  },
+  "fantasia-castle": {
+    "hosts": [
+      "fantasia.galaxynet.com:4010",
+      "lintilla.df.lth.se:4010"
+    ],
+    "name": "Fantasia Castle"
+  },
+  "fantasia-dream-world": {
+    "hosts": [
+      "lintilla.df.lth.se:4060"
+    ],
+    "name": "Fantasia Dream World"
+  },
+  "fantasia-emerald-isle": {
+    "hosts": [
+      "fantasia.galaxynet.com:4010",
+      "lintilla.df.lth.se:4010"
+    ],
+    "name": "Fantasia Emerald Isle"
+  },
+  "fantasia-furry-haven": {
+    "hosts": [
+      "fantasia.galaxynet.com:9000"
+    ],
+    "name": "Fantasia Furry Haven"
+  },
+  "fantasia-hideaway": {
+    "hosts": [
+      "lintilla.df.lth.se:4020"
+    ],
+    "name": "Fantasia Hideaway"
+  },
+  "fantasia-island": {
+    "hosts": [
+      "fantasia.galaxynet.com:4000",
+      "lintilla.df.lth.se:4000"
+    ],
+    "name": "Fantasia Island"
+  },
+  "fantasia-jungle-fever": {
+    "hosts": [
+      "fantasia.galaxynet.com:4095"
+    ],
+    "name": "Fantasia Jungle Fever"
+  },
+  "fantasia-lodge": {
+    "hosts": [
+      "lintilla.df.lth.se:4075"
+    ],
+    "name": "Fantasia The Lodge"
+  },
+  "fantasia-mens-club": {
+    "hosts": [
+      "fantasia.galaxynet.com:4025"
+    ],
+    "name": "Fantasia Men's Club"
+  },
+  "fantasia-moon-magick": {
+    "hosts": [
+      "fantasia.galaxynet.com:4085"
+    ],
+    "name": "Fantasia Moon Magick"
+  },
+  "fantasia-sanctuary": {
+    "hosts": [
+      "lintilla.df.lth.se:4060"
+    ],
+    "name": "Fantasia The Sanctuary"
+  },
+  "fantasia-steel-shield-tavern": {
+    "hosts": [
+      "fantasia.galaxynet.com:4035"
+    ],
+    "name": "Fantasia Steel & Shield Tavern"
+  },
+  "fantasia-sweethearts": {
+    "hosts": [
+      "fantasia.galaxynet.com:4080"
+    ],
+    "name": "Fantasia Sweethearts"
+  },
+  "fantasia-trinity": {
+    "hosts": [
+      "fantasia.galaxynet.com:4070"
+    ],
+    "name": "Fantasia Trinity"
+  },
+  "fantasia-truth-or-dare": {
+    "hosts": [
+      "fantasia.galaxynet.com:4005"
+    ],
+    "name": "Fantasia Truth or Dare"
+  },
+  "fantasia-vampires-cathedral": {
+    "hosts": [
+      "fantasia.galaxynet.com:4050"
+    ],
+    "name": "Fantasia Vampire's Cathedral"
+  },
+  "fantasia-wild-west": {
+    "hosts": [
+      "fantasia.galaxynet.com:4040",
+      "lintilla.df.lth.se:4040"
+    ],
+    "name": "Fantasia Wild West"
+  },
+  "fantastic-planet": {
+    "hosts": [
+      "dune.net:6050"
+    ],
+    "name": "Fantastic Planet"
+  },
+  "fantasy-island": {
+    "hosts": [
+      "dune.net:7525",
+      "fantasyisland.org:7525"
+    ],
+    "name": "Fantasy Island"
+  },
+  "fantasy-land": {
+    "hosts": [
+      "cachenet.com:5050",
+      "fantasy.eni.net:3333",
+      "fantasy.talkers.ws:7777"
+    ],
+    "name": "Fantasy Land"
+  },
+  "farrawae": {
+    "hosts": [
+      "talker.com:7333"
+    ],
+    "name": "Farrawae"
+  },
+  "fear-the-penguin": {
+    "hosts": [
+      "whispers.org:9000"
+    ],
+    "name": "Fear The Penguin"
+  },
+  "fh": {
+    "hosts": [
+      "backus.mtsu.edu:2010",
+      "boris.infomagic.com:2010",
+      "foothills.tk:2010",
+      "loligo.cc.fsu.edu:2010",
+      "marble.bu.edu:2010",
+      "toybox.infomagic.com:2010",
+      "vulture.dcs.king.ac.uk:2010"
+    ],
+    "name": "Foothills"
+  },
+  "flex-s-saloon": {
+    "hosts": [
+      "louise.netpower.no:3278",
+      "pimu.homelinux.com:3278",
+      "ztalker.homelinux.com:3278",
+      "ztalker.netpower.no:3278"
+    ],
+    "name": "Flex's Saloon"
+  },
+  "flirt-town": {
+    "hosts": [
+      "talker.com:3200",
+      "talkercore.com:3200"
+    ],
+    "name": "Flirt Town"
+  },
+  "floodland": {
+    "hosts": [
+      "moloko.insync.net:2525"
+    ],
+    "name": "Floodland"
+  },
+  "flump": {
+    "hosts": [
+      "amber.org.uk:5000"
+    ],
+    "name": "Flump"
+  },
+  "flux": {
+    "hosts": [
+      "prot.upsu.plym.ac.uk:23"
+    ],
+    "name": "Flux"
+  },
+  "foothills-web": {
+    "hosts": [
+      "foothills.chat:443"
+    ],
+    "name": "Foothills (web)"
+  },
+  "forbidden-dawn": {
+    "hosts": [
+      "ewtoo.org:6671"
+    ],
+    "name": "Forbidden Dawn"
+  },
+  "forest": {
+    "hosts": [
+      "138.25.6.30:3000",
+      "ftoomsh.progsoc.uts.edu.au:3000",
+      "realm.progsoc.uts.edu.au:3000"
+    ],
+    "name": "Forest"
+  },
+  "forgotten-island": {
+    "hosts": [
+      "darkfantastic.net:8100",
+      "forgottenisland.net:8100",
+      "island.talkernet.net:8100",
+      "island.tdf.ca:8100"
+    ],
+    "name": "Forgotten Island"
+  },
+  "forgotten-isle": {
+    "hosts": [
+      "forgottenisle.net:7020",
+      "shell.acmenet.net:7020"
+    ],
+    "name": "Forgotten Isle"
+  },
+  "forgotten-memories": {
+    "hosts": [
+      "dune.net:8400"
+    ],
+    "name": "Forgotten Memories"
+  },
+  "fox": {
+    "hosts": [
+      "amber.org.uk:9999"
+    ],
+    "name": "Fox"
+  },
+  "fractured-singularity": {
+    "hosts": [
+      "dune.net:4560"
+    ],
+    "name": "Fractured Singularity"
+  },
+  "free-spirits": {
+    "hosts": [
+      "talker.com:7008"
+    ],
+    "name": "Free Spirits"
+  },
+  "freehold": {
+    "hosts": [
+      "freehold.signwave.com:1313"
+    ],
+    "name": "Freehold"
+  },
+  "freeknet": {
+    "hosts": [
+      "halinet.sheridanc.on.ca:4040"
+    ],
+    "name": "Freeknet"
+  },
+  "freezone": {
+    "hosts": [
+      "walker.cioe.com:2525"
+    ],
+    "name": "Freezone"
+  },
+  "frontiers": {
+    "hosts": [
+      "linux2.cms.shu.ac.uk:9999"
+    ],
+    "name": "Frontiers"
+  },
+  "funny-farm": {
+    "hosts": [
+      "206.168.112.78:3030"
+    ],
+    "name": "Funny Farm"
+  },
+  "galaxy": {
+    "hosts": [
+      "genesis.skl.com:4040"
+    ],
+    "name": "Galaxy"
+  },
+  "gamehendge": {
+    "hosts": [
+      "meep.org:4444"
+    ],
+    "name": "Gamehendge"
+  },
+  "gangsters": {
+    "hosts": [
+      "gangsters.cybermac.net:8000"
+    ],
+    "name": "Gangsters"
+  },
+  "garden-of-eden": {
+    "hosts": [
+      "msen.com:6660"
+    ],
+    "name": "Garden of Eden"
+  },
+  "gates-of-heaven": {
+    "hosts": [
+      "talker.com:4410",
+      "talker.com:4415"
+    ],
+    "name": "Gates Of Heaven"
+  },
+  "gateway": {
+    "hosts": [
+      "ewtoo.org:5252"
+    ],
+    "name": "GateWay 2005"
+  },
+  "gateway-st-louis-at-night": {
+    "hosts": [
+      "gateway.talker.com:8770"
+    ],
+    "name": "Gateway: St Louis at Night"
+  },
+  "general-hospital": {
+    "hosts": [
+      "168.20.197.116:1234",
+      "talker.com:6020"
+    ],
+    "name": "General Hospital"
+  },
+  "generation-x": {
+    "hosts": [
+      "crafti.com.au:3000"
+    ],
+    "name": "Generation X"
+  },
+  "generation-xxx": {
+    "hosts": [
+      "ods.org:9000"
+    ],
+    "name": "Generation XXX"
+  },
+  "generic": {
+    "hosts": [
+      "gothic.blackhand.net:5000"
+    ],
+    "name": "Generic"
+  },
+  "generic-talker": {
+    "hosts": [
+      "gothic.blackhand.net:5000"
+    ],
+    "name": "Generic Talker"
+  },
+  "genesis": {
+    "hosts": [
+      "scully.relocate.net:3000"
+    ],
+    "name": "Genesis"
+  },
+  "genies-lamp": {
+    "hosts": [
+      "maddhouse.com:4500"
+    ],
+    "name": "Genie's Lamp"
+  },
+  "genxxx": {
+    "hosts": [
+      "dune.net:5979"
+    ],
+    "name": "GenXXX"
+  },
+  "glantris-labyrinth": {
+    "hosts": [
+      "talker.com:2200",
+      "user1.megalinx.net:1138"
+    ],
+    "name": "Glantri's Labyrinth"
+  },
+  "glantris-labyrinth-ii": {
+    "hosts": [
+      "talker.com:2200",
+      "talker.com:2203"
+    ],
+    "name": "Glantri's Labyrinth II"
+  },
+  "globe-chat": {
+    "hosts": [
+      "globegate.utm.edu:8000"
+    ],
+    "name": "Globe Chat"
+  },
+  "gnat": {
+    "hosts": [
+      "rhun.satanic.net:4242"
+    ],
+    "name": "GNAT"
+  },
+  "gotham-city-2000": {
+    "hosts": [
+      "tb.yi.org:5055"
+    ],
+    "name": "Gotham City 2000"
+  },
+  "gotham-x": {
+    "hosts": [
+      "arh0249.urh.uiuc.edu:6666"
+    ],
+    "name": "Gotham X"
+  },
+  "graveyard": {
+    "hosts": [
+      "204.186.5.29:2010",
+      "infobase.exo.com:5231"
+    ],
+    "name": "Graveyard"
+  },
+  "grease": {
+    "hosts": [
+      "grease.talkermud.com:4000"
+    ],
+    "name": "Grease!"
+  },
+  "grimlivm": {
+    "hosts": [
+      "ewtoo.org:2000"
+    ],
+    "name": "Grimlivm"
+  },
+  "grimm-talker": {
+    "hosts": [
+      "dune.net:3637"
+    ],
+    "name": "Grimm Talker"
+  },
+  "gryphonscraig": {
+    "hosts": [
+      "lynsey.df.lth.se:4000"
+    ],
+    "name": "Gryphonscraig"
+  },
+  "gwynedd": {
+    "hosts": [
+      "mathlab.sunysb.edu:12345"
+    ],
+    "name": "Gwynedd"
+  },
+  "hades": {
+    "hosts": [
+      "hades-talker.org:6660"
+    ],
+    "name": "Hades"
+  },
+  "haflingers-hof": {
+    "hosts": [
+      "talker.com:5010"
+    ],
+    "name": "Haflinger's Hof"
+  },
+  "hall-of-the-silver-dragon": {
+    "hosts": [
+      "dragon.palni.edu:9889",
+      "dragon.talkernet.net:9889"
+    ],
+    "name": "Hall of the Silver Dragon"
+  },
+  "hallow-city-of-the-damned": {
+    "hosts": [
+      "tdf.ca:1031"
+    ],
+    "name": "Hallow: City of the Damned"
+  },
+  "happy-chat": {
+    "hosts": [
+      "relat.interbit.ro:3333"
+    ],
+    "name": "Happy Chat"
+  },
+  "harem": {
+    "hosts": [
+      "talker.com:6200"
+    ],
+    "name": "Harem"
+  },
+  "harmonix": {
+    "hosts": [
+      "my-harmonix.com:4321"
+    ],
+    "name": "Harmonix"
+  },
+  "hatfield-plaza": {
+    "hosts": [
+      "elvis.eee.strath.ac.uk:5050"
+    ],
+    "name": "Hatfield Plaza"
+  },
+  "haven": {
+    "hosts": [
+      "haven.enyc.org.uk:7777"
+    ],
+    "name": "Haven"
+  },
+  "hawke-s-fantasia": {
+    "hosts": [
+      "dune.net:1957"
+    ],
+    "name": "Hawke's Fantasia"
+  },
+  "hearts-paradise": {
+    "hosts": [
+      "205.161.214.18:7777"
+    ],
+    "name": "Heart's Paradise"
+  },
+  "heaven": {
+    "hosts": [
+      "dune.net:2200"
+    ],
+    "name": "Heaven"
+  },
+  "heaven-dune": {
+    "hosts": [
+      "dune.net:5555",
+      "talker.com:7770"
+    ],
+    "name": "Heaven"
+  },
+  "heavenly-cosmos": {
+    "hosts": [
+      "talker.brecknet.com:3000"
+    ],
+    "name": "Heavenly Cosmos"
+  },
+  "heavens-gate": {
+    "hosts": [
+      "heavens.ml.org:4410"
+    ],
+    "name": "Heaven's Gate"
+  },
+  "hectic-house": {
+    "hosts": [],
+    "name": "Hectic House"
+  },
+  "hell-fire": {
+    "hosts": [
+      "nrg.com.au:9999"
+    ],
+    "name": "Hell Fire"
+  },
+  "hella": {
+    "hosts": [
+      "hella.lagmonster.org:5000",
+      "sidhe.wonderd.com:6000"
+    ],
+    "name": "HellA"
+  },
+  "herp-haven-2": {
+    "hosts": [
+      "tb.dynip.com:7070"
+    ],
+    "name": "Herp Haven 2"
+  },
+  "hidden-desires": {
+    "hosts": [
+      "dune.net:4500",
+      "wiccan.net:4500"
+    ],
+    "name": "Hidden Desires"
+  },
+  "hideaway": {
+    "hosts": [
+      "talker.com:4752"
+    ],
+    "name": "Hideaway"
+  },
+  "high-school": {
+    "hosts": [
+      "205.244.242.15:8000"
+    ],
+    "name": "High School"
+  },
+  "highlands": {
+    "hosts": [
+      "flash.dalnet.se:7777",
+      "garfield.anderson.colimbus.oh.us:9999",
+      "highlands.ml.org:7777",
+      "tb.dynip.com:9999",
+      "www.signwave.com:9999"
+    ],
+    "name": "Highlands"
+  },
+  "hightimes": {
+    "hosts": [
+      "talker.com:7411"
+    ],
+    "name": "Hightimes"
+  },
+  "highways": {
+    "hosts": [
+      "onramp.uscom.com:5357"
+    ],
+    "name": "Highways"
+  },
+  "hocus-pocus": {
+    "hosts": [
+      "dialnet.net:6505"
+    ],
+    "name": "Hocus Pocus"
+  },
+  "hogwarts": {
+    "hosts": [
+      "thetalker.nl.eu.org:7654"
+    ],
+    "name": "Hogwarts"
+  },
+  "hole": {
+    "hosts": [
+      "gotmilk.nmclites.edu:7000"
+    ],
+    "name": "Hole"
+  },
+  "hollywood-central": {
+    "hosts": [
+      "eeek.org.uk:5000"
+    ],
+    "name": "Hollywood Central"
+  },
+  "home": {
+    "hosts": [
+      "southfayette.org:5000",
+      "talker.com:9010"
+    ],
+    "name": "Home"
+  },
+  "home-fires": {
+    "hosts": [
+      "homefires.molehill.org:6906",
+      "kdcol.com:6906"
+    ],
+    "name": "Home Fires"
+  },
+  "home-sweet-home": {
+    "hosts": [
+      "funcity.newaygo.mi.us:7000"
+    ],
+    "name": "Home Sweet Home"
+  },
+  "homecoming": {
+    "hosts": [
+      "evros.cc.ece.ntua.gr:5050",
+      "hc.cc.ece.ntua.gr:5050"
+    ],
+    "name": "Homecoming"
+  },
+  "honeycomb": {
+    "hosts": [
+      "cats.meow.at:3000",
+      "cats.meow.at:7000"
+    ],
+    "name": "Honeycomb"
+  },
+  "hooters": {
+    "hosts": [
+      "hooters.frequencyshift.com:6969",
+      "tb.yi.org:4321"
+    ],
+    "name": "H(o)(o)TERS"
+  },
+  "horror-haven": {
+    "hosts": [
+      "darkfantastic.net:6669",
+      "tdf.ca:6669"
+    ],
+    "name": "Horror Haven"
+  },
+  "hot-mess": {
+    "hosts": [
+      "hot-mess.net:9900"
+    ],
+    "name": "Hot Mess"
+  },
+  "hotel-california": {
+    "hosts": [
+      "khazad-dum.ccsi.com:6969",
+      "rootaction.net:6969"
+    ],
+    "name": "Hotel California"
+  },
+  "hotel-metro": {
+    "hosts": [
+      "tb.dynip.com:4500"
+    ],
+    "name": "Hotel Metro"
+  },
+  "hoth": {
+    "hosts": [
+      "talkers.skl.com:3000"
+    ],
+    "name": "Hoth"
+  },
+  "house-of-chains": {
+    "hosts": [
+      "talker.com:7700"
+    ],
+    "name": "House of Chains"
+  },
+  "house-of-pleasure-and-ecstacy": {
+    "hosts": [
+      "chaos.talkermud.com:6669"
+    ],
+    "name": "House Of Pleasure And Ecstacy"
+  },
+  "house-of-ska": {
+    "hosts": [
+      "camelot.wwi.net:5000"
+    ],
+    "name": "House of Ska"
+  },
+  "house-party": {
+    "hosts": [
+      "moink.nmsu.edu:8000"
+    ],
+    "name": "House Party"
+  },
+  "house-party-moink": {
+    "hosts": [
+      "moink.nmsu.edu:8000"
+    ],
+    "name": "House Party"
+  },
+  "house-party-yukari": {
+    "hosts": [
+      "yukari.univnorthco.edu:5000"
+    ],
+    "name": "House Party"
+  },
+  "hysteria": {
+    "hosts": [
+      "hysteria.sk:7000"
+    ],
+    "name": "Hysteria"
+  },
+  "ice": {
+    "hosts": [
+      "ice.offswn.net:4444"
+    ],
+    "name": "ICE"
+  },
+  "ice-fire": {
+    "hosts": [
+      "talker.ironrose.org:7000"
+    ],
+    "name": "Ice Fire"
+  },
+  "ice-ii": {
+    "hosts": [
+      "ice.offswn.net:4444"
+    ],
+    "name": "ICE-II - The Re-Freeze"
+  },
+  "idletoo": {
+    "hosts": [
+      "ewtoo.org:4746"
+    ],
+    "name": "IdleToo"
+  },
+  "ihop": {
+    "hosts": [
+      "mu.chau.net:7767"
+    ],
+    "name": "IHOP"
+  },
+  "illusions": {
+    "hosts": [
+      "illusions.zeal.net:6969",
+      "piglet.cc.utexas.edu:6969"
+    ],
+    "name": "Illusions"
+  },
+  "illusions-of-grandeur": {
+    "hosts": [
+      "illusions.dune.net:1234"
+    ],
+    "name": "Illusions of Grandeur"
+  },
+  "illusions-sinnocence": {
+    "hosts": [
+      "lintilla.df.lth.se:4400"
+    ],
+    "name": "World of Illusions: Sinnocence"
+  },
+  "illusions-treasure-island": {
+    "hosts": [
+      "lintilla.df.lth.se:4410"
+    ],
+    "name": "World of Illusions: Treasure Island"
+  },
+  "illville": {
+    "hosts": [
+      "talker.com:3232",
+      "talker.com:3234"
+    ],
+    "name": "Illville"
+  },
+  "immortal-realms": {
+    "hosts": [
+      "realms.org:2010",
+      "wtower.com:2010"
+    ],
+    "name": "Immortal Realms"
+  },
+  "in-limbo": {
+    "hosts": [
+      "argo.unm.edu:7000"
+    ],
+    "name": "In Limbo"
+  },
+  "in-the-garden-of-eden": {
+    "hosts": [
+      "vela.uaic.ro:7000"
+    ],
+    "name": "In the Garden of Eden"
+  },
+  "in-through-the-out-door": {
+    "hosts": [
+      "yerevan.acp.da.ru:6900",
+      "yerevan.daemon.sh:6900"
+    ],
+    "name": "In Through The Out Door"
+  },
+  "inferno": {
+    "hosts": [
+      "inferno.talkers.org:8086"
+    ],
+    "name": "Inferno"
+  },
+  "infinite-spirit": {
+    "hosts": [
+      "dune.net:3003"
+    ],
+    "name": "Infinite Spirit"
+  },
+  "insane-world": {
+    "hosts": [
+      "talker.com:7411"
+    ],
+    "name": "Insane World"
+  },
+  "insert-random-talker-name": {
+    "hosts": [
+      "randomseed.org:2020"
+    ],
+    "name": "Insert Random Talker Name"
+  },
+  "inspector-gadget-s-talker": {
+    "hosts": [
+      "gadget.ewtoo.org:7000"
+    ],
+    "name": "Inspector Gadget's Talker"
+  },
+  "interstate-america": {
+    "hosts": [
+      "talker.com:3300"
+    ],
+    "name": "Interstate America"
+  },
+  "intrepid": {
+    "hosts": [
+      "intrepid.tk:8765"
+    ],
+    "name": "Intrepid"
+  },
+  "invasion": {
+    "hosts": [
+      "talker.com:9786"
+    ],
+    "name": "Invasion"
+  },
+  "iron-rose": {
+    "hosts": [
+      "ironrose.nai.net:3000",
+      "talker.ironrose.org:3000"
+    ],
+    "name": "Iron Rose"
+  },
+  "isca": {
+    "hosts": [
+      "whip.isca.uiowa.edu:23"
+    ],
+    "name": "ISCA"
+  },
+  "iskul-bukol": {
+    "hosts": [
+      "ravel.seattleu.edu:7000"
+    ],
+    "name": "Iskul Bukol"
+  },
+  "isl": {
+    "hosts": [
+      "island.ekto.org:8008",
+      "island.subnigra.com:8000",
+      "talkers.skl.com:8000"
+    ],
+    "name": "Island"
+  },
+  "jade": {
+    "hosts": [
+      "zeal.net:6969"
+    ],
+    "name": "Jade"
+  },
+  "jaguars-lair": {
+    "hosts": [
+      "inquo.net:7777"
+    ],
+    "name": "Jaguar's Lair"
+  },
+  "jailhouse": {
+    "hosts": [
+      "snafu.net.au:5500"
+    ],
+    "name": "Jailhouse"
+  },
+  "joeys-playhouse": {
+    "hosts": [
+      "ncohafmuta.com:5555"
+    ],
+    "name": "Joey's Playhouse"
+  },
+  "joplins-jukebox": {
+    "hosts": [
+      "hobbes.chasing-memories.com:4000"
+    ],
+    "name": "Joplin's Jukebox"
+  },
+  "journeys": {
+    "hosts": [
+      "talker.com:8999",
+      "talker.com:9000"
+    ],
+    "name": "Journeys"
+  },
+  "jungle": {
+    "hosts": [
+      "www.dcc.anahuac.mx:3456"
+    ],
+    "name": "Jungle"
+  },
+  "just-like-heaven": {
+    "hosts": [
+      "cybernet.net:1980"
+    ],
+    "name": "Just Like Heaven"
+  },
+  "jutukas-nimetu": {
+    "hosts": [
+      "sneezy.net.ut.ee:4002"
+    ],
+    "name": "Jutukas Nimetu"
+  },
+  "kama-sutra": {
+    "hosts": [
+      "kama.dyndns.dk:6969",
+      "kama.vivid.net:6969"
+    ],
+    "name": "Kama Sutra"
+  },
+  "kaos": {
+    "hosts": [
+      "talker.com:7010"
+    ],
+    "name": "KAOS"
+  },
+  "kelewan": {
+    "hosts": [
+      "godzilla.zeta.org.au:2020"
+    ],
+    "name": "Kelewan"
+  },
+  "kenbridge": {
+    "hosts": [
+      "128.239.1.14:9000",
+      "msinets.com:5000"
+    ],
+    "name": "Kenbridge"
+  },
+  "kerplunk": {
+    "hosts": [
+      "darkridge.eecs.lehigh.edu:8888"
+    ],
+    "name": "KerplunK"
+  },
+  "kether": {
+    "hosts": [
+      "206.245.154.72:3333",
+      "lod.com:3001"
+    ],
+    "name": "Kether"
+  },
+  "kharduins-zoo": {
+    "hosts": [
+      "zoo.kharduin.net:2952"
+    ],
+    "name": "Kharduin's Zoo"
+  },
+  "knightmare": {
+    "hosts": [
+      "bird.ml.org:1266"
+    ],
+    "name": "KnightMare"
+  },
+  "knights-chamber": {
+    "hosts": [
+      "tb.dynip.com:5252"
+    ],
+    "name": "Knight's Chamber"
+  },
+  "koala-blue": {
+    "hosts": [
+      "maddhouse.com:5000"
+    ],
+    "name": "Koala Blue"
+  },
+  "kr": {
+    "hosts": [
+      "enigma.dune.net:5454"
+    ],
+    "name": "Kama'aina Requiem"
+  },
+  "kratos": {
+    "hosts": [
+      "ns3.datasys.com.mx:6660"
+    ],
+    "name": "Kratos"
+  },
+  "krynn": {
+    "hosts": [
+      "empia.co.uk:4545"
+    ],
+    "name": "Krynn"
+  },
+  "ktv": {
+    "hosts": [
+      "snafu.net.au:4642"
+    ],
+    "name": "KTV"
+  },
+  "kuentos-cafe": {
+    "hosts": [
+      "buri.kuentos.guam.net:3000",
+      "huego.guam.net:2000"
+    ],
+    "name": "Kuentos Cafe"
+  },
+  "labyrinth": {
+    "hosts": [
+      "allitnil.df.lth.se:6100"
+    ],
+    "name": "Labyrinth"
+  },
+  "lame-talker": {
+    "hosts": [
+      "mog.disintegration.org:7777"
+    ],
+    "name": "Lame Talker"
+  },
+  "land-of-confusion": {
+    "hosts": [
+      "confusion.talkermud.com:2500"
+    ],
+    "name": "Land of Confusion"
+  },
+  "land-of-nephi": {
+    "hosts": [
+      "dragon.palni.edu:5000",
+      "nephi.talkernet.net:3333"
+    ],
+    "name": "Land of Nephi"
+  },
+  "land-of-paradise": {
+    "hosts": [
+      "funcity.org:6969"
+    ],
+    "name": "Land of Paradise!"
+  },
+  "laputa": {
+    "hosts": [
+      "ayton.tees.ac.uk:5000"
+    ],
+    "name": "Laputa"
+  },
+  "lara": {
+    "hosts": [
+      "lara.dune.net:1691"
+    ],
+    "name": "Lara"
+  },
+  "las-vegas": {
+    "hosts": [
+      "pioneer.nevada.edu:7000"
+    ],
+    "name": "Las Vegas"
+  },
+  "law-and-order": {
+    "hosts": [
+      "eeek.org.uk:3000"
+    ],
+    "name": "Law And Order"
+  },
+  "leather-lounge": {
+    "hosts": [
+      "cybermac.net:3100",
+      "talker.com:3100"
+    ],
+    "name": "Leather Lounge"
+  },
+  "legacy-of-the-damned": {
+    "hosts": [
+      "legacy.talker.com:8008",
+      "legacy.tcat.ac.uk:",
+      "talker.com:8008"
+    ],
+    "name": "Legacy of the Damned"
+  },
+  "legends-of-the-night": {
+    "hosts": [
+      "legends.talker.com:6606"
+    ],
+    "name": "Legends Of The Night"
+  },
+  "lighthouse": {
+    "hosts": [
+      "mookie.com:6969",
+      "pl122d.eecs.lehigh.edu:6969"
+    ],
+    "name": "Lighthouse"
+  },
+  "limbo": {
+    "hosts": [
+      "limbo.dune.net:3333",
+      "ps.cus.umist.ac.uk:7000"
+    ],
+    "name": "Limbo"
+  },
+  "lincoln-county": {
+    "hosts": [
+      "funcity.org:8503"
+    ],
+    "name": "Lincoln County"
+  },
+  "lintilla-animal-friends": {
+    "hosts": [
+      "lintilla.df.lth.se:5010"
+    ],
+    "name": "Lintilla Animal Friends"
+  },
+  "lintilla-beach": {
+    "hosts": [
+      "lintilla.df.lth.se:5006"
+    ],
+    "name": "Lintilla Beach"
+  },
+  "lintilla-dungeon": {
+    "hosts": [
+      "lintilla.df.lth.se:5013"
+    ],
+    "name": "Lintilla Dungeon"
+  },
+  "lintilla-funny-chat": {
+    "hosts": [
+      "lintilla.df.lth.se:5003"
+    ],
+    "name": "Lintilla Funny Chat"
+  },
+  "lintilla-general-chat": {
+    "hosts": [
+      "lintilla.df.lth.se:5000"
+    ],
+    "name": "Lintilla General Chat"
+  },
+  "lintilla-intimate-delights": {
+    "hosts": [
+      "lintilla.df.lth.se:6969"
+    ],
+    "name": "Lintilla Intimate Delights"
+  },
+  "lintilla-men-men": {
+    "hosts": [
+      "lintilla.df.lth.se:5002"
+    ],
+    "name": "Lintilla Men-Men"
+  },
+  "lintilla-roissy": {
+    "hosts": [
+      "lintilla.df.lth.se:5009"
+    ],
+    "name": "Lintilla Roissy"
+  },
+  "lintilla-the-chapel": {
+    "hosts": [
+      "lintilla.df.lth.se:5005"
+    ],
+    "name": "Lintilla The Chapel"
+  },
+  "lintilla-the-retreat": {
+    "hosts": [
+      "lintilla.df.lth.se:5004"
+    ],
+    "name": "Lintilla The Retreat"
+  },
+  "lintilla-women-women": {
+    "hosts": [
+      "lintilla.df.lth.se:5001"
+    ],
+    "name": "Lintilla Women-Women"
+  },
+  "lo-riviero": {
+    "hosts": [
+      "talker.com:9920"
+    ],
+    "name": "Lo Riviero"
+  },
+  "lodis-island": {
+    "hosts": [
+      "talker.com:2340"
+    ],
+    "name": "Lodis Island"
+  },
+  "lollapalooza": {
+    "hosts": [
+      "lintilla.df.lth.se:6969"
+    ],
+    "name": "Lollapalooza"
+  },
+  "lollapalooza-ii": {
+    "hosts": [
+      "204.185.45.60:6969"
+    ],
+    "name": "Lollapalooza II"
+  },
+  "londonpob": {
+    "hosts": [
+      "darkfantastic.net:2323"
+    ],
+    "name": "London: Parliament of Blood"
+  },
+  "lone-knight": {
+    "hosts": [
+      "bosas.soften.ktu.it:2010",
+      "lk.ceap.wcu.edu:2010"
+    ],
+    "name": "Lone Knight"
+  },
+  "looney-bin": {
+    "hosts": [
+      "decef.elf.stuba.sk:3000",
+      "fornax.elf.stuba.sk:3000"
+    ],
+    "name": "Looney Bin"
+  },
+  "looney-tunes": {
+    "hosts": [
+      "lod.com:3030"
+    ],
+    "name": "Looney Tunes"
+  },
+  "lost-eden": {
+    "hosts": [
+      "alfa.ist.utl.pt:1414"
+    ],
+    "name": "Lost Eden"
+  },
+  "loveboat": {
+    "hosts": [
+      "lintilla.df.lth.se:4090"
+    ],
+    "name": "LoveBoat"
+  },
+  "lykos": {
+    "hosts": [
+      "lykos.midsouth.net:5000",
+      "lykos.shadowwolf.net:5000"
+    ],
+    "name": "Lykos"
+  },
+  "lynsey-s-castle": {
+    "hosts": [
+      "lynsey.df.lth.se:4010"
+    ],
+    "name": "Lynsey's Castle"
+  },
+  "lyoness": {
+    "hosts": [
+      "166.66.34.42:8000"
+    ],
+    "name": "Lyoness"
+  },
+  "m275": {
+    "hosts": [
+      "anubis.sis.port.ac.uk:2323"
+    ],
+    "name": "M275"
+  },
+  "maddhouse": {
+    "hosts": [
+      "maddhouse.com:3000"
+    ],
+    "name": "Maddhouse"
+  },
+  "madhouse": {
+    "hosts": [
+      "madhouse.dune.net:5550",
+      "madhouse.signwave.com:5000"
+    ],
+    "name": "MadHouse"
+  },
+  "magic": {
+    "hosts": [
+      "magic.cnl.net:7000",
+      "mnl.cyb-live.com:7000"
+    ],
+    "name": "Magic"
+  },
+  "magic-kingdom": {
+    "hosts": [
+      "talker.org:8700"
+    ],
+    "name": "Magic Kingdom"
+  },
+  "magic-kingdom-2": {
+    "hosts": [
+      "talker.com:8700"
+    ],
+    "name": "Magic Kingdom 2"
+  },
+  "magic-lands": {
+    "hosts": [
+      "talkers.skl.com:3456"
+    ],
+    "name": "Magic Lands"
+  },
+  "magical-kingdom": {
+    "hosts": [
+      "talker.com:8705"
+    ],
+    "name": "Magical Kingdom"
+  },
+  "main-street": {
+    "hosts": [
+      "lod.com:7970"
+    ],
+    "name": "Main Street"
+  },
+  "majick": {
+    "hosts": [
+      "lod.com:9000"
+    ],
+    "name": "Majick"
+  },
+  "malaysian-connection": {
+    "hosts": [
+      "funcity.ml.org:6500"
+    ],
+    "name": "Malaysian Connection"
+  },
+  "mangrove-island": {
+    "hosts": [
+      "mailhub.ics.net:5000"
+    ],
+    "name": "Mangrove Island"
+  },
+  "manor": {
+    "hosts": [
+      "manor.omn.net:4242",
+      "manor.talkers.uk.com:4242",
+      "themanor.org:4242"
+    ],
+    "name": "The Manor"
+  },
+  "mansion-of-hornor": {
+    "hosts": [
+      "pax.werd.net:7010"
+    ],
+    "name": "Mansion of Hornor"
+  },
+  "marble-madness": {
+    "hosts": [
+      "shadowfax.surr.ac.uk:2010"
+    ],
+    "name": "Marble Madness"
+  },
+  "margaritaville": {
+    "hosts": [
+      "genesis.skl.com:9000"
+    ],
+    "name": "Margaritaville"
+  },
+  "marlo-chat": {
+    "hosts": [
+      "marlolake.com.au:7000"
+    ],
+    "name": "Marlo Chat"
+  },
+  "marooned": {
+    "hosts": [
+      "ddngr.org.uk:4001",
+      "storm.blue-lightning.co.uk:4001"
+    ],
+    "name": "Marooned"
+  },
+  "mars-base-alpha-4": {
+    "hosts": [
+      "alpha4.com:3214",
+      "jumper.mcc.ac.uk:3214",
+      "mba4.org:3214"
+    ],
+    "name": "Mars Base Alpha 4"
+  },
+  "masqued-cincinnatus": {
+    "hosts": [
+      "masqued.talker.com:6700"
+    ],
+    "name": "Masqued Cincinnatus"
+  },
+  "maxs-tavern": {
+    "hosts": [
+      "starpoint.net:7000"
+    ],
+    "name": "Max's Tavern"
+  },
+  "mayhem": {
+    "hosts": [
+      "bungle.spods.dcs.kcl.ac.uk:6666"
+    ],
+    "name": "Mayhem"
+  },
+  "megadiner": {
+    "hosts": [
+      "themob.com:6969"
+    ],
+    "name": "Megadiner"
+  },
+  "melrose-place": {
+    "hosts": [
+      "curryco.com:4616"
+    ],
+    "name": "Melrose Place"
+  },
+  "merlin-s-hideaway": {
+    "hosts": [
+      "talker.com:9876"
+    ],
+    "name": "Merlin's Hideaway"
+  },
+  "metaverse-internet-chat": {
+    "hosts": [
+      "curryco.com:1111"
+    ],
+    "name": "Metaverse Internet Chat"
+  },
+  "metro": {
+    "hosts": [
+      "amber.org.uk:3456",
+      "cybermac.net:4500",
+      "metro.cybermac.net:4500"
+    ],
+    "name": "The Metro Hotel"
+  },
+  "metropolis": {
+    "hosts": [
+      "talker.com:9092"
+    ],
+    "name": "Metropolis"
+  },
+  "mettal-after-dark": {
+    "hosts": [
+      "fruits.foobarhouse.com:7000"
+    ],
+    "name": "Mettal After Dark"
+  },
+  "midnight": {
+    "hosts": [
+      "midnight.zipcon.com:7979",
+      "zipcon.net:7979"
+    ],
+    "name": "Midnight"
+  },
+  "midnight-blue": {
+    "hosts": [
+      "midnightblue.net:9799"
+    ],
+    "name": "Midnight Blue"
+  },
+  "midnight-mansion": {
+    "hosts": [
+      "mansion.telmaron.com:7000"
+    ],
+    "name": "Midnight Mansion"
+  },
+  "milisake": {
+    "hosts": [
+      "dune.net:7600"
+    ],
+    "name": "Milisake"
+  },
+  "millenium": {
+    "hosts": [
+      "millenium.talkermud.com:7000"
+    ],
+    "name": "Millenium"
+  },
+  "milliways": {
+    "hosts": [
+      "ewtoo.org:5559",
+      "milliways.socomm.net:3000",
+      "talkers.org:9669"
+    ],
+    "name": "Milliways"
+  },
+  "miracle": {
+    "hosts": [
+      "amber.org.uk:5555"
+    ],
+    "name": "Miracle"
+  },
+  "mirage": {
+    "hosts": [
+      "talkers.skl.com:3303"
+    ],
+    "name": "Mirage"
+  },
+  "misty-falls": {
+    "hosts": [
+      "talkers.skl.com:4567"
+    ],
+    "name": "Misty Falls"
+  },
+  "mistys-beach-house": {
+    "hosts": [
+      "nowaksg.chem.md.edu:3371"
+    ],
+    "name": "Misty's Beach House"
+  },
+  "monster-island": {
+    "hosts": [
+      "dune.net:3200"
+    ],
+    "name": "Monster Island"
+  },
+  "moominvalley": {
+    "hosts": [
+      "brutus.cs.ut.ee:2010",
+      "moomin.cs.ut.ee:2010",
+      "moomin.ee:2010",
+      "moomin.wcfauna.ee:2010"
+    ],
+    "name": "Moominvalley"
+  },
+  "mope-mansions": {
+    "hosts": [
+      "angst.mopemansions.org:2003"
+    ],
+    "name": "Mope Mansions"
+  },
+  "morning-star": {
+    "hosts": [
+      "dune.net:1286"
+    ],
+    "name": "Morning Star: Across the Horizon"
+  },
+  "mostly-harmless": {
+    "hosts": [
+      "harmless.ewtoo.org:4242"
+    ],
+    "name": "Mostly Harmless"
+  },
+  "mount-olympus": {
+    "hosts": [
+      "dune.net:2424"
+    ],
+    "name": "Mount Olympus"
+  },
+  "mpft": {
+    "hosts": [
+      "mpft.dhs.org:2010",
+      "pug.7thlevel.com:2010"
+    ],
+    "name": "Monty Python's Flying Talker"
+  },
+  "multiple-world": {
+    "hosts": [
+      "tdf.ca:6969"
+    ],
+    "name": "Multiple World"
+  },
+  "mumu-land": {
+    "hosts": [
+      "cronus.oanet.com:4321"
+    ],
+    "name": "MuMu Land"
+  },
+  "music-shack": {
+    "hosts": [
+      "sal.lamar.edu:7000"
+    ],
+    "name": "Music Shack"
+  },
+  "musicfest": {
+    "hosts": [
+      "cnknet.dyn.ml.org:5000"
+    ],
+    "name": "Musicfest"
+  },
+  "myanmar-talker": {
+    "hosts": [
+      "dune.net:3030",
+      "faradic.net:7000"
+    ],
+    "name": "Myanmar Talker"
+  },
+  "myst": {
+    "hosts": [
+      "myst.eu.org:4545",
+      "myst.talker.com:4545"
+    ],
+    "name": "Myst"
+  },
+  "mystic": {
+    "hosts": [
+      "kharduin.net:8005"
+    ],
+    "name": "Mystic"
+  },
+  "mystic-dreams": {
+    "hosts": [
+      "milliways.hyperglyphics.com:7000"
+    ],
+    "name": "Mystic Dreams"
+  },
+  "mystic-forces-of-evil": {
+    "hosts": [
+      "talker.com:8600"
+    ],
+    "name": "Mystic Forces of Evil"
+  },
+  "mystique": {
+    "hosts": [
+      "talker.com:4240"
+    ],
+    "name": "Mystique"
+  },
+  "myth-and-magic": {
+    "hosts": [
+      "magic.kicks-ass.org:4000"
+    ],
+    "name": "Myth And Magic"
+  },
+  "napstuff": {
+    "hosts": [
+      "tangent.dune.net:7000"
+    ],
+    "name": "Napstuff"
+  },
+  "national-securitydevision": {
+    "hosts": [
+      "midnight-realm.org:2345"
+    ],
+    "name": "National SecurityDevision"
+  },
+  "natural-wonders": {
+    "hosts": [
+      "talker.com:3210"
+    ],
+    "name": "Natural Wonders"
+  },
+  "natures-paradise": {
+    "hosts": [
+      "talker.com:5700"
+    ],
+    "name": "Nature's Paradise"
+  },
+  "necropolis": {
+    "hosts": [
+      "yabbs.phred.org:6660"
+    ],
+    "name": "Necropolis"
+  },
+  "necropolis-city": {
+    "hosts": [
+      "158.152.52.245:7000"
+    ],
+    "name": "Necropolis City"
+  },
+  "nemesis": {
+    "hosts": [
+      "simba.uppbro.se:3535"
+    ],
+    "name": "Nemesis"
+  },
+  "neo-chat": {
+    "hosts": [
+      "unix.neont.com:3456"
+    ],
+    "name": "Neo Chat"
+  },
+  "neon-nights": {
+    "hosts": [
+      "talker.com:8000"
+    ],
+    "name": "Neon Nights"
+  },
+  "new": {
+    "hosts": [
+      "darkstar.icdc.com:3000"
+    ],
+    "name": "New"
+  },
+  "next-millenium": {
+    "hosts": [
+      "talkers.skl.com:2544"
+    ],
+    "name": "Next Millenium"
+  },
+  "night-runners": {
+    "hosts": [
+      "nr.kelotz.net:2474"
+    ],
+    "name": "Night Runners"
+  },
+  "nirvana": {
+    "hosts": [
+      "talkers.skl.com:2000"
+    ],
+    "name": "Nirvana"
+  },
+  "noctropolis": {
+    "hosts": [
+      "broadsword.netdoor.com:9999"
+    ],
+    "name": "Noctropolis"
+  },
+  "nocturnal-island": {
+    "hosts": [
+      "bbs.signwave.com:6969"
+    ],
+    "name": "Nocturnal Island"
+  },
+  "north-america": {
+    "hosts": [
+      "talker.com:5500"
+    ],
+    "name": "North America"
+  },
+  "north-keep": {
+    "hosts": [
+      "dune.net:3333"
+    ],
+    "name": "North Keep"
+  },
+  "north-woods": {
+    "hosts": [
+      "ncohafmuta.com:6000"
+    ],
+    "name": "North Woods"
+  },
+  "nothing": {
+    "hosts": [
+      "cps211.cps.cmich.edu:3001"
+    ],
+    "name": "Nothing"
+  },
+  "nowhereland": {
+    "hosts": [
+      "nowhereland.dune.net:1234"
+    ],
+    "name": "NoWhereLand"
+  },
+  "nowhereland-216": {
+    "hosts": [
+      "216.172.181.2:9999",
+      "dune.net:1234"
+    ],
+    "name": "NoWhereLand"
+  },
+  "nuke-s-talker": {
+    "hosts": [
+      "leodas.com:2000"
+    ],
+    "name": "Nuke's Talker"
+  },
+  "nuthouse": {
+    "hosts": [
+      "pioneer.nevada.edu:7000"
+    ],
+    "name": "Nuthouse"
+  },
+  "nuts-r-us": {
+    "hosts": [
+      "talker.com:2525"
+    ],
+    "name": "Nuts-R-Us"
+  },
+  "oasis": {
+    "hosts": [
+      "oasis.mudservices.com:4242"
+    ],
+    "name": "Oasis"
+  },
+  "oasis-bigun": {
+    "hosts": [
+      "bigun.c-gate.net:9696",
+      "forest.subnigra.com:9696"
+    ],
+    "name": "Oasis"
+  },
+  "oblivion": {
+    "hosts": [
+      "obliv.zoit.net:6666"
+    ],
+    "name": "Oblivion"
+  },
+  "obsession": {
+    "hosts": [
+      "obs.electronic.co.uk:2010",
+      "obs.netkonect.com:2010"
+    ],
+    "name": "Obsession"
+  },
+  "oc": {
+    "hosts": [
+      "134.100.204.1:2600"
+    ],
+    "name": "OC"
+  },
+  "ocean": {
+    "hosts": [
+      "levant.cs.ohiou.edu:4000"
+    ],
+    "name": "Ocean"
+  },
+  "ocean-city": {
+    "hosts": [
+      "tb.yi.org:4444"
+    ],
+    "name": "Ocean City"
+  },
+  "ocean-home": {
+    "hosts": [
+      "talker.com:4000"
+    ],
+    "name": "Ocean Home"
+  },
+  "oddballz": {
+    "hosts": [
+      "figz.com:6969"
+    ],
+    "name": "Oddballz"
+  },
+  "olohof": {
+    "hosts": [
+      "olohof.et.tudelft.nl:2993"
+    ],
+    "name": "Olohof"
+  },
+  "olympia": {
+    "hosts": [
+      "funcity.ncats.net:7500"
+    ],
+    "name": "Olympia"
+  },
+  "olympus": {
+    "hosts": [
+      "bungle.spods.dcs.kcl.ac.uk:2123"
+    ],
+    "name": "Olympus"
+  },
+  "omega": {
+    "hosts": [
+      "dune.net:3200"
+    ],
+    "name": "Omega"
+  },
+  "on-distant-shores": {
+    "hosts": [
+      "lk.ceap.wcu.edu:1616"
+    ],
+    "name": "On Distant Shores"
+  },
+  "on-stage": {
+    "hosts": [],
+    "name": "On Stage"
+  },
+  "order": {
+    "hosts": [
+      "mergetel.com:3000"
+    ],
+    "name": "Order"
+  },
+  "outerspace": {
+    "hosts": [
+      "ncohafmuta.com:1234"
+    ],
+    "name": "Outerspace"
+  },
+  "outlaw-canyon": {
+    "hosts": [
+      "link.idlegames.com:7111"
+    ],
+    "name": "Outlaw Canyon"
+  },
+  "over-the-rainbow": {
+    "hosts": [
+      "rainbox.megalinx.net:5050"
+    ],
+    "name": "Over the Rainbow"
+  },
+  "oyaron-hill": {
+    "hosts": [
+      "witten.hartwick.edu:9669"
+    ],
+    "name": "Oyaron Hill"
+  },
+  "oz": {
+    "hosts": [
+      "oztalker.com:4000"
+    ],
+    "name": "OZ"
+  },
+  "pacific-paradise": {
+    "hosts": [
+      "maddhouse.com:9900"
+    ],
+    "name": "Pacific Paradise"
+  },
+  "painted-lady": {
+    "hosts": [
+      "dune.net:1839"
+    ],
+    "name": "Painted Lady"
+  },
+  "palace-of-pleasures": {
+    "hosts": [
+      "binhost.com:9990"
+    ],
+    "name": "Palace Of Pleasures"
+  },
+  "pale-moon": {
+    "hosts": [
+      "talker.com:9666"
+    ],
+    "name": "Pale Moon"
+  },
+  "pan-pipes": {
+    "hosts": [
+      "panpipes.org:6969",
+      "talker.com:4207"
+    ],
+    "name": "Pan Pipes"
+  },
+  "panorama": {
+    "hosts": [
+      "172.16.1.240:4321",
+      "193.128.134.29:4321"
+    ],
+    "name": "Panorama"
+  },
+  "paradigm-shift": {
+    "hosts": [
+      "dune.net:4560"
+    ],
+    "name": "Paradigm Shift"
+  },
+  "paradise": {
+    "hosts": [
+      "paradise.spodnet.org:2010",
+      "paradise.xxedgexx.com:9009",
+      "zepa.net:7000",
+      "zipcon.net:2010"
+    ],
+    "name": "Paradise"
+  },
+  "paradise-island": {
+    "hosts": [
+      "pdisland.eni.net:9999",
+      "stardust.mcs.clarkson.edu:9999",
+      "talker.com:9257"
+    ],
+    "name": "Paradise Island"
+  },
+  "paradise-lost": {
+    "hosts": [
+      "deneb.infinet.com:6777"
+    ],
+    "name": "Paradise Lost"
+  },
+  "paradox": {
+    "hosts": [
+      "paradox.talkers.net:4040",
+      "talker.com:4040"
+    ],
+    "name": "Paradox"
+  },
+  "paris-by-night": {
+    "hosts": [
+      "talker.com:3210"
+    ],
+    "name": "Paris By Night"
+  },
+  "parthenon": {
+    "hosts": [
+      "helios.spang.org.uk:4000"
+    ],
+    "name": "Parthenon"
+  },
+  "party-time": {
+    "hosts": [
+      "talker.com:7777"
+    ],
+    "name": "Party Time"
+  },
+  "pern": {
+    "hosts": [
+      "pern.dhs.org:1234",
+      "sidhe.wonderd.com:5000"
+    ],
+    "name": "Pern"
+  },
+  "ph": {
+    "hosts": [
+      "nethosting.net:6462"
+    ],
+    "name": "Paradise's Haven"
+  },
+  "pharcyde-cafe": {
+    "hosts": [
+      "woods.bch.uct.ac.za:3456"
+    ],
+    "name": "Pharcyde Cafe"
+  },
+  "phase": {
+    "hosts": [
+      "spod.org:5001"
+    ],
+    "name": "Phase"
+  },
+  "philadelphia": {
+    "hosts": [
+      "talker.com:7676"
+    ],
+    "name": "Philadelphia"
+  },
+  "pinwheels": {
+    "hosts": [
+      "ncohafmuta.com:5000",
+      "pw.misty.com:5000"
+    ],
+    "name": "PinWHeeLs"
+  },
+  "pirates": {
+    "hosts": [
+      "pirates.org.uk:3232"
+    ],
+    "name": "Pirates"
+  },
+  "pl-chat": {
+    "hosts": [
+      "amber.org.uk:9990"
+    ],
+    "name": "PL Chat"
+  },
+  "playground": {
+    "hosts": [
+      "magic.netdtw.com:2060"
+    ],
+    "name": "Playground"
+  },
+  "playground-too": {
+    "hosts": [
+      "pgtoo.org:2060"
+    ],
+    "name": "Playground Too"
+  },
+  "playing-field": {
+    "hosts": [
+      "argo.umn.edu:5000"
+    ],
+    "name": "Playing Field"
+  },
+  "pods-inn": {
+    "hosts": [
+      "blackbox.wonderd.com:4444",
+      "linux.syspac.com:5000"
+    ],
+    "name": "Pod's Inn"
+  },
+  "polaris": {
+    "hosts": [
+      "yerevan.acp.da.ru:3456"
+    ],
+    "name": "Polaris"
+  },
+  "police-squad": {
+    "hosts": [
+      "policesquad.ewtoo.org:5900"
+    ],
+    "name": "Police Squad!"
+  },
+  "polster": {
+    "hosts": [
+      "bungle.spods.dcs.kcl.ac.uk:2123"
+    ],
+    "name": "Polster"
+  },
+  "ponder": {
+    "hosts": [
+      "ponder.idlegames.com:5678"
+    ],
+    "name": "Ponder"
+  },
+  "pooh": {
+    "hosts": [
+      "vw1.chem.et.ee:6666"
+    ],
+    "name": "Pooh"
+  },
+  "poop": {
+    "hosts": [
+      "whispers.org:3333"
+    ],
+    "name": "PooP!"
+  },
+  "portugal-medieval": {
+    "hosts": [
+      "talkerspt.no-ip.org:10000"
+    ],
+    "name": "Portugal Medieval"
+  },
+  "post-partum": {
+    "hosts": [
+      "stimpy.2y.net:3000"
+    ],
+    "name": "Post Partum"
+  },
+  "post-partum-oi": {
+    "hosts": [
+      "oi.liquid.spod.org:3000"
+    ],
+    "name": "Post Partum"
+  },
+  "pothole": {
+    "hosts": [
+      "dune.net:7777"
+    ],
+    "name": "Pothole"
+  },
+  "power-world": {
+    "hosts": [
+      "hott.com:8000"
+    ],
+    "name": "Power World"
+  },
+  "prelude": {
+    "hosts": [
+      "prelude.netdoor.com:5000"
+    ],
+    "name": "Prelude"
+  },
+  "pride": {
+    "hosts": [
+      "206.136.17.84:4040"
+    ],
+    "name": "PRIDE!"
+  },
+  "prisoner": {
+    "hosts": [
+      "linux2.cms.shu.ac.uk:5678"
+    ],
+    "name": "Prisoner"
+  },
+  "project-x": {
+    "hosts": [
+      "projectx.ath.cx:6666",
+      "zipcon.net:4444"
+    ],
+    "name": "Project X"
+  },
+  "psychedelic-sunrise": {
+    "hosts": [
+      "navajo.dtcc.edu:5000"
+    ],
+    "name": "Psychedelic Sunrise"
+  },
+  "pure-exxtacy": {
+    "hosts": [
+      "ncohafmuta.com:7074"
+    ],
+    "name": "Pure Exxtacy"
+  },
+  "purgatori": {
+    "hosts": [
+      "purgatori.palsson.net:10000"
+    ],
+    "name": "Purgatori"
+  },
+  "purple-goo": {
+    "hosts": [
+      "genesis.skl.com:2292"
+    ],
+    "name": "Purple Goo"
+  },
+  "purple-haze": {
+    "hosts": [
+      "rome.servint.com:3000"
+    ],
+    "name": "Purple Haze"
+  },
+  "q": {
+    "hosts": [
+      "q.talker.ee:6666"
+    ],
+    "name": "Q"
+  },
+  "quakeworld2000": {
+    "hosts": [
+      "xt.hsik.edu.ee:23"
+    ],
+    "name": "QuakeWorld2000"
+  },
+  "quantum": {
+    "hosts": [
+      "206.230.41.250:7000"
+    ],
+    "name": "Quantum"
+  },
+  "queen-vic": {
+    "hosts": [
+      "qv.ml.org:7000",
+      "vic.emap.com:7000"
+    ],
+    "name": "Queen Vic"
+  },
+  "quickening": {
+    "hosts": [
+      "wells.bathl.westnet.net.uk:4040"
+    ],
+    "name": "Quickening"
+  },
+  "rainforest": {
+    "hosts": [
+      "nile.intac.com:4040"
+    ],
+    "name": "RainForest"
+  },
+  "rdw": {
+    "hosts": [
+      "ewtoo.org:5000",
+      "rdw.org.uk:5000"
+    ],
+    "name": "Red Dwarf"
+  },
+  "reality": {
+    "hosts": [
+      "talker.com:9007",
+      "techwiz.dynip.com:5000"
+    ],
+    "name": "Reality"
+  },
+  "reality-bytes": {
+    "hosts": [
+      "servint.com:8686"
+    ],
+    "name": "Reality Bytes"
+  },
+  "realm-of-the-seeker": {
+    "hosts": [
+      "talker.com:8246"
+    ],
+    "name": "Realm Of The Seeker"
+  },
+  "redclaw": {
+    "hosts": [
+      "redclaw.org.uk:2000"
+    ],
+    "name": "RedClaw"
+  },
+  "remote-control": {
+    "hosts": [
+      "benden.erols.com:6666"
+    ],
+    "name": "Remote Control"
+  },
+  "republic": {
+    "hosts": [
+      "republic.snowplains.org:4001"
+    ],
+    "name": "Republic"
+  },
+  "republic-inn": {
+    "hosts": [
+      "cybermac.com:4200"
+    ],
+    "name": "Republic Inn"
+  },
+  "resort": {
+    "hosts": [
+      "evans.cudenver.edu:2323",
+      "evans.denver.colorado.edu:2323",
+      "resort.org:2323"
+    ],
+    "name": "The Resort"
+  },
+  "resort-city-of-venna": {
+    "hosts": [
+      "dune.net:7600"
+    ],
+    "name": "Resort City of Venna"
+  },
+  "retro-bar": {
+    "hosts": [
+      "rb.kelotz.net:1981"
+    ],
+    "name": "Retro Bar"
+  },
+  "retro-chat": {
+    "hosts": [],
+    "name": "Retro Chat"
+  },
+  "return-to-paradise": {
+    "hosts": [
+      "bbs.signwave.com:3333",
+      "hearts.signwave.com:3333"
+    ],
+    "name": "Return to Paradise"
+  },
+  "reunion": {
+    "hosts": [
+      "reuniontalker.co.uk:4000"
+    ],
+    "name": "Reunion"
+  },
+  "revival": {
+    "hosts": [
+      "69.30.233.59:7779",
+      "revival.pgplus.org:8000",
+      "revival.talkerhome.com:7779",
+      "revivaltalker.com:7779",
+      "revivaltalker.ga:7779",
+      "talker.pgplus.org:8000"
+    ],
+    "name": "Revival"
+  },
+  "ri-ra-the-talker": {
+    "hosts": [
+      "rira.dune.net:2087"
+    ],
+    "name": "Ri-Ra The Talker"
+  },
+  "rjs": {
+    "hosts": [
+      "rj.ravensoft.com:2048"
+    ],
+    "name": "RJ's"
+  },
+  "road-trip": {
+    "hosts": [
+      "ncohafmuta.com:6669",
+      "talkers.skl.com:6669"
+    ],
+    "name": "Road Trip"
+  },
+  "roadkill": {
+    "hosts": [
+      "194.204.0.1:5555"
+    ],
+    "name": "Roadkill"
+  },
+  "rocky-connection": {
+    "hosts": [
+      "magneta.donet.com:3456"
+    ],
+    "name": "Rocky Connection"
+  },
+  "rome": {
+    "hosts": [
+      "dune.net:6050",
+      "talker.com:6050"
+    ],
+    "name": "Rome"
+  },
+  "rugrats": {
+    "hosts": [
+      "snafu.net.au:7500"
+    ],
+    "name": "Rugrats"
+  },
+  "russia": {
+    "hosts": [
+      "iae.nsk.su:3000"
+    ],
+    "name": "Russia"
+  },
+  "s2k": {
+    "hosts": [
+      "atlantis.sk:",
+      "atlantis.talker.sk:",
+      "sass.jg.ee:2010"
+    ],
+    "name": "Sasslantis 2000"
+  },
+  "safari": {
+    "hosts": [
+      "safari.megalinx.net:7979",
+      "user1.megalinx.net:7979"
+    ],
+    "name": "Safari"
+  },
+  "sanctuary": {
+    "hosts": [
+      "sanctuary.mpls.mn.us:7300"
+    ],
+    "name": "Sanctuary"
+  },
+  "satellite-of-love": {
+    "hosts": [
+      "khazad-dum.ccsi.com:1807",
+      "rootaction.net:1807",
+      "talker.com:3050"
+    ],
+    "name": "Satellite of Love"
+  },
+  "savannah": {
+    "hosts": [
+      "savannah.ml.org:1111"
+    ],
+    "name": "Savannah"
+  },
+  "sc": {
+    "hosts": [
+      "amber.org.uk:2000",
+      "scarlet-citadel.co.uk:2000",
+      "scarlet.eu.org:2000"
+    ],
+    "name": "Scarlet Citadel"
+  },
+  "scarlet": {
+    "hosts": [
+      "amber.org.uk:2000",
+      "scarlet.a-h.net:23"
+    ],
+    "name": "Scarlet"
+  },
+  "school-chat": {
+    "hosts": [
+      "talker.com:8100"
+    ],
+    "name": "School Chat"
+  },
+  "sci-fi-world": {
+    "hosts": [
+      "scifi.rtbm.net:1701"
+    ],
+    "name": "Sci Fi World"
+  },
+  "scout-talk": {
+    "hosts": [
+      "dryn.kharduin.net:1908"
+    ],
+    "name": "Scout Talk"
+  },
+  "sea-of-tranquility": {
+    "hosts": [
+      "bankswith.apollotrust.com:7000"
+    ],
+    "name": "Sea of Tranquility"
+  },
+  "secrets": {
+    "hosts": [
+      "205.171.56.10:7000"
+    ],
+    "name": "Secrets"
+  },
+  "sektor": {
+    "hosts": [
+      "sektor.hg.edu.ee:5555"
+    ],
+    "name": "Sektor"
+  },
+  "selene": {
+    "hosts": [
+      "talker.com:9930"
+    ],
+    "name": "Selene"
+  },
+  "selva-ii": {
+    "hosts": [
+      "alumni.dee.uc.pt:9999"
+    ],
+    "name": "Selva II"
+  },
+  "selva-virtual": {
+    "hosts": [
+      "cognitio.no-ip.org:9999",
+      "portugal-virtual.org:6969",
+      "selva.grogue.org:8888"
+    ],
+    "name": "Selva Virtual"
+  },
+  "seraglio": {
+    "hosts": [
+      "littled.kingsnet.com:2222"
+    ],
+    "name": "Seraglio"
+  },
+  "serentiy": {
+    "hosts": [
+      "amber.org.uk:2307"
+    ],
+    "name": "Serentiy"
+  },
+  "seven-realms": {
+    "hosts": [
+      "talker.org:4500"
+    ],
+    "name": "Seven Realms"
+  },
+  "seventh-heaven": {
+    "hosts": [
+      "lod.com:1998",
+      "talker.com:9800"
+    ],
+    "name": "Seventh Heaven"
+  },
+  "shades-of-blue": {
+    "hosts": [
+      "dune.net:4321"
+    ],
+    "name": "Shades of Blue"
+  },
+  "shadow-lands": {
+    "hosts": [
+      "talker.com:8800"
+    ],
+    "name": "Shadow Lands"
+  },
+  "shadow-realms": {
+    "hosts": [
+      "shadowrealms.org:2323",
+      "shadows.netsync.net:2323",
+      "talker.com:7070"
+    ],
+    "name": "Shadow Realms"
+  },
+  "shangrila": {
+    "hosts": [
+      "talker.jasc.net:7000"
+    ],
+    "name": "Shangrila"
+  },
+  "shell-matrix": {
+    "hosts": [
+      "chat.shell-matrix.com:2223",
+      "shellmatrix.ovh:2223",
+      "sm.kelotz.net:2223"
+    ],
+    "name": "Shell Matrix"
+  },
+  "sherwood-forest": {
+    "hosts": [
+      "rnuts.cybermac.net:7000"
+    ],
+    "name": "Sherwood Forest"
+  },
+  "shogun": {
+    "hosts": [
+      "empireone.net:6116",
+      "rn101139.wcu.edu:2112"
+    ],
+    "name": "Shogun"
+  },
+  "siege": {
+    "hosts": [
+      "talkers.skl.com:3030"
+    ],
+    "name": "Siege"
+  },
+  "silent-screams": {
+    "hosts": [
+      "talker.silentscreams.com:7000"
+    ],
+    "name": "Silent Screams"
+  },
+  "silver-circle": {
+    "hosts": [
+      "cachenet.com:1919",
+      "canadagaming.com:9191",
+      "talker.com:1919",
+      "talker.com:9191"
+    ],
+    "name": "Silver Circle"
+  },
+  "sim-city": {
+    "hosts": [
+      "talker.com:8200",
+      "zepa.net:8200"
+    ],
+    "name": "Sim City"
+  },
+  "sin-city": {
+    "hosts": [
+      "bbs.signwave.com:5000",
+      "talker.com:3200"
+    ],
+    "name": "Sin City"
+  },
+  "slap-shot": {
+    "hosts": [
+      "dune.net:5500"
+    ],
+    "name": "Slap Shot"
+  },
+  "sleepy-dungeon": {
+    "hosts": [
+      "dungeon.sleepy.net:5013"
+    ],
+    "name": "Sleepy Dungeon"
+  },
+  "sleepy-forest": {
+    "hosts": [
+      "forest.sleepy.net:5010"
+    ],
+    "name": "Sleepy Forest"
+  },
+  "sleepy-general": {
+    "hosts": [
+      "general.sleepy.net:5000"
+    ],
+    "name": "Sleepy General"
+  },
+  "sleepy-iwbf": {
+    "hosts": [
+      "206.54.38.11:5000"
+    ],
+    "name": "Sleepy IWBF"
+  },
+  "sleepy-mens-corner": {
+    "hosts": [
+      "men.sleepy.net:5020"
+    ],
+    "name": "Sleepy Men's Corner"
+  },
+  "sleepy-mystic-castle": {
+    "hosts": [
+      "mystic.sleepy.net:5007"
+    ],
+    "name": "Sleepy Mystic Castle"
+  },
+  "sleepy-ocean-port": {
+    "hosts": [
+      "206.54.38.11:5003"
+    ],
+    "name": "Sleepy Ocean Port"
+  },
+  "sleepy-womens-lib": {
+    "hosts": [
+      "women.sleepy.net:5001"
+    ],
+    "name": "Sleepy Women's Lib"
+  },
+  "smack-down-hotel": {
+    "hosts": [
+      "subnigra.com:6969"
+    ],
+    "name": "Smack Down Hotel"
+  },
+  "snowcrash": {
+    "hosts": [
+      "kharduin.net:2112",
+      "syrinx.rsabbs.com:2112"
+    ],
+    "name": "Snowcrash"
+  },
+  "soaring-emporium": {
+    "hosts": [
+      "louise.netpower.no:3280",
+      "ztalker.homelinux.com:5000",
+      "ztalker.netpower.no:3280"
+    ],
+    "name": "Soaring Emporium"
+  },
+  "somewhere-else": {
+    "hosts": [
+      "wibble.merlin.net:2010",
+      "www.cvent.net:2010"
+    ],
+    "name": "Somewhere Else"
+  },
+  "somewhere-in-time": {
+    "hosts": [
+      "pyrotechnics.com:4444"
+    ],
+    "name": "Somewhere In Time"
+  },
+  "sommerland": {
+    "hosts": [
+      "talker.com:5555"
+    ],
+    "name": "Sommerland"
+  },
+  "sommerland-ii": {
+    "hosts": [
+      "talker.com:5555"
+    ],
+    "name": "Sommerland II"
+  },
+  "south-park": {
+    "hosts": [
+      "dune.net:1515",
+      "talkers.skl.com:5555"
+    ],
+    "name": "South Park"
+  },
+  "southern-comfort": {
+    "hosts": [
+      "nickel.dbscom.com:8000"
+    ],
+    "name": "Southern Comfort"
+  },
+  "southern-sanity": {
+    "hosts": [
+      "my-harmonix.com:2224"
+    ],
+    "name": "Southern Sanity"
+  },
+  "southpark": {
+    "hosts": [
+      "cybermac.net:4500"
+    ],
+    "name": "Southpark"
+  },
+  "southwest": {
+    "hosts": [
+      "averis.org:9999"
+    ],
+    "name": "SouthWest"
+  },
+  "sp": {
+    "hosts": [
+      "mayhem.chu.cam.ac.uk:3456",
+      "snowplains.enquiries.com:3456",
+      "snowplains.org:3456",
+      "squeak.fitz.cam.ac.uk:3456"
+    ],
+    "name": "Snowplains"
+  },
+  "space-runner": {
+    "hosts": [
+      "hope.cc.strath.ac.uk:4321"
+    ],
+    "name": "Space Runner"
+  },
+  "spaceboy-s-multiple-worlds-demon-knight": {
+    "hosts": [
+      "conan.ids.net:8882"
+    ],
+    "name": "Spaceboy's Multiple Worlds: Demon Knight"
+  },
+  "spaceboy-s-multiple-worlds-planet-m": {
+    "hosts": [
+      "conan.ids.net:8881"
+    ],
+    "name": "Spaceboy's Multiple Worlds: Planet M"
+  },
+  "spaceboy-s-multiple-worlds-tower-of-high-sorcery": {
+    "hosts": [
+      "conan.ids.net:8888"
+    ],
+    "name": "Spaceboy's Multiple Worlds: Tower of High Sorcery"
+  },
+  "spaghetti-house": {
+    "hosts": [
+      "155.185.1.15:5050"
+    ],
+    "name": "Spaghetti House"
+  },
+  "speedway": {
+    "hosts": [
+      "talker.com:7888"
+    ],
+    "name": "Speedway"
+  },
+  "spellbinder": {
+    "hosts": [
+      "talker.com:9990",
+      "talker.com:9999"
+    ],
+    "name": "Spellbinder"
+  },
+  "spellbound": {
+    "hosts": [
+      "206.54.38.248:8000"
+    ],
+    "name": "Spellbound"
+  },
+  "spiderweb": {
+    "hosts": [
+      "dragon.palni.edu:5555"
+    ],
+    "name": "SpiderWeb"
+  },
+  "spod-org": {
+    "hosts": [
+      "spod.org:2010"
+    ],
+    "name": "Spod.org"
+  },
+  "sprawls": {
+    "hosts": [
+      "sprawls.electronic.co.uk:2053"
+    ],
+    "name": "Sprawls"
+  },
+  "spy-vs-spy": {
+    "hosts": [
+      "fujit.cx:4000"
+    ],
+    "name": "Spy vs Spy"
+  },
+  "st-james-haven": {
+    "hosts": [
+      "stjames.ml.org:6969"
+    ],
+    "name": "St James' Haven"
+  },
+  "stairway-to-heaven": {
+    "hosts": [
+      "talker.com:2550"
+    ],
+    "name": "Stairway To Heaven"
+  },
+  "star": {
+    "hosts": [
+      "star.sjf.stuba.sk:7000"
+    ],
+    "name": "Star"
+  },
+  "star-trek": {
+    "hosts": [
+      "eeek.org.uk:1701"
+    ],
+    "name": "Star Trek"
+  },
+  "star-trek-resurrection": {
+    "hosts": [
+      "str.mushland.com:1701"
+    ],
+    "name": "Star Trek: Resurrection"
+  },
+  "star-wars-the-rebels": {
+    "hosts": [
+      "cosmo.marymount.edu:5000"
+    ],
+    "name": "Star Wars: The Rebels"
+  },
+  "starship": {
+    "hosts": [
+      "starship.megalinx.net:4567"
+    ],
+    "name": "StarShip"
+  },
+  "state-of-confusion-university": {
+    "hosts": [
+      "talker.com:3500",
+      "talker.com:3501"
+    ],
+    "name": "State of Confusion University"
+  },
+  "sterling-black-dagger": {
+    "hosts": [
+      "206.245.154.72:5012"
+    ],
+    "name": "Sterling's Black Dagger"
+  },
+  "sterling-mountain-ranch": {
+    "hosts": [
+      "ncohafmuta.com:5013",
+      "talker.com:5013"
+    ],
+    "name": "Sterling's Mountain Ranch"
+  },
+  "sterling-sacred-stone": {
+    "hosts": [
+      "206.245.154.72:5011"
+    ],
+    "name": "Sterling's Sacred Stone"
+  },
+  "sterling-surfside-inn": {
+    "hosts": [
+      "206.245.154.72:5010"
+    ],
+    "name": "Sterling's Surfside Inn"
+  },
+  "stevo-s-spodshack": {
+    "hosts": [
+      "z-ha-dum.stunion.strath.ac.uk:7777"
+    ],
+    "name": "Stevo's Spodshack"
+  },
+  "stingray": {
+    "hosts": [
+      "rome.servint.com:5000"
+    ],
+    "name": "Stingray"
+  },
+  "stonewall-cafe": {
+    "hosts": [
+      "medsys.med.wayne.edu:7000"
+    ],
+    "name": "The Stonewall Cafe (Women's Space)"
+  },
+  "storm": {
+    "hosts": [
+      "talkers.skl.com:3333"
+    ],
+    "name": "Storm"
+  },
+  "storm-chaser-central": {
+    "hosts": [
+      "166.66.34.42:7000"
+    ],
+    "name": "Storm Chaser Central"
+  },
+  "strawberry-fields-forever": {
+    "hosts": [
+      "talker.com:4500"
+    ],
+    "name": "Strawberry Fields Forever"
+  },
+  "street-dreams": {
+    "hosts": [
+      "shell.dialnet.net:6500",
+      "talker.com:6550"
+    ],
+    "name": "Street Dreams"
+  },
+  "suncastle": {
+    "hosts": [
+      "ncohafmuta.com:9000"
+    ],
+    "name": "SunCastle"
+  },
+  "surfers": {
+    "hosts": [
+      "muscle.rai.kcl.ac.uk:4242",
+      "nix.mechnet.liv.ac.uk:4242",
+      "surfers.fysh.org:4242",
+      "surfers.org:4242",
+      "surfers.spods.co.uk:4242"
+    ],
+    "name": "Surfers"
+  },
+  "surfside-inn": {
+    "hosts": [
+      "206.245.154.72:8900"
+    ],
+    "name": "Surfside Inn"
+  },
+  "swantis": {
+    "hosts": [
+      "lintilla.df.lth.se:6040"
+    ],
+    "name": "Swantis"
+  },
+  "sweet-dreams": {
+    "hosts": [
+      "shell.dialnet.net:6500"
+    ],
+    "name": "Sweet Dreams"
+  },
+  "swix-chat": {
+    "hosts": [
+      "swix.ch:2001"
+    ],
+    "name": "SWiX-Chat"
+  },
+  "tadiiri": {
+    "hosts": [
+      "dune.net:4100"
+    ],
+    "name": "Tadiiri"
+  },
+  "tainted-love": {
+    "hosts": [
+      "escargot.com:4000"
+    ],
+    "name": "Tainted Love"
+  },
+  "taj-mahal": {
+    "hosts": [
+      "login.tmahal.com:9000"
+    ],
+    "name": "Taj Mahal"
+  },
+  "talho": {
+    "hosts": [
+      "alfa.ist.utl.pt:7000"
+    ],
+    "name": "Talho"
+  },
+  "talk-of-the-town": {
+    "hosts": [
+      "tott.enyc.org.uk:8688"
+    ],
+    "name": "Talk of the Town"
+  },
+  "tanelorn": {
+    "hosts": [
+      "talkers.skl.com:2345"
+    ],
+    "name": "Tanelorn"
+  },
+  "tanelorn-s-playground": {
+    "hosts": [
+      "tanelorn.ewtoo.org:3456"
+    ],
+    "name": "Tanelorn's Playground"
+  },
+  "tardis": {
+    "hosts": [
+      "sirens.net:3000",
+      "tardis.linex.com:3000"
+    ],
+    "name": "Tardis"
+  },
+  "tardis-2": {
+    "hosts": [
+      "linex1.linex.com:7000"
+    ],
+    "name": "Tardis 2"
+  },
+  "tartu": {
+    "hosts": [
+      "193.40.11.12:4002"
+    ],
+    "name": "Tartu"
+  },
+  "tasmania": {
+    "hosts": [
+      "draconic.fyremoon.net:2424",
+      "ncoharmuta.com:2424"
+    ],
+    "name": "Tasmania"
+  },
+  "tavern-at-the-end-of-the-universe": {
+    "hosts": [
+      "stud-mailer.uni-marberg.de:7777"
+    ],
+    "name": "The Tavern (at the End of the Universe)"
+  },
+  "teardrop": {
+    "hosts": [
+      "benden.erols.com:5555"
+    ],
+    "name": "Teardrop"
+  },
+  "tel-aran-rhiod": {
+    "hosts": [
+      "numb.selah.net:4747"
+    ],
+    "name": "Tel'aran'rhiod"
+  },
+  "telecafe": {
+    "hosts": [
+      "telecafe.com:9000"
+    ],
+    "name": "Telecafe"
+  },
+  "temple": {
+    "hosts": [
+      "lod.com:2005"
+    ],
+    "name": "Temple"
+  },
+  "temple-2k": {
+    "hosts": [
+      "storm.blue-lightning.co.uk:2222",
+      "temple2k.org:2222"
+    ],
+    "name": "Temple 2K"
+  },
+  "temple-of-slack": {
+    "hosts": [
+      "prairiedog.cs.indiana.edu:2323"
+    ],
+    "name": "Temple of Slack"
+  },
+  "teranet": {
+    "hosts": [
+      "tera.dune.net:9111"
+    ],
+    "name": "Teranet"
+  },
+  "teranet-tera": {
+    "hosts": [
+      "tera.dune.net:9111"
+    ],
+    "name": "Teranet"
+  },
+  "terminal-v": {
+    "hosts": [
+      "spodbox.ehche.ac.uk:2345"
+    ],
+    "name": "Terminal V"
+  },
+  "terminus": {
+    "hosts": [
+      "amber.org.uk:6556"
+    ],
+    "name": "Terminus"
+  },
+  "terrortower": {
+    "hosts": [
+      "eola.ao.net:9000"
+    ],
+    "name": "TeRRoRtoWeR"
+  },
+  "tethys": {
+    "hosts": [
+      "ewtoo.org:3333"
+    ],
+    "name": "Tethys"
+  },
+  "the-19th-hole": {
+    "hosts": [
+      "zeek.murlin.com:2020"
+    ],
+    "name": "The 19th Hole"
+  },
+  "the-abyss": {
+    "hosts": [
+      "abyss.talker.com:6669",
+      "gate.imaginary.com:7000"
+    ],
+    "name": "The Abyss"
+  },
+  "the-airport": {
+    "hosts": [
+      "airprt.ml.org:3210",
+      "eeek.org.uk:4321"
+    ],
+    "name": "The Airport"
+  },
+  "the-black-cat": {
+    "hosts": [
+      "joe.to:7283",
+      "talker.com:2112",
+      "talker.com:2114"
+    ],
+    "name": "The Black Cat"
+  },
+  "the-blue-light-district": {
+    "hosts": [
+      "bld.ml.org:4321"
+    ],
+    "name": "The Blue Light District"
+  },
+  "the-borg-collective": {
+    "hosts": [
+      "borgc.ml.org:6000",
+      "borgcollective.ml.org:6000",
+      "eeek.org.uk:6666"
+    ],
+    "name": "The Borg Collective"
+  },
+  "the-bottomless-pit": {
+    "hosts": [
+      "pit.enyc.org.uk:7422"
+    ],
+    "name": "The Bottomless Pit"
+  },
+  "the-camp-ground": {
+    "hosts": [
+      "skl.com:2267"
+    ],
+    "name": "The Camp Ground"
+  },
+  "the-candy-store": {
+    "hosts": [
+      "dune.net:6428"
+    ],
+    "name": "The Candy Store"
+  },
+  "the-castle": {
+    "hosts": [
+      "athens.serverint.com:4014",
+      "dune.net:3500"
+    ],
+    "name": "The Castle"
+  },
+  "the-caverns": {
+    "hosts": [
+      "caverns.citycom.net:5050"
+    ],
+    "name": "The Caverns"
+  },
+  "the-caves": {
+    "hosts": [
+      "louise.netpower.no:3279",
+      "ztalker.homelinux.com:3279"
+    ],
+    "name": "The Caves"
+  },
+  "the-chatting-zone": {
+    "hosts": [
+      "reliant.lasermoon.co.uk:8342",
+      "tcz.anglianet.co.uk:8342",
+      "tcz.galaxsw.co.uk:8342",
+      "thechattingzone.uk:8342"
+    ],
+    "name": "The Chatting Zone"
+  },
+  "the-city": {
+    "hosts": [
+      "kitten.ndscs.nodak.edu:1977",
+      "ncats.newaygo.mi.us:7000",
+      "toybox.infomagic.com:4567"
+    ],
+    "name": "The City"
+  },
+  "the-club": {
+    "hosts": [
+      "net2.intserv.com:6075",
+      "vogue.anyland.com:3313"
+    ],
+    "name": "The Club"
+  },
+  "the-concert": {
+    "hosts": [
+      "gadget.newaygo.mi.us:8000",
+      "muc.muohio.edu:6500"
+    ],
+    "name": "The Concert"
+  },
+  "the-cruise": {
+    "hosts": [
+      "ohms.electronic.co.uk:4242"
+    ],
+    "name": "The Cruise"
+  },
+  "the-crusade": {
+    "hosts": [
+      "lod.com:9999"
+    ],
+    "name": "The Crusade"
+  },
+  "the-crypt": {
+    "hosts": [
+      "amber.org.uk:6660",
+      "churchnet2.uscm.ac.uk:6660",
+      "mamaclaus.opup.org:4242"
+    ],
+    "name": "The Crypt"
+  },
+  "the-crystal-labyrinth": {
+    "hosts": [
+      "magic.kicks-ass.org:4000"
+    ],
+    "name": "The Crystal Labyrinth"
+  },
+  "the-cult": {
+    "hosts": [
+      "cult.meep.org:6666",
+      "cult.talkers.org:6666"
+    ],
+    "name": "The Cult"
+  },
+  "the-dark-abyss": {
+    "hosts": [
+      "thedarkabyss.talker.com:4444"
+    ],
+    "name": "The Dark Abyss"
+  },
+  "the-dark-ages": {
+    "hosts": [
+      "darkages.darkfantastic.net:2121",
+      "tdf.ca:2121"
+    ],
+    "name": "The Dark Ages"
+  },
+  "the-dark-naga": {
+    "hosts": [
+      "maddhouse.com:4000"
+    ],
+    "name": "The Dark Naga"
+  },
+  "the-darkside-of-nothing": {
+    "hosts": [
+      "talkers.skl.com:6868"
+    ],
+    "name": "The DarkSide of Nothing"
+  },
+  "the-dating-game": {
+    "hosts": [
+      "talker.com:5959",
+      "the-dating-game.net:5959"
+    ],
+    "name": "The Dating Game"
+  },
+  "the-diner": {
+    "hosts": [
+      "obsidian.king.ac.uk:2222"
+    ],
+    "name": "The Diner"
+  },
+  "the-dockyard": {
+    "hosts": [
+      "dragonworld.ath.cx:4000",
+      "wooooooooooooooy.com:4000"
+    ],
+    "name": "The Dockyard"
+  },
+  "the-dominion": {
+    "hosts": [
+      "dominion.net.uk:2468"
+    ],
+    "name": "The Dominion"
+  },
+  "the-downtown": {
+    "hosts": [
+      "downtown.notnet.co.uk:5051",
+      "talker.com:8500"
+    ],
+    "name": "The Downtown"
+  },
+  "the-dreaming": {
+    "hosts": [
+      "thebishop.ne.mediaone.net:7777"
+    ],
+    "name": "The Dreaming"
+  },
+  "the-dungeon": {
+    "hosts": [
+      "stud-mailer.uni-marburg.de:7575"
+    ],
+    "name": "The Dungeon"
+  },
+  "the-edge-of-darkness": {
+    "hosts": [
+      "edge.ofdarkness.net:2001"
+    ],
+    "name": "The Edge of Darkness"
+  },
+  "the-eleventh-kingdom": {
+    "hosts": [
+      "gobbyland.co.uk:5000"
+    ],
+    "name": "The Eleventh Kingdom"
+  },
+  "the-elysium": {
+    "hosts": [
+      "cig.co.uk:1234",
+      "ewtoo.org:2222"
+    ],
+    "name": "The Elysium"
+  },
+  "the-enchanted-village": {
+    "hosts": [
+      "bbs.signwave.com:5555"
+    ],
+    "name": "The Enchanted Village"
+  },
+  "the-family": {
+    "hosts": [
+      "bugsy.it.gvsu.edu:1923"
+    ],
+    "name": "The Family"
+  },
+  "the-farm": {
+    "hosts": [
+      "dune.net:3300",
+      "shell.acmenet.net:7010",
+      "sycotic-asylum.com:3300"
+    ],
+    "name": "The Farm"
+  },
+  "the-forever-beyond": {
+    "hosts": [
+      "foreverbeyond.org:7000",
+      "scott.luther.edu:7000",
+      "tfb.dhs.org:7000"
+    ],
+    "name": "The Forever Beyond"
+  },
+  "the-forum": {
+    "hosts": [
+      "net2.intserv.com:7000"
+    ],
+    "name": "The Forum"
+  },
+  "the-funk": {
+    "hosts": [
+      "the-funk.net:7000"
+    ],
+    "name": "The Funk"
+  },
+  "the-future": {
+    "hosts": [
+      "future.wavetech.net:4321",
+      "futurecode.net:2121"
+    ],
+    "name": "The Future"
+  },
+  "the-gathering": {
+    "hosts": [
+      "137.73.8.13:5000",
+      "gathering.org.uk:5000",
+      "tg.spods.dcs.kcl.ac.uk:5000"
+    ],
+    "name": "The Gathering"
+  },
+  "the-gimp": {
+    "hosts": [
+      "puzlebox.dynip.com:7777",
+      "redclaw.org.uk:7777"
+    ],
+    "name": "The Gimp"
+  },
+  "the-globe": {
+    "hosts": [
+      "talker.com:9050",
+      "talker.com:9052"
+    ],
+    "name": "The Globe"
+  },
+  "the-grange": {
+    "hosts": [
+      "orangey-beard.csc.stu.mmu.ac.uk:3232"
+    ],
+    "name": "The Grange"
+  },
+  "the-green-room": {
+    "hosts": [
+      "rootaction.net:9999"
+    ],
+    "name": "The Green Room"
+  },
+  "the-guide": {
+    "hosts": [
+      "engr.latech.edu:4000"
+    ],
+    "name": "The Guide"
+  },
+  "the-hideout": {
+    "hosts": [
+      "elvis.allencol.edu:4321",
+      "hideout.sunfire.org:4321"
+    ],
+    "name": "The Hideout"
+  },
+  "the-high-note": {
+    "hosts": [
+      "ncohafmuta.com:7800"
+    ],
+    "name": "The High Note"
+  },
+  "the-hive": {
+    "hosts": [
+      "hive.yuss.org:5000",
+      "hivechat.net:6000"
+    ],
+    "name": "The Hive"
+  },
+  "the-hotel": {
+    "hosts": [
+      "hotel.dune.net:6969"
+    ],
+    "name": "The Hotel"
+  },
+  "the-hotel-of-desire": {
+    "hosts": [
+      "199.3.14.3:7006"
+    ],
+    "name": "The Hotel of Desire"
+  },
+  "the-hundred-acre-woods": {
+    "hosts": [
+      "hambleton.net:1111",
+      "mytalker.org:1111"
+    ],
+    "name": "The Hundred Acre Woods"
+  },
+  "the-icezone": {
+    "hosts": [
+      "genesis.skl.com:6666"
+    ],
+    "name": "The Icezone"
+  },
+  "the-inner-circle": {
+    "hosts": [
+      "paintbox.dircon.co.uk:4040",
+      "tdf.ca:8888"
+    ],
+    "name": "The Inner Circle"
+  },
+  "the-institution": {
+    "hosts": [
+      "ligtel.com:2600",
+      "ns.kconline.com:2600"
+    ],
+    "name": "The Institution"
+  },
+  "the-island-of-livonia": {
+    "hosts": [
+      "talker.alexx.net:3730"
+    ],
+    "name": "The Island of Livonia"
+  },
+  "the-jaffa-cake-talker": {
+    "hosts": [
+      "adams.bathl.westnet.net.uk:4040",
+      "jaffa.custard.org:4040",
+      "spod.org:4040"
+    ],
+    "name": "The Jaffa Cake Talker"
+  },
+  "the-jolly-butt": {
+    "hosts": [
+      "aldus.northnet.org:3400"
+    ],
+    "name": "The Jolly Butt"
+  },
+  "the-jungle": {
+    "hosts": [
+      "net2.intserv.com:3000",
+      "talker.com:3050"
+    ],
+    "name": "The Jungle"
+  },
+  "the-jyhad": {
+    "hosts": [
+      "crust.flevel.co.uk:6666"
+    ],
+    "name": "The Jyhad"
+  },
+  "the-kraal": {
+    "hosts": [
+      "kraal.cis.co.az:5000"
+    ],
+    "name": "The Kraal"
+  },
+  "the-lair": {
+    "hosts": [
+      "talker.com:7890"
+    ],
+    "name": "The Lair"
+  },
+  "the-land-of-mu": {
+    "hosts": [
+      "mumu.oanet.com:4321"
+    ],
+    "name": "The Land of Mu"
+  },
+  "the-leisure-zone": {
+    "hosts": [
+      "leisure.omnifarious.org:3000",
+      "omnifarious.mn.org:3000"
+    ],
+    "name": "The Leisure Zone"
+  },
+  "the-lonesome-october": {
+    "hosts": [
+      "dilbert.shawnee.edu:3000"
+    ],
+    "name": "The Lonesome October"
+  },
+  "the-looney-bin": {
+    "hosts": [
+      "talkers.skl.com:6868"
+    ],
+    "name": "The Looney Bin"
+  },
+  "the-lost-highway": {
+    "hosts": [
+      "funcity.newaygo.mi.us:6660"
+    ],
+    "name": "The Lost Highway"
+  },
+  "the-love-nest": {
+    "hosts": [
+      "hawkeye.signwave.com:6667"
+    ],
+    "name": "The Love Nest"
+  },
+  "the-lownge": {
+    "hosts": [
+      "temple2k.org:7777"
+    ],
+    "name": "The Lownge"
+  },
+  "the-magic-toaster": {
+    "hosts": [
+      "sirius.zepa.net:8500"
+    ],
+    "name": "The Magic Toaster"
+  },
+  "the-magical-journey": {
+    "hosts": [
+      "journey.ml.org:1308"
+    ],
+    "name": "The Magical Journey"
+  },
+  "the-mansion": {
+    "hosts": [
+      "themansion.ml.org:8080"
+    ],
+    "name": "The Mansion"
+  },
+  "the-masquerade": {
+    "hosts": [
+      "205.232.151.35:8888"
+    ],
+    "name": "The Masquerade"
+  },
+  "the-matrix": {
+    "hosts": [
+      "206.245.154.72:6666"
+    ],
+    "name": "The Matrix"
+  },
+  "the-meadow": {
+    "hosts": [
+      "asimov.flevel.co.uk:9090"
+    ],
+    "name": "The Meadow"
+  },
+  "the-metaverse": {
+    "hosts": [
+      "innismir.sweet.com:4242"
+    ],
+    "name": "The Metaverse"
+  },
+  "the-mine": {
+    "hosts": [
+      "wwww.nu:7777"
+    ],
+    "name": "The Mine"
+  },
+  "the-mob": {
+    "hosts": [
+      "eeek.org.uk:2442"
+    ],
+    "name": "The Mob"
+  },
+  "the-movie-megaplex": {
+    "hosts": [
+      "talker.com:7000",
+      "talker.com:7002"
+    ],
+    "name": "The Movie Megaplex"
+  },
+  "the-necrolith": {
+    "hosts": [
+      "figz.com:2000"
+    ],
+    "name": "The Necrolith"
+  },
+  "the-neon-umbra": {
+    "hosts": [
+      "dune.net:4560",
+      "neonumbra.lycanthrope.org:4561"
+    ],
+    "name": "The Neon Umbra"
+  },
+  "the-neverending-story": {
+    "hosts": [
+      "tdf.ca:1955"
+    ],
+    "name": "The Neverending Story"
+  },
+  "the-new-republic": {
+    "hosts": [
+      "talker.com:2000"
+    ],
+    "name": "The New Republic"
+  },
+  "the-new-world": {
+    "hosts": [
+      "talker.com:9003"
+    ],
+    "name": "The New World"
+  },
+  "the-oak-tree-house": {
+    "hosts": [
+      "talker.oaktree.co.uk:23",
+      "toth.org.uk:23"
+    ],
+    "name": "The Oak Tree House"
+  },
+  "the-observatory": {
+    "hosts": [
+      "rodeo.uwyo.edu:7000"
+    ],
+    "name": "The Observatory"
+  },
+  "the-opium-den": {
+    "hosts": [
+      "204.132.158.10:1234"
+    ],
+    "name": "The Opium Den"
+  },
+  "the-order": {
+    "hosts": [
+      "mergetel.com:3000"
+    ],
+    "name": "The Order"
+  },
+  "the-ottawa-fair": {
+    "hosts": [
+      "fair.wonderd.com:3000",
+      "geckotech.com:5000",
+      "magmacom.com:5000"
+    ],
+    "name": "The Ottawa Fair"
+  },
+  "the-outer-limits": {
+    "hosts": [
+      "talkernet.net:9000"
+    ],
+    "name": "The Outer Limits"
+  },
+  "the-party": {
+    "hosts": [
+      "talkerworld.com:5050"
+    ],
+    "name": "The Party"
+  },
+  "the-phantom-menace": {
+    "hosts": [
+      "amber.org.uk:2468"
+    ],
+    "name": "The Phantom Menace"
+  },
+  "the-place-of-dolphins": {
+    "hosts": [],
+    "name": "The Place of Dolphins"
+  },
+  "the-plane-of-animals": {
+    "hosts": [
+      "planes.org:4206",
+      "planes.org:4208"
+    ],
+    "name": "The Plane of Animals"
+  },
+  "the-plane-of-darkness": {
+    "hosts": [
+      "planes.org:4210",
+      "planes.org:4213"
+    ],
+    "name": "The Plane of Darkness"
+  },
+  "the-plane-of-extroversion": {
+    "hosts": [
+      "planes.org:4205"
+    ],
+    "name": "The Plane of Extroversion"
+  },
+  "the-plane-of-love": {
+    "hosts": [
+      "planes.org:4204"
+    ],
+    "name": "The Plane of Love"
+  },
+  "the-plane-of-madness": {
+    "hosts": [
+      "planes.org:4203"
+    ],
+    "name": "The Plane of Madness"
+  },
+  "the-plane-of-magic": {
+    "hosts": [
+      "planes.org:4202",
+      "planes.org:4206"
+    ],
+    "name": "The Plane of Magic"
+  },
+  "the-plane-of-men": {
+    "hosts": [
+      "planes.org:4202",
+      "planes.org:4208"
+    ],
+    "name": "The Plane of Men"
+  },
+  "the-plane-of-peace": {
+    "hosts": [
+      "planes.org:4209"
+    ],
+    "name": "The Plane of Peace"
+  },
+  "the-plane-of-wisdom": {
+    "hosts": [
+      "planes.org:4201"
+    ],
+    "name": "The Plane of Wisdom"
+  },
+  "the-plane-of-women": {
+    "hosts": [
+      "planes.org:4201",
+      "planes.org:4207"
+    ],
+    "name": "The Plane of Women"
+  },
+  "the-playground": {
+    "hosts": [
+      "piglet.success.net:2060"
+    ],
+    "name": "The Playground"
+  },
+  "the-politburo": {
+    "hosts": [],
+    "name": "The Politburo"
+  },
+  "the-polyester-lounge": {
+    "hosts": [
+      "gobears.berkeley.edu:6666"
+    ],
+    "name": "The Polyester Lounge"
+  },
+  "the-portal": {
+    "hosts": [
+      "xavier.varmm.com:6900"
+    ],
+    "name": "The Portal"
+  },
+  "the-portcullis": {
+    "hosts": [
+      "159.91.49.76:5000"
+    ],
+    "name": "The Portcullis"
+  },
+  "the-promised-land": {
+    "hosts": [
+      "dune.net:5999",
+      "rs6000.zgs.com:8888"
+    ],
+    "name": "The Promised Land"
+  },
+  "the-pub": {
+    "hosts": [
+      "doughnuts.co.uk:4000"
+    ],
+    "name": "The Pub"
+  },
+  "the-rainbow-room": {
+    "hosts": [
+      "lintilla.df.lth.se:6040"
+    ],
+    "name": "The Rainbow Room"
+  },
+  "the-realm-of-lothos": {
+    "hosts": [
+      "realm.signwave.com:6660"
+    ],
+    "name": "The Realm of Lothos"
+  },
+  "the-reference-desk": {
+    "hosts": [
+      "208.200.226.3:6000"
+    ],
+    "name": "The Reference Desk"
+  },
+  "the-rose-maze": {
+    "hosts": [
+      "talker.foobarhouse.com:3040"
+    ],
+    "name": "The Rose Maze"
+  },
+  "the-seas": {
+    "hosts": [
+      "bugsy.it.gvsu.edu:1971",
+      "galjoen.cs.vu.nl:1971"
+    ],
+    "name": "The Seas"
+  },
+  "the-shadowgate": {
+    "hosts": [
+      "tangent.dune.net:3333"
+    ],
+    "name": "The ShadowGate"
+  },
+  "the-slide": {
+    "hosts": [
+      "patriot.net:5000"
+    ],
+    "name": "The Slide"
+  },
+  "the-slime-pit": {
+    "hosts": [
+      "admin.flevel.co.uk:3000"
+    ],
+    "name": "The Slime Pit"
+  },
+  "the-slopes": {
+    "hosts": [
+      "slopes.mhv.net:3000"
+    ],
+    "name": "The Slopes"
+  },
+  "the-sport-zone": {
+    "hosts": [
+      "lintilla.df.lth.se:4050"
+    ],
+    "name": "The Sport Zone"
+  },
+  "the-storm": {
+    "hosts": [
+      "tassiedemononline.org:5000"
+    ],
+    "name": "The Storm"
+  },
+  "the-subway": {
+    "hosts": [
+      "chat.islandnet.com:4321"
+    ],
+    "name": "The Subway"
+  },
+  "the-sugar-shack": {
+    "hosts": [
+      "sugarshack.dune.net:1313"
+    ],
+    "name": "The Sugar Shack"
+  },
+  "the-summercamp": {
+    "hosts": [
+      "polypc47.chem.rug.nl:5000"
+    ],
+    "name": "The Summercamp"
+  },
+  "the-sunsetstrip": {
+    "hosts": [
+      "martin.carthage.edu:3000"
+    ],
+    "name": "The SunsetStrip"
+  },
+  "the-sushi-bar": {
+    "hosts": [
+      "talker.com:8080"
+    ],
+    "name": "The Sushi Bar"
+  },
+  "the-talker": {
+    "hosts": [
+      "hbjcom.nl.eu.org:4242",
+      "thetalker.org:4242"
+    ],
+    "name": "The Talker"
+  },
+  "the-talker-of-matti": {
+    "hosts": [
+      "matti.talker.ee:9999"
+    ],
+    "name": "The Talker of Matti"
+  },
+  "the-tavern": {
+    "hosts": [
+      "andromeda.mt.ic.ac.uk:3456"
+    ],
+    "name": "The Tavern"
+  },
+  "the-tedder": {
+    "hosts": [
+      "user1.megalinx.net:5555"
+    ],
+    "name": "The Tedder"
+  },
+  "the-tower": {
+    "hosts": [
+      "vivid.net:8008"
+    ],
+    "name": "The Tower"
+  },
+  "the-tropics": {
+    "hosts": [
+      "134.241.143.4:5000",
+      "talker.com:7500",
+      "tropics.ml.org:5000"
+    ],
+    "name": "The Tropics"
+  },
+  "the-urge": {
+    "hosts": [
+      "talker.com:4567"
+    ],
+    "name": "The Urge"
+  },
+  "the-valley": {
+    "hosts": [
+      "thevalley.eporcupine.co.uk:1234"
+    ],
+    "name": "The Valley"
+  },
+  "the-village": {
+    "hosts": [
+      "ubervillage.org:3131",
+      "village.pb.net:5000"
+    ],
+    "name": "The Village"
+  },
+  "the-vineyard": {
+    "hosts": [
+      "207.89.0.40.:4242",
+      "thevineyard.org:4242",
+      "vineyard.igc.net:4242"
+    ],
+    "name": "The Vineyard"
+  },
+  "the-void": {
+    "hosts": [
+      "benland.muc.edu:5555"
+    ],
+    "name": "The Void"
+  },
+  "the-vortex": {
+    "hosts": [
+      "funcity.newago.mi.us:6969"
+    ],
+    "name": "The Vortex"
+  },
+  "the-whitehouse": {
+    "hosts": [
+      "whitehouse.dune.net:8000"
+    ],
+    "name": "The Whitehouse"
+  },
+  "the-wilderness": {
+    "hosts": [
+      "206.135.49.8:1414",
+      "student-h48.at.utm.edu:2000"
+    ],
+    "name": "The Wilderness"
+  },
+  "the-zoo": {
+    "hosts": [
+      "jag.ntrek.com:2952",
+      "thezoo.ncohafmuta.com:2222",
+      "thezoo.org:2222"
+    ],
+    "name": "The Zoo"
+  },
+  "theatre-des-vampires": {
+    "hosts": [],
+    "name": "Theatre Des Vampires"
+  },
+  "theatre-in-the-round": {
+    "hosts": [
+      "acad.stedwards.edu:4444"
+    ],
+    "name": "Theatre in the Round"
+  },
+  "thebes": {
+    "hosts": [
+      "funcity.org:9000"
+    ],
+    "name": "Thebes"
+  },
+  "theme-park": {
+    "hosts": [
+      "totally.dappy.com:7050"
+    ],
+    "name": "Theme Park"
+  },
+  "tierra-promesa": {
+    "hosts": [
+      "kharduin.net:8003"
+    ],
+    "name": "Tierra Promesa"
+  },
+  "tilt": {
+    "hosts": [
+      "ewtoo.org:6667"
+    ],
+    "name": "TiLT"
+  },
+  "time-worlds": {
+    "hosts": [
+      "tworlds.telmaron.com:7777"
+    ],
+    "name": "Time Worlds"
+  },
+  "timeless": {
+    "hosts": [
+      "hemi.com:6776"
+    ],
+    "name": "Timeless"
+  },
+  "tmp": {
+    "hosts": [
+      "tmp.talkerhost.com:3000",
+      "wombat.tirsek.com:4000"
+    ],
+    "name": "The Meeting Place"
+  },
+  "tombstone": {
+    "hosts": [
+      "andromeda.mt.ic.ac.uk:3000",
+      "tombstone.ml.org:1860"
+    ],
+    "name": "Tombstone"
+  },
+  "toon-town": {
+    "hosts": [
+      "talker.com:6020"
+    ],
+    "name": "Toon Town"
+  },
+  "tornado-alley": {
+    "hosts": [
+      "166.66.34.42:3000",
+      "dune.net:7700"
+    ],
+    "name": "Tornado Alley"
+  },
+  "tower": {
+    "hosts": [
+      "host.vivid.net:8008"
+    ],
+    "name": "Tower"
+  },
+  "townsquare": {
+    "hosts": [
+      "dave.fhsu.edu:5050"
+    ],
+    "name": "TownSquare"
+  },
+  "toy-story": {
+    "hosts": [
+      "talker.jasc.net:6699"
+    ],
+    "name": "Toy Story"
+  },
+  "tpm-ii": {
+    "hosts": [
+      "yerevan.acp.da.ru:2468"
+    ],
+    "name": "TPM-II"
+  },
+  "trauma-bay": {
+    "hosts": [
+      "talker.com:2850"
+    ],
+    "name": "Trauma Bay"
+  },
+  "treetops": {
+    "hosts": [
+      "polgas.ps.admu.edu.ph:5000"
+    ],
+    "name": "TreeTops"
+  },
+  "trekker-s-rest": {
+    "hosts": [
+      "tr3.org:3000",
+      "trekkers-rest.org.uk:3000"
+    ],
+    "name": "Trekker's Rest"
+  },
+  "trouble": {
+    "hosts": [
+      "hambleton.net:6969"
+    ],
+    "name": "Trouble"
+  },
+  "troubled-waters": {
+    "hosts": [
+      "imshosting.nl:9999"
+    ],
+    "name": "Troubled Waters"
+  },
+  "truefriends": {
+    "hosts": [
+      "mr-chatterbox.allness.net:3000",
+      "truefriends.org.uk:3000"
+    ],
+    "name": "TrueFriends"
+  },
+  "trump": {
+    "hosts": [
+      "furrymuck.com:8888"
+    ],
+    "name": "FurryMUCK"
+  },
+  "tulac": {
+    "hosts": [
+      "etwoo.org:5600"
+    ],
+    "name": "Tulac"
+  },
+  "turf": {
+    "hosts": [
+      "figz.com:3307",
+      "turf.org:4000"
+    ],
+    "name": "Turf"
+  },
+  "tv-studio": {
+    "hosts": [
+      "kirk.dnaco.net:5000"
+    ],
+    "name": "TV Studio"
+  },
+  "twd": {
+    "hosts": [
+      "slack.nosuchluck.net:7879",
+      "slack.nosuchluck.net:7979",
+      "theworld.org:7979",
+      "toybox.infomagic.com:7979",
+      "vivid.net:7979",
+      "world.vivid.net:7979"
+    ],
+    "name": "The World"
+  },
+  "twilight-zone": {
+    "hosts": [
+      "falco.kuci.uci.edu:5000",
+      "tzone.ddns.net:5000",
+      "tzone.homeip.net:5000",
+      "tzone.kuci.org:5000",
+      "wopr.gsm.uci.edu:5000"
+    ],
+    "name": "Twilight Zone"
+  },
+  "tws": {
+    "hosts": [
+      "talker.rekka.net:4242"
+    ],
+    "name": "TW's Talker"
+  },
+  "typo-town": {
+    "hosts": [
+      "talker.com:6666",
+      "typotown.net:6666"
+    ],
+    "name": "Typo Town"
+  },
+  "tyson-s-corner": {
+    "hosts": [
+      "catskill.com:5000",
+      "talker.com:9797"
+    ],
+    "name": "Tyson's Corner"
+  },
+  "uber": {
+    "hosts": [
+      "uberworld.ml.org:2020",
+      "uberworld.org:2020",
+      "uberworld.org:2021"
+    ],
+    "name": "Uberworld"
+  },
+  "uglymug": {
+    "hosts": [
+      "uglymug.org.uk:6239"
+    ],
+    "name": "UglyMUG"
+  },
+  "under-the-big-top": {
+    "hosts": [
+      "206.153.44.70:3000"
+    ],
+    "name": "Under the Big Top"
+  },
+  "under-the-canopy": {
+    "hosts": [
+      "talkernet.net:2000"
+    ],
+    "name": "Under the Canopy"
+  },
+  "under-the-sky": {
+    "hosts": [
+      "maddhouse.com:8000"
+    ],
+    "name": "Under the Sky"
+  },
+  "underground": {
+    "hosts": [
+      "yerevan.acp.da.ru:4523"
+    ],
+    "name": "Underground"
+  },
+  "undersea-adventure": {
+    "hosts": [
+      "shell.acmenet.net:7030"
+    ],
+    "name": "Undersea Adventure"
+  },
+  "underworld": {
+    "hosts": [
+      "dismayl.demon.co.uk:2010",
+      "tower.vivid.net:8008",
+      "underworld.demon.co.uk:2010",
+      "underworld.jilted.com:2011",
+      "underworld.pizza.org:2010"
+    ],
+    "name": "Underworld"
+  },
+  "unforgiven": {
+    "hosts": [
+      "talker.com:3307"
+    ],
+    "name": "Unforgiven"
+  },
+  "unicorn-haven": {
+    "hosts": [
+      "bigmouth.hot1.net:7000"
+    ],
+    "name": "Unicorn Haven"
+  },
+  "unitopia": {
+    "hosts": [
+      "unitopia.uni-stuttgart.de:3333"
+    ],
+    "name": "Unitopia"
+  },
+  "universe": {
+    "hosts": [
+      "universe.tirsek.com:2631"
+    ],
+    "name": "Universe"
+  },
+  "university": {
+    "hosts": [
+      "virtual-cafe.com:2000"
+    ],
+    "name": "University"
+  },
+  "unixpunx-chat": {
+    "hosts": [
+      "chat.unixpunx.org:50"
+    ],
+    "name": "unixpunx chat"
+  },
+  "unknown": {
+    "hosts": [
+      "ewtoo.org:5252",
+      "newt.vallnet.com:4040"
+    ],
+    "name": "Unknown"
+  },
+  "unreal": {
+    "hosts": [
+      "amber.org.uk:7777",
+      "unreal.snowplains.org:7777"
+    ],
+    "name": "Unreal"
+  },
+  "up-above-it": {
+    "hosts": [
+      "up-above-it.org:9999"
+    ],
+    "name": "Up above it"
+  },
+  "uss-enterprise-ncc-1701-d": {
+    "hosts": [
+      "benden.net:1701",
+      "ncc.spod.org:1701"
+    ],
+    "name": "USS Enterprise NCC-1701-D"
+  },
+  "utopia": {
+    "hosts": [
+      "paintbox.dircon.co.uk:4444",
+      "talker.com:2020",
+      "utopia.clara.net:4444"
+    ],
+    "name": "Utopia"
+  },
+  "utopia-parkway": {
+    "hosts": [
+      "blacktape.cs.uchicago.edu:3000"
+    ],
+    "name": "Utopia Parkway"
+  },
+  "val": {
+    "hosts": [
+      "ewtoo.org:2345",
+      "valdemar.ewtoo.org:2345",
+      "valdemar.org:2345"
+    ],
+    "name": "Valdemar"
+  },
+  "vampire-haven": {
+    "hosts": [
+      "abyss.bcl.net:6666"
+    ],
+    "name": "Vampire Haven"
+  },
+  "vanalinna": {
+    "hosts": [
+      "apollos.ttu.ee:9999"
+    ],
+    "name": "Vanalinna"
+  },
+  "vega": {
+    "hosts": [
+      "vegas.cep.net:7979"
+    ],
+    "name": "Vega$"
+  },
+  "vice-versa": {
+    "hosts": [
+      "cps213.cps.cmich.edu:1965"
+    ],
+    "name": "Vice Versa"
+  },
+  "virtual-city": {
+    "hosts": [
+      "random.cc.ttu.ee:5555"
+    ],
+    "name": "Virtual City"
+  },
+  "virtual-oneonta": {
+    "hosts": [
+      "gunner.wpe.com:3000"
+    ],
+    "name": "Virtual Oneonta"
+  },
+  "virtual-world": {
+    "hosts": [
+      "login.arq.net:3283"
+    ],
+    "name": "Virtual World"
+  },
+  "vision-quest": {
+    "hosts": [
+      "talker.com:6000"
+    ],
+    "name": "Vision Quest"
+  },
+  "volcanic-isle": {
+    "hosts": [
+      "shell.acmenet.net:7040"
+    ],
+    "name": "Volcanic Isle"
+  },
+  "walt": {
+    "hosts": [
+      "genesis.skl.com:6969"
+    ],
+    "name": "Walt"
+  },
+  "wank": {
+    "hosts": [
+      "ft.furtoonia.net:9999"
+    ],
+    "name": "FurToonia"
+  },
+  "warp": {
+    "hosts": [
+      "194.6.101.12:3001"
+    ],
+    "name": "Warp"
+  },
+  "warrnambool": {
+    "hosts": [
+      "snafu.net.au:4200"
+    ],
+    "name": "Warrnambool"
+  },
+  "waste": {
+    "hosts": [
+      "culturalwasteland.tv:4000"
+    ],
+    "name": "Cultural Wasteland"
+  },
+  "wastelands": {
+    "hosts": [
+      "brockhouse.com:6000"
+    ],
+    "name": "Wastelands"
+  },
+  "way-of-the-force": {
+    "hosts": [
+      "interport.net:4000",
+      "talker.com:7000",
+      "talkernet.net:7000"
+    ],
+    "name": "Way of the Force"
+  },
+  "way-out-west": {
+    "hosts": [
+      "talker.com:2574"
+    ],
+    "name": "Way Out West"
+  },
+  "weave-s-world": {
+    "hosts": [
+      "deranged.student.umd.edu:7000"
+    ],
+    "name": "Weave's World"
+  },
+  "wentworth": {
+    "hosts": [
+      "amber.org.uk:4321"
+    ],
+    "name": "Wentworth"
+  },
+  "werewood-forest": {
+    "hosts": [
+      "werewood.signwave.com:6000"
+    ],
+    "name": "Werewood Forest"
+  },
+  "western-world": {
+    "hosts": [
+      "western.mytalker.org:2010"
+    ],
+    "name": "Western World"
+  },
+  "whatever": {
+    "hosts": [
+      "164.116.34.2:3000"
+    ],
+    "name": "Whatever"
+  },
+  "whatsomatta-u": {
+    "hosts": [
+      "dante.dune.net:1500"
+    ],
+    "name": "Whatsomatta U"
+  },
+  "whispers-in-the-dark": {
+    "hosts": [
+      "whispers.org:4000"
+    ],
+    "name": "Whispers in the Dark"
+  },
+  "whitewolf": {
+    "hosts": [],
+    "name": "Whitewolf"
+  },
+  "whodunit": {
+    "hosts": [
+      "talker.com:4260"
+    ],
+    "name": "WhoDunIt"
+  },
+  "whole-year-inn": {
+    "hosts": [
+      "sycotic-asylum.com:3300"
+    ],
+    "name": "Whole Year Inn"
+  },
+  "wild-bills-watering-hole": {
+    "hosts": [
+      "128.180.98.86:4000"
+    ],
+    "name": "Wild Bill's Watering Hole"
+  },
+  "wild-west": {
+    "hosts": [
+      "talker.com:6500"
+    ],
+    "name": "Wild West"
+  },
+  "wilderland": {
+    "hosts": [
+      "maddhouse.com:9999"
+    ],
+    "name": "Wilderland"
+  },
+  "wilderness-chat": {
+    "hosts": [
+      "wilderness.homeip.net:4000"
+    ],
+    "name": "Wilderness Chat"
+  },
+  "windy-city": {
+    "hosts": [
+      "wc.68k.org:7777",
+      "windycity.megalinx.net:7777"
+    ],
+    "name": "Windy City"
+  },
+  "winter-s-edge": {
+    "hosts": [
+      "winter.mushpark.com:3000"
+    ],
+    "name": "Winter's Edge"
+  },
+  "wizard-s-castle": {
+    "hosts": [
+      "ztalker.homelinux.com:3277"
+    ],
+    "name": "Wizard's Castle"
+  },
+  "wjjm": {
+    "hosts": [
+      "talker.com:9250"
+    ],
+    "name": "WJJM"
+  },
+  "woodstock": {
+    "hosts": [
+      "dodo.crown.net:7777"
+    ],
+    "name": "Woodstock"
+  },
+  "writers-bbs-chat": {
+    "hosts": [
+      "talker.com:3334"
+    ],
+    "name": "Writer's BBS Chat"
+  },
+  "x": {
+    "hosts": [
+      "becker1.u.washington.edu:2424"
+    ],
+    "name": "X"
+  },
+  "x-files": {
+    "hosts": [
+      "xfiles.dune.net:8888"
+    ],
+    "name": "X-Files"
+  },
+  "xanth": {
+    "hosts": [
+      "talker.com:4279"
+    ],
+    "name": "Xanth"
+  },
+  "xonia": {
+    "hosts": [
+      "ncohafmuta.com:3000"
+    ],
+    "name": "Xonia"
+  },
+  "xtc": {
+    "hosts": [
+      "ipgnet.com:6969"
+    ],
+    "name": "XTC"
+  },
+  "xtreme": {
+    "hosts": [
+      "nether.net:6669"
+    ],
+    "name": "Xtreme"
+  },
+  "yat": {
+    "hosts": [
+      "yat.penguintek.net:7000",
+      "yat.yi.org:7000"
+    ],
+    "name": "YAT"
+  },
+  "yoe-cafe": {
+    "hosts": [
+      "the-next-girl.ils.nwu.edu:7000"
+    ],
+    "name": "YOE Cafe"
+  },
+  "your-world": {
+    "hosts": [
+      "talker.com:9002"
+    ],
+    "name": "Your World"
+  },
+  "yuss": {
+    "hosts": [
+      "yuss.net:5000"
+    ],
+    "name": "Yuss"
+  },
+  "zeta": {
+    "hosts": [
+      "zeta..org:3456",
+      "zeta.aquilae.org:3456"
+    ],
+    "name": "Zeta Aquilae"
+  },
+  "zhanaroth": {
+    "hosts": [
+      "silver.ucs.indiane.edu:1200"
+    ],
+    "name": "Zhanaroth"
+  },
+  "zodiac": {
+    "hosts": [
+      "abyss.bcl.net:5000"
+    ],
+    "name": "Zodiac"
+  },
+  "zp": {
+    "hosts": [
+      "zmc-place.enyc.org.uk:8682"
+    ],
+    "name": "zmc-place"
+  }
+}

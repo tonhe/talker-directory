@@ -1,0 +1,32 @@
+{
+  "id": "the-oak-tree-house",
+  "name": "The Oak Tree House",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "The Oaktree-house is a talker 'for Acorn users to talk about Acorny things'. It aims to be a nice place to talk, without the abusive language etc. often seen elsewhere. Anyone can log in, but if you use the talker regularly you are encouraged to get an account (which is free).",
+  "website": null,
+  "opened": null,
+  "closed": 2018,
+  "hosts": [
+    {
+      "host": "talker.oaktree.co.uk",
+      "port": 23,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "toth.org.uk",
+      "port": 23,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

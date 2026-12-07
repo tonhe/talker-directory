@@ -1,0 +1,32 @@
+{
+  "id": "pods-inn",
+  "name": "Pod's Inn",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "joot",
+    "family": null
+  },
+  "description": "Pod's Inn is a JOOT based talker that welcome users of all ages. We are striving to have a good talker that will welcome new users, and make them feel at home! We would appreciate your stopping by, and giving us a try. And tell them Footsie personaly invited you! I am there quite often. I'd be glad to see you! Thanks:)",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "blackbox.wonderd.com",
+      "port": 4444,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "linux.syspac.com",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

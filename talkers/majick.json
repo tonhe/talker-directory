@@ -1,0 +1,24 @@
+{
+  "id": "majick",
+  "name": "Majick",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "A talker based on the majicks of the talker universe,..many new coding and commands,..bustling little place,..not to old,..come join us at Majick.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "lod.com",
+      "port": 9000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

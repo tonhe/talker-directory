@@ -1,0 +1,6531 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-07T04:00:29.798Z",
+  "talkers": [
+    {
+      "id": "14ad",
+      "name": "14AD - The Roman World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "36-chambers",
+      "name": "36 Chambers",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "50-miles-underground",
+      "name": "50 Miles Underground",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "a-good-buzz",
+      "name": "A Good Buzz",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "a-pallid-moon",
+      "name": "A Pallid Moon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "abbey-road",
+      "name": "Abbey Road",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "aberration",
+      "name": "Aberration",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "above-the-clouds",
+      "name": "Above The Clouds",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "absolute",
+      "name": "Absolute",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "acadia",
+      "name": "Acadia",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "acme-looniversity",
+      "name": "Acme Looniversity",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "addicted",
+      "name": "Addicted",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "addictive",
+      "name": "Addictive",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "aetheria",
+      "name": "Aetheria",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "afmp",
+      "name": "AFMP",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "afterdark",
+      "name": "AfterDARK",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "afterdeath",
+      "name": "AfterDEATH",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "airshow",
+      "name": "Airshow",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "alcatraz",
+      "name": "Alcatraz",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria: of the Flesh and Spirit",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "alice-s-looking-glass",
+      "name": "Alice's Looking Glass",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "alien-nation",
+      "name": "Alien Nation",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "allisonia",
+      "name": "Allisonia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "alpha-chat",
+      "name": "Alpha Chat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "alpha-house",
+      "name": "Alpha House",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "altered-beasts",
+      "name": "AlTeReD BeAsTs",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "america",
+      "name": "America",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "american-romance",
+      "name": "American Romance",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "amiga-forever",
+      "name": "Amiga Forever",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "amnesia-house",
+      "name": "Amnesia House",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "anarchy",
+      "name": "Anarchy",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ancient-realms",
+      "name": "Ancient Realms",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ancient-worlds",
+      "name": "Ancient Worlds",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "animal-house",
+      "name": "Animal House",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "ansalon",
+      "name": "Ansalon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "anukka",
+      "name": "Anukka",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "aotearoa",
+      "name": "Aotearoa",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "aphrodite",
+      "name": "ApHrOdItE",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "appeal-s-chat-rooms",
+      "name": "Appeal's chat rooms",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "area-51",
+      "name": "Area 51",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "argoed",
+      "name": "Argoed",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "astral-planes",
+      "name": "Astral Planes",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "asylum",
+      "name": "Asylum",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ateam",
+      "name": "The A-Team",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "atlantis",
+      "name": "Atlantis (SK)",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "atlantis-ii",
+      "name": "Atlantis II",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "atlantis-org",
+      "name": "Atlantis",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "atomic-gardens",
+      "name": "Atomic Gardens",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "attitude",
+      "name": "Attitude",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "austin-chat",
+      "name": "Austin Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "avalon",
+      "name": "Avalon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "avalon-isle",
+      "name": "Avalon Isle",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "avalon-mists",
+      "name": "Avalon Mists",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "averis",
+      "name": "Averis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "b-h-s",
+      "name": "B.H.S.",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "babylon",
+      "name": "Babylon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "backstage",
+      "name": "Backstage",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "backyard",
+      "name": "Backyard",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bag-end",
+      "name": "Bag End",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ballpark",
+      "name": "Ballpark",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "bare-necessities",
+      "name": "Bare Necessities",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "baren-touhk",
+      "name": "Baren Touhk",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "barenaked-on-ice",
+      "name": "Barenaked On Ice",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "batcave",
+      "name": "Batcave",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "battletech-the-frontier-lands",
+      "name": "Battletech: The Frontier Lands",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bc",
+      "name": "Blame Canada",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "beach",
+      "name": "Beach",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "beatbox",
+      "name": "Beatbox",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bedlam",
+      "name": "Bedlam",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "belle-s-sanctuary",
+      "name": "Belle's Sanctuary",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "beyond-the-grave",
+      "name": "Beyond the Grave",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bhs",
+      "name": "BHS",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "bicol-channel",
+      "name": "Bicol Channel",
+      "family": "nuts",
+      "hosts": [
+        {
+          "host": "bc.kelotz.net",
+          "port": 2018,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "big-top",
+      "name": "Big Top",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bimini-bay",
+      "name": "Bimini Bay",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "black-forest",
+      "name": "Black Forest",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "black-hawk",
+      "name": "Black Hawk",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "black-jade",
+      "name": "Black Jade",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "blink",
+      "name": "Blink",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bloodrose-manor",
+      "name": "Bloodrose Manor",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bloodstones-gorean-haven",
+      "name": "Bloodstone's Gorean Haven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "blue-juice",
+      "name": "Blue Juice",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "blue-note",
+      "name": "Blue Note",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "blue-ridge",
+      "name": "Blue Ridge",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "boar-s-nest",
+      "name": "Boar's Nest",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "boardwalk",
+      "name": "Boardwalk",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bobnet",
+      "name": "BOBNet",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bohemia",
+      "name": "Bohemia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bombay",
+      "name": "Bombay",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bondage-bay",
+      "name": "Bondage Bay",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "bonds-of-beauty",
+      "name": "Bonds of Beauty",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "bored-the-talker",
+      "name": "Bored, The Talker",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "brecktown",
+      "name": "Brecktown",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "brew-city",
+      "name": "Brew City",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "brigandine",
+      "name": "Brigandine",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "brigandine.org",
+          "port": 9390,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "brock-university",
+      "name": "Brock University",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "budweiser",
+      "name": "Budweiser",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "burbs",
+      "name": "The 'Burbs",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "cactus",
+      "name": "Cactus",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "cactus-creek",
+      "name": "Cactus Creek",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "cafe",
+      "name": "Cafe",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cafe-charabia",
+      "name": "Cafe Charabia",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "caged-heat",
+      "name": "Caged Heat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "caliburn",
+      "name": "Caliburn",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "callyn",
+      "name": "Callyn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "camelot",
+      "name": "Camelot",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "camp-looney",
+      "name": "Camp Looney",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "candlelight-masquerade",
+      "name": "Candlelight Masquerade",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "candyland",
+      "name": "Candyland",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "capsi",
+      "name": "Capsi",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "carnival",
+      "name": "Carnival",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "carrier-direct",
+      "name": "Carrier Direct",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "casino",
+      "name": "Casino",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "casino-classic",
+      "name": "Casino Classic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "castle",
+      "name": "Castle",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "castle-corners",
+      "name": "Castle Corners",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "castle-darkhold",
+      "name": "Castle DarkHold",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "castle-funky",
+      "name": "Castle Funky",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "castle-greens",
+      "name": "Castle Greens",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "castle-keep",
+      "name": "Castle Keep",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "castle-of-desire",
+      "name": "Castle of Desire",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "castle-of-lost-dreams",
+      "name": "Castle of Lost Dreams",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cat-chat",
+      "name": "Cat Chat",
+      "family": "lpmud",
+      "hosts": []
+    },
+    {
+      "id": "cats-cradle",
+      "name": "Cat's Cradle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "caverns",
+      "name": "Caverns",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "caves",
+      "name": "Caves",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cecelia",
+      "name": "Cecelia",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "celtic-mist",
+      "name": "Celtic Mist",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cemetery-gates",
+      "name": "Cemetery Gates",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ceridwen-s-cauldron",
+      "name": "Ceridwen's Cauldron",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cerulean-skies",
+      "name": "Cerulean Skies",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "chakrams-scrolls",
+      "name": "Chakrams & Scrolls",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos!",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "chaos-ad",
+      "name": "Chaos AD",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "chapel-of-love",
+      "name": "Chapel of Love",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "chardonnay",
+      "name": "Chardonnay",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "chat-manila",
+      "name": "Chat Manila",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "chateau-noir",
+      "name": "Chateau Noir",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "chatmud",
+      "name": "ChatMUD",
+      "family": null,
+      "hosts": [
+        {
+          "host": "chatmud.com",
+          "port": 7777,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "cheese-factory",
+      "name": "Cheese Factory",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cheeseplant-s-house",
+      "name": "Cheeseplant's House",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "chicago",
+      "name": "Chicago",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cicely-s-place",
+      "name": "Cicely's Place",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "circuit-board",
+      "name": "Circuit Board",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "circus-world",
+      "name": "Circus World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cirque-de-chaos",
+      "name": "Cirque De Chaos",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cirrus-nebula",
+      "name": "Cirrus Nebula",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "city-of-dreams",
+      "name": "City Of Dreams",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "city-of-love",
+      "name": "City Of Love",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "civil-anarchy",
+      "name": "CiViL aNaRcHy",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "civil-anarchy-ii",
+      "name": "Civil Anarchy ][",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "clepto-s-castle",
+      "name": "Clepto's Castle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cloud-city",
+      "name": "Cloud City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "clouds",
+      "name": "Clouds",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "club-40",
+      "name": "Club 40",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "club-infinity",
+      "name": "Club Infinity",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "club-life",
+      "name": "Club Life",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cnc",
+      "name": "CNC",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cntprk",
+      "name": "Central Perk",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "coastchat",
+      "name": "CoastChat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "coder-s-paradise",
+      "name": "Coder's Paradise",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "comatose-blissful-sleep",
+      "name": "Comatose: Blissful Sleep",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "comix",
+      "name": "Comix",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "computer-chat",
+      "name": "Computer Chat",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "computerlink",
+      "name": "ComputerLink",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "computers-world",
+      "name": "Computer's World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "confirmed-oblivion",
+      "name": "Confirmed ObLiVioN",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cool-guy",
+      "name": "Cool Guy",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "corporate-america",
+      "name": "Corporate America",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "cotalk",
+      "name": "Cotalk",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cotn",
+      "name": "Children of the Night",
+      "family": "nuts",
+      "hosts": [
+        {
+          "host": "cotn.subnigra.com",
+          "port": 6969,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "coyote-ugly",
+      "name": "Coyote Ugly",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crafti",
+      "name": "Crafti",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crazy-family",
+      "name": "Crazy Family",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crazy-talker",
+      "name": "Crazy Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crazylands",
+      "name": "Crazylands",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "creepy-castle",
+      "name": "Creepy Castle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crime-city",
+      "name": "Crime City",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "crimson-dawn",
+      "name": "Crimson Dawn",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "crimson-talendar",
+      "name": "Crimson Talendar",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crossroads",
+      "name": "CrossRoads",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "crossroads-the-next-generation",
+      "name": "Crossroads, the Next Generation",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crosstalker",
+      "name": "CrossTalker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cruiser",
+      "name": "Cruiser",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crystal-ball",
+      "name": "Crystal Ball",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "crystal-dawn",
+      "name": "Crystal Dawn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "crystal-forest",
+      "name": "Crystal Forest",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "crystal-palace",
+      "name": "Crystal Palace",
+      "family": null,
+      "hosts": [
+        {
+          "host": "cptalker.com",
+          "port": 9900,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "cuban-bar",
+      "name": "Cuban Bar",
+      "family": "nuts",
+      "hosts": [
+        {
+          "host": "cubanbar.hochstenbach.net",
+          "port": 1234,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "cuckoos-nest",
+      "name": "Cuckoo's Next",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cut",
+      "name": "Cut",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cyber-city",
+      "name": "Cyber City",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "cyber-love-boat",
+      "name": "Cyber Love Boat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cyber-manhatten",
+      "name": "Cyber Manhatten",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cyber-space",
+      "name": "Cyber Space",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cyberciist",
+      "name": "CyberCiist",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cybercoven",
+      "name": "CyberCoven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cybereden",
+      "name": "CyberEden",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cybermanhattan",
+      "name": "Cybermanhattan",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "cyberscape",
+      "name": "CyberScape",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "cyberwaves",
+      "name": "Cyberwaves",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "da-luv-thing",
+      "name": "Da Luv Thing",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "da-place",
+      "name": "Da Place",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "daggers-den-of-iniquity",
+      "name": "Dagger's Den of Iniquity",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dark-bindings",
+      "name": "Dark Bindings",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "dark-dreams",
+      "name": "Dark Dreams",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "dark-realms",
+      "name": "Dark Realms",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dark-side",
+      "name": "Dark Side",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "dark-sins",
+      "name": "Dark Sins",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dark-sun",
+      "name": "Dark Sun",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dark-tower",
+      "name": "Dark Tower",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dark-visions",
+      "name": "Dark Visions",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "darkcastle",
+      "name": "DarkCastle",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "darkhaven",
+      "name": "DarkHaven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "darknyte-manor",
+      "name": "Darknyte Manor",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "darkrealm",
+      "name": "DarkRealm",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "darkside",
+      "name": "Darkside",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "darkside-of-the-force",
+      "name": "Darkside of the Force",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "darkstar",
+      "name": "Darkstar",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "davenport-beach",
+      "name": "Davenport Beach",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "daves-world",
+      "name": "Dave's World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dc-52-mux",
+      "name": "DC: 52 Mux",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dci-chat",
+      "name": "DCI Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "de",
+      "name": "De",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "deep-space-36",
+      "name": "Deep Space 36",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "deep-space-9",
+      "name": "Deep Space 9",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "deep-space-gamma",
+      "name": "Deep Space Gamma",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "delerium",
+      "name": "Delerium",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "delta-force",
+      "name": "Delta Force",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "depot",
+      "name": "Depot",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "depravity",
+      "name": "Depravity",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "detroit-city",
+      "name": "Detroit City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "diamond-dust-inn",
+      "name": "Diamond Dust Inn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dimensions",
+      "name": "Dimensions",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "dimensions-mux",
+      "name": "Dimensions MUX",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "diversity-university",
+      "name": "Diversity University",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dixieland",
+      "name": "Dixieland",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dolphim",
+      "name": "Dolphim",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dolphin-cove",
+      "name": "Dolphin Cove",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dome",
+      "name": "The Pleasuredome",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dominia",
+      "name": "Dominia",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "dotuk",
+      "name": "DotUK",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "down-under",
+      "name": "Down Under",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "dpanic",
+      "name": "Don't Panic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dracosia",
+      "name": "Dracosia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dragon-s-cove",
+      "name": "Dragon's Cove",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "dragon-s-cove-2",
+      "name": "Dragon's Cove 2",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dragon-s-realm",
+      "name": "Dragon's Realm",
+      "family": "lpmud",
+      "hosts": []
+    },
+    {
+      "id": "dragons-dawn",
+      "name": "Dragon's Dawn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dragons-isle",
+      "name": "Dragon's Isle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dragons-lair",
+      "name": "Dragon's Lair",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dragonsbane",
+      "name": "Dragonsbane",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dragonsfire",
+      "name": "DragonsFire",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dragonsloft",
+      "name": "Dragonsloft",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dream-island",
+      "name": "Dream Island",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "dreamers",
+      "name": "Dreamers",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dreamland",
+      "name": "Dreamland",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dreamscape",
+      "name": "Dreamscape",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "dreamscape-bernstein",
+      "name": "Dreamscape",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "ds",
+      "name": "Dark Shadows",
+      "family": null,
+      "hosts": [
+        {
+          "host": "ds.enyc.org.uk",
+          "port": 8688,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "ds-dreams",
+      "name": "D/s Dreams",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "ds-wonderland",
+      "name": "DS Wonderland",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dusk-till-dawn",
+      "name": "Dusk Till Dawn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "dyslexicon",
+      "name": "Dyslexicon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "e-cafe",
+      "name": "e-Cafe",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "eagles-nest",
+      "name": "Eagle's Nest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "east-bay",
+      "name": "East Bay",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "eastbay",
+      "name": "Eastbay",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "eclipse",
+      "name": "Eclipse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ecstasy",
+      "name": "Ecstasy",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "eden",
+      "name": "Eden",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "edge-of-twilight",
+      "name": "Edge of Twilight",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "ei",
+      "name": "Emerald Isle",
+      "family": null,
+      "hosts": [
+        {
+          "host": "emisle.hostdango.com",
+          "port": 443,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "eire",
+      "name": "Eire",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "ektosphere",
+      "name": "Ektosphere",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "elemental-world",
+      "name": "Elemental World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "elenia",
+      "name": "Elenia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "elite",
+      "name": "Elite",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "elsewhere",
+      "name": "Elsewhere",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "elsewhere-genesis",
+      "name": "Elsewhere",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "elysium",
+      "name": "Elysium",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "embers",
+      "name": "Embers",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "en",
+      "name": "Eternal Night",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "enchanted-bayou",
+      "name": "Enchanted Bayou",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "enchanted-castle",
+      "name": "Enchanted Castle",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "end-of-the-line",
+      "name": "End of the Line",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "energy",
+      "name": "E N E R G Y",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "english-crumpet",
+      "name": "English Crumpet",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "eniac",
+      "name": "Eniac",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "entropy",
+      "name": "Entropy",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "envirochat",
+      "name": "Envirochat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "escape-from-reality",
+      "name": "Escape from Reality",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "eternal-covenant",
+      "name": "Eternal Covenant",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "eternity",
+      "name": "Eternity",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "euclid-bullet",
+      "name": "Euclid Bullet",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "eutsii",
+      "name": "Enchantment Under The Sea",
+      "family": null,
+      "hosts": [
+        {
+          "host": "euts.org",
+          "port": 2000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "evolution",
+      "name": "Evolution",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "excalibur",
+      "name": "Excalibur",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "eye-of-the-world",
+      "name": "Eye of the World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fallen-angels",
+      "name": "Fallen Angels",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fallout-zone",
+      "name": "Fallout Zone",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-ancient-rome",
+      "name": "Fantasia Ancient Rome",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-black-velvet",
+      "name": "Fantasia Black Velvet",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-bourbon-street",
+      "name": "Fantasia Bourbon Street",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-buccaneers",
+      "name": "Fantasia Buccaneers",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-carnal-voyage",
+      "name": "Fantasia Carnal Voyage",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-castle",
+      "name": "Fantasia Castle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-dream-world",
+      "name": "Fantasia Dream World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-emerald-isle",
+      "name": "Fantasia Emerald Isle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-furry-haven",
+      "name": "Fantasia Furry Haven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-hideaway",
+      "name": "Fantasia Hideaway",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-island",
+      "name": "Fantasia Island",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-jungle-fever",
+      "name": "Fantasia Jungle Fever",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-lodge",
+      "name": "Fantasia The Lodge",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-mens-club",
+      "name": "Fantasia Men's Club",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-moon-magick",
+      "name": "Fantasia Moon Magick",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-sanctuary",
+      "name": "Fantasia The Sanctuary",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-steel-shield-tavern",
+      "name": "Fantasia Steel & Shield Tavern",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-sweethearts",
+      "name": "Fantasia Sweethearts",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-trinity",
+      "name": "Fantasia Trinity",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-truth-or-dare",
+      "name": "Fantasia Truth or Dare",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-vampires-cathedral",
+      "name": "Fantasia Vampire's Cathedral",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantasia-wild-west",
+      "name": "Fantasia Wild West",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fantastic-planet",
+      "name": "Fantastic Planet",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "fantasy-island",
+      "name": "Fantasy Island",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "fantasy-land",
+      "name": "Fantasy Land",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "farrawae",
+      "name": "Farrawae",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fear-the-penguin",
+      "name": "Fear The Penguin",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "fh",
+      "name": "Foothills",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "flex-s-saloon",
+      "name": "Flex's Saloon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "flirt-town",
+      "name": "Flirt Town",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "floodland",
+      "name": "Floodland",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "flump",
+      "name": "Flump",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "flux",
+      "name": "Flux",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "foothills-web",
+      "name": "Foothills (web)",
+      "family": null,
+      "hosts": [
+        {
+          "host": "foothills.chat",
+          "port": 443,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "forbidden-dawn",
+      "name": "Forbidden Dawn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "forgotten-island",
+      "name": "Forgotten Island",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "forgotten-isle",
+      "name": "Forgotten Isle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "forgotten-memories",
+      "name": "Forgotten Memories",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "fractured-singularity",
+      "name": "Fractured Singularity",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "free-spirits",
+      "name": "Free Spirits",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "freehold",
+      "name": "Freehold",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "freeknet",
+      "name": "Freeknet",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "freezone",
+      "name": "Freezone",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "frontiers",
+      "name": "Frontiers",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "funny-farm",
+      "name": "Funny Farm",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gamehendge",
+      "name": "Gamehendge",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gangsters",
+      "name": "Gangsters",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "garden-of-eden",
+      "name": "Garden of Eden",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gates-of-heaven",
+      "name": "Gates Of Heaven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gateway",
+      "name": "GateWay 2005",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gateway-st-louis-at-night",
+      "name": "Gateway: St Louis at Night",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "general-hospital",
+      "name": "General Hospital",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "generation-x",
+      "name": "Generation X",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "generation-xxx",
+      "name": "Generation XXX",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "generic",
+      "name": "Generic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "generic-talker",
+      "name": "Generic Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "genesis",
+      "name": "Genesis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "genies-lamp",
+      "name": "Genie's Lamp",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "genxxx",
+      "name": "GenXXX",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "glantris-labyrinth",
+      "name": "Glantri's Labyrinth",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "glantris-labyrinth-ii",
+      "name": "Glantri's Labyrinth II",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "globe-chat",
+      "name": "Globe Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gnat",
+      "name": "GNAT",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gotham-city-2000",
+      "name": "Gotham City 2000",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gotham-x",
+      "name": "Gotham X",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "graveyard",
+      "name": "Graveyard",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "grease",
+      "name": "Grease!",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "grimlivm",
+      "name": "Grimlivm",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "grimm-talker",
+      "name": "Grimm Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "gryphonscraig",
+      "name": "Gryphonscraig",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "gwynedd",
+      "name": "Gwynedd",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "haflingers-hof",
+      "name": "Haflinger's Hof",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "hall-of-the-silver-dragon",
+      "name": "Hall of the Silver Dragon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hallow-city-of-the-damned",
+      "name": "Hallow: City of the Damned",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "happy-chat",
+      "name": "Happy Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "harem",
+      "name": "Harem",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "harmonix",
+      "name": "Harmonix",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "hatfield-plaza",
+      "name": "Hatfield Plaza",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "haven",
+      "name": "Haven",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "haven.enyc.org.uk",
+          "port": 7777,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "hawke-s-fantasia",
+      "name": "Hawke's Fantasia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hearts-paradise",
+      "name": "Heart's Paradise",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "heaven",
+      "name": "Heaven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "heaven-dune",
+      "name": "Heaven",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "heavenly-cosmos",
+      "name": "Heavenly Cosmos",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "heavens-gate",
+      "name": "Heaven's Gate",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hectic-house",
+      "name": "Hectic House",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "hell-fire",
+      "name": "Hell Fire",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hella",
+      "name": "HellA",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "herp-haven-2",
+      "name": "Herp Haven 2",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hidden-desires",
+      "name": "Hidden Desires",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hideaway",
+      "name": "Hideaway",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "high-school",
+      "name": "High School",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "highlands",
+      "name": "Highlands",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hightimes",
+      "name": "Hightimes",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "highways",
+      "name": "Highways",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hocus-pocus",
+      "name": "Hocus Pocus",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hogwarts",
+      "name": "Hogwarts",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hole",
+      "name": "Hole",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hollywood-central",
+      "name": "Hollywood Central",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "home",
+      "name": "Home",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "home-fires",
+      "name": "Home Fires",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "home-sweet-home",
+      "name": "Home Sweet Home",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "homecoming",
+      "name": "Homecoming",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "honeycomb",
+      "name": "Honeycomb",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hooters",
+      "name": "H(o)(o)TERS",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "horror-haven",
+      "name": "Horror Haven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hot-mess",
+      "name": "Hot Mess",
+      "family": null,
+      "hosts": [
+        {
+          "host": "hot-mess.net",
+          "port": 9900,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "hotel-california",
+      "name": "Hotel California",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hotel-metro",
+      "name": "Hotel Metro",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "hoth",
+      "name": "Hoth",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "house-of-chains",
+      "name": "House of Chains",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "house-of-pleasure-and-ecstacy",
+      "name": "House Of Pleasure And Ecstacy",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "house-of-ska",
+      "name": "House of Ska",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "house-party",
+      "name": "House Party",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "house-party-moink",
+      "name": "House Party",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "house-party-yukari",
+      "name": "House Party",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "ice",
+      "name": "ICE",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ice-fire",
+      "name": "Ice Fire",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ice-ii",
+      "name": "ICE-II - The Re-Freeze",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "idletoo",
+      "name": "IdleToo",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ihop",
+      "name": "IHOP",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "illusions",
+      "name": "Illusions",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "illusions-of-grandeur",
+      "name": "Illusions of Grandeur",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "illusions-sinnocence",
+      "name": "World of Illusions: Sinnocence",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "illusions-treasure-island",
+      "name": "World of Illusions: Treasure Island",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "illville",
+      "name": "Illville",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "immortal-realms",
+      "name": "Immortal Realms",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "in-limbo",
+      "name": "In Limbo",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "in-the-garden-of-eden",
+      "name": "In the Garden of Eden",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "in-through-the-out-door",
+      "name": "In Through The Out Door",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "inferno",
+      "name": "Inferno",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "infinite-spirit",
+      "name": "Infinite Spirit",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "insane-world",
+      "name": "Insane World",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "insert-random-talker-name",
+      "name": "Insert Random Talker Name",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "inspector-gadget-s-talker",
+      "name": "Inspector Gadget's Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "interstate-america",
+      "name": "Interstate America",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "intrepid",
+      "name": "Intrepid",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "invasion",
+      "name": "Invasion",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "iron-rose",
+      "name": "Iron Rose",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "isca",
+      "name": "ISCA",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "iskul-bukol",
+      "name": "Iskul Bukol",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "isl",
+      "name": "Island",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "island.subnigra.com",
+          "port": 8000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "jaguars-lair",
+      "name": "Jaguar's Lair",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "jailhouse",
+      "name": "Jailhouse",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "joeys-playhouse",
+      "name": "Joey's Playhouse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "joplins-jukebox",
+      "name": "Joplin's Jukebox",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "journeys",
+      "name": "Journeys",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "just-like-heaven",
+      "name": "Just Like Heaven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "jutukas-nimetu",
+      "name": "Jutukas Nimetu",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kama-sutra",
+      "name": "Kama Sutra",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kaos",
+      "name": "KAOS",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kelewan",
+      "name": "Kelewan",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kenbridge",
+      "name": "Kenbridge",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kerplunk",
+      "name": "KerplunK",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kether",
+      "name": "Kether",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kharduins-zoo",
+      "name": "Kharduin's Zoo",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "knightmare",
+      "name": "KnightMare",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "knights-chamber",
+      "name": "Knight's Chamber",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "koala-blue",
+      "name": "Koala Blue",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kr",
+      "name": "Kama'aina Requiem",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kratos",
+      "name": "Kratos",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "krynn",
+      "name": "Krynn",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "ktv",
+      "name": "KTV",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "kuentos-cafe",
+      "name": "Kuentos Cafe",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "labyrinth",
+      "name": "Labyrinth",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lame-talker",
+      "name": "Lame Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "land-of-confusion",
+      "name": "Land of Confusion",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "land-of-nephi",
+      "name": "Land of Nephi",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "land-of-paradise",
+      "name": "Land of Paradise!",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "laputa",
+      "name": "Laputa",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lara",
+      "name": "Lara",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "las-vegas",
+      "name": "Las Vegas",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "law-and-order",
+      "name": "Law And Order",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "leather-lounge",
+      "name": "Leather Lounge",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "legacy-of-the-damned",
+      "name": "Legacy of the Damned",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "legends-of-the-night",
+      "name": "Legends Of The Night",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lighthouse",
+      "name": "Lighthouse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "limbo",
+      "name": "Limbo",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "lincoln-county",
+      "name": "Lincoln County",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lintilla-animal-friends",
+      "name": "Lintilla Animal Friends",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-beach",
+      "name": "Lintilla Beach",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-dungeon",
+      "name": "Lintilla Dungeon",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-funny-chat",
+      "name": "Lintilla Funny Chat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-general-chat",
+      "name": "Lintilla General Chat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-intimate-delights",
+      "name": "Lintilla Intimate Delights",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-men-men",
+      "name": "Lintilla Men-Men",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-roissy",
+      "name": "Lintilla Roissy",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-the-chapel",
+      "name": "Lintilla The Chapel",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-the-retreat",
+      "name": "Lintilla The Retreat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lintilla-women-women",
+      "name": "Lintilla Women-Women",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lo-riviero",
+      "name": "Lo Riviero",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lodis-island",
+      "name": "Lodis Island",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lollapalooza",
+      "name": "Lollapalooza",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lollapalooza-ii",
+      "name": "Lollapalooza II",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "londonpob",
+      "name": "London: Parliament of Blood",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lone-knight",
+      "name": "Lone Knight",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "looney-bin",
+      "name": "Looney Bin",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "looney-tunes",
+      "name": "Looney Tunes",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "lost-eden",
+      "name": "Lost Eden",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "loveboat",
+      "name": "LoveBoat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lykos",
+      "name": "Lykos",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "lynsey-s-castle",
+      "name": "Lynsey's Castle",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "lyoness",
+      "name": "Lyoness",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "m275",
+      "name": "M275",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "maddhouse",
+      "name": "Maddhouse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "madhouse",
+      "name": "MadHouse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "magic-kingdom",
+      "name": "Magic Kingdom",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "magic-kingdom-2",
+      "name": "Magic Kingdom 2",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "magic-lands",
+      "name": "Magic Lands",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "magical-kingdom",
+      "name": "Magical Kingdom",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "main-street",
+      "name": "Main Street",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "majick",
+      "name": "Majick",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "malaysian-connection",
+      "name": "Malaysian Connection",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mangrove-island",
+      "name": "Mangrove Island",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "manor",
+      "name": "The Manor",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "mansion-of-hornor",
+      "name": "Mansion of Hornor",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "marble-madness",
+      "name": "Marble Madness",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "margaritaville",
+      "name": "Margaritaville",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "marlo-chat",
+      "name": "Marlo Chat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "marooned",
+      "name": "Marooned",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mars-base-alpha-4",
+      "name": "Mars Base Alpha 4",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "masqued-cincinnatus",
+      "name": "Masqued Cincinnatus",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "maxs-tavern",
+      "name": "Max's Tavern",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "mayhem",
+      "name": "Mayhem",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "megadiner",
+      "name": "Megadiner",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "melrose-place",
+      "name": "Melrose Place",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "merlin-s-hideaway",
+      "name": "Merlin's Hideaway",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "metaverse-internet-chat",
+      "name": "Metaverse Internet Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "metro",
+      "name": "The Metro Hotel",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "metropolis",
+      "name": "Metropolis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mettal-after-dark",
+      "name": "Mettal After Dark",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "midnight-blue",
+      "name": "Midnight Blue",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "midnight-mansion",
+      "name": "Midnight Mansion",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "milisake",
+      "name": "Milisake",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "millenium",
+      "name": "Millenium",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "milliways",
+      "name": "Milliways",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "miracle",
+      "name": "Miracle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mirage",
+      "name": "Mirage",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "misty-falls",
+      "name": "Misty Falls",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mistys-beach-house",
+      "name": "Misty's Beach House",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "monster-island",
+      "name": "Monster Island",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "moominvalley",
+      "name": "Moominvalley",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mope-mansions",
+      "name": "Mope Mansions",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "morning-star",
+      "name": "Morning Star: Across the Horizon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mostly-harmless",
+      "name": "Mostly Harmless",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mount-olympus",
+      "name": "Mount Olympus",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "mpft",
+      "name": "Monty Python's Flying Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "multiple-world",
+      "name": "Multiple World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mumu-land",
+      "name": "MuMu Land",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "music-shack",
+      "name": "Music Shack",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "musicfest",
+      "name": "Musicfest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "myanmar-talker",
+      "name": "Myanmar Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "myst",
+      "name": "Myst",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "mystic",
+      "name": "Mystic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mystic-dreams",
+      "name": "Mystic Dreams",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "mystic-forces-of-evil",
+      "name": "Mystic Forces of Evil",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "mystique",
+      "name": "Mystique",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "myth-and-magic",
+      "name": "Myth And Magic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "napstuff",
+      "name": "Napstuff",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "national-securitydevision",
+      "name": "National SecurityDevision",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "natural-wonders",
+      "name": "Natural Wonders",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "natures-paradise",
+      "name": "Nature's Paradise",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "necropolis",
+      "name": "Necropolis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "necropolis-city",
+      "name": "Necropolis City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "nemesis",
+      "name": "Nemesis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "neo-chat",
+      "name": "Neo Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "neon-nights",
+      "name": "Neon Nights",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "new",
+      "name": "New",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "next-millenium",
+      "name": "Next Millenium",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "night-runners",
+      "name": "Night Runners",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "nirvana",
+      "name": "Nirvana",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "noctropolis",
+      "name": "Noctropolis",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "nocturnal-island",
+      "name": "Nocturnal Island",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "north-america",
+      "name": "North America",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "north-keep",
+      "name": "North Keep",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "north-woods",
+      "name": "North Woods",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "nothing",
+      "name": "Nothing",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "nowhereland",
+      "name": "NoWhereLand",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "nowhereland-216",
+      "name": "NoWhereLand",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "nuke-s-talker",
+      "name": "Nuke's Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "nuthouse",
+      "name": "Nuthouse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "nuts-r-us",
+      "name": "Nuts-R-Us",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "oasis",
+      "name": "Oasis",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "oasis-bigun",
+      "name": "Oasis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "oblivion",
+      "name": "Oblivion",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "obsession",
+      "name": "Obsession",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "oc",
+      "name": "OC",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ocean-city",
+      "name": "Ocean City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ocean-home",
+      "name": "Ocean Home",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "oddballz",
+      "name": "Oddballz",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "olohof",
+      "name": "Olohof",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "olympus",
+      "name": "Olympus",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "omega",
+      "name": "Omega",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "on-distant-shores",
+      "name": "On Distant Shores",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "on-stage",
+      "name": "On Stage",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "order",
+      "name": "Order",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "outerspace",
+      "name": "Outerspace",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "outlaw-canyon",
+      "name": "Outlaw Canyon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "over-the-rainbow",
+      "name": "Over the Rainbow",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "oyaron-hill",
+      "name": "Oyaron Hill",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "oz",
+      "name": "OZ",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pacific-paradise",
+      "name": "Pacific Paradise",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "painted-lady",
+      "name": "Painted Lady",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "palace-of-pleasures",
+      "name": "Palace Of Pleasures",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pale-moon",
+      "name": "Pale Moon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pan-pipes",
+      "name": "Pan Pipes",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "panorama",
+      "name": "Panorama",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "paradigm-shift",
+      "name": "Paradigm Shift",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "paradise",
+      "name": "Paradise",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "paradise-island",
+      "name": "Paradise Island",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "paradise-lost",
+      "name": "Paradise Lost",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "paradox",
+      "name": "Paradox",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "paris-by-night",
+      "name": "Paris By Night",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "parthenon",
+      "name": "Parthenon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "party-time",
+      "name": "Party Time",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "pern",
+      "name": "Pern",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ph",
+      "name": "Paradise's Haven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pharcyde-cafe",
+      "name": "Pharcyde Cafe",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "phase",
+      "name": "Phase",
+      "family": "diku",
+      "hosts": []
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "pinwheels",
+      "name": "PinWHeeLs",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "pirates",
+      "name": "Pirates",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pl-chat",
+      "name": "PL Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "playground",
+      "name": "Playground",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "playground-too",
+      "name": "Playground Too",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "playing-field",
+      "name": "Playing Field",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pods-inn",
+      "name": "Pod's Inn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "polaris",
+      "name": "Polaris",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "police-squad",
+      "name": "Police Squad!",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "polster",
+      "name": "Polster",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "ponder",
+      "name": "Ponder",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pooh",
+      "name": "Pooh",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "poop",
+      "name": "PooP!",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "portugal-medieval",
+      "name": "Portugal Medieval",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "post-partum",
+      "name": "Post Partum",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "post-partum-oi",
+      "name": "Post Partum",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "pothole",
+      "name": "Pothole",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "power-world",
+      "name": "Power World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "prelude",
+      "name": "Prelude",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "pride",
+      "name": "PRIDE!",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "prisoner",
+      "name": "Prisoner",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "project-x",
+      "name": "Project X",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "psychedelic-sunrise",
+      "name": "Psychedelic Sunrise",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "pure-exxtacy",
+      "name": "Pure Exxtacy",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "purgatori",
+      "name": "Purgatori",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "purple-goo",
+      "name": "Purple Goo",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "purple-haze",
+      "name": "Purple Haze",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "q",
+      "name": "Q",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "quakeworld2000",
+      "name": "QuakeWorld2000",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "queen-vic",
+      "name": "Queen Vic",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "quickening",
+      "name": "Quickening",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "rainforest",
+      "name": "RainForest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "rdw",
+      "name": "Red Dwarf",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "reality",
+      "name": "Reality",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "reality-bytes",
+      "name": "Reality Bytes",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "realm-of-the-seeker",
+      "name": "Realm Of The Seeker",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "redclaw",
+      "name": "RedClaw",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "remote-control",
+      "name": "Remote Control",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "republic",
+      "name": "Republic",
+      "family": null,
+      "hosts": [
+        {
+          "host": "republic.snowplains.org",
+          "port": 4001,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "republic-inn",
+      "name": "Republic Inn",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "resort",
+      "name": "The Resort",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "resort-city-of-venna",
+      "name": "Resort City of Venna",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "retro-bar",
+      "name": "Retro Bar",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "retro-chat",
+      "name": "Retro Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "return-to-paradise",
+      "name": "Return to Paradise",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "reunion",
+      "name": "Reunion",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "revival",
+      "name": "Revival",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "ri-ra-the-talker",
+      "name": "Ri-Ra The Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "rjs",
+      "name": "RJ's",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "road-trip",
+      "name": "Road Trip",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "roadkill",
+      "name": "Roadkill",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "rocky-connection",
+      "name": "Rocky Connection",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "rugrats",
+      "name": "Rugrats",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "s2k",
+      "name": "Sasslantis 2000",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "safari",
+      "name": "Safari",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sanctuary",
+      "name": "Sanctuary",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "satellite-of-love",
+      "name": "Satellite of Love",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "savannah",
+      "name": "Savannah",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sc",
+      "name": "Scarlet Citadel",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "school-chat",
+      "name": "School Chat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "sci-fi-world",
+      "name": "Sci Fi World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "scout-talk",
+      "name": "Scout Talk",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "sea-of-tranquility",
+      "name": "Sea of Tranquility",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "secrets",
+      "name": "Secrets",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sektor",
+      "name": "Sektor",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "selene",
+      "name": "Selene",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "selva-ii",
+      "name": "Selva II",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "selva-virtual",
+      "name": "Selva Virtual",
+      "family": "nuts",
+      "hosts": [
+        {
+          "host": "portugal-virtual.org",
+          "port": 6969,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        },
+        {
+          "host": "selva.grogue.org",
+          "port": 8888,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "seraglio",
+      "name": "Seraglio",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "serentiy",
+      "name": "Serentiy",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "seven-realms",
+      "name": "Seven Realms",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "seventh-heaven",
+      "name": "Seventh Heaven",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "shades-of-blue",
+      "name": "Shades of Blue",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "shadow-lands",
+      "name": "Shadow Lands",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "shadow-realms",
+      "name": "Shadow Realms",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "shangrila",
+      "name": "Shangrila",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "shell-matrix",
+      "name": "Shell Matrix",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "sherwood-forest",
+      "name": "Sherwood Forest",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "shogun",
+      "name": "Shogun",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "siege",
+      "name": "Siege",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "silent-screams",
+      "name": "Silent Screams",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "silver-circle",
+      "name": "Silver Circle",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "sim-city",
+      "name": "Sim City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sin-city",
+      "name": "Sin City",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "slap-shot",
+      "name": "Slap Shot",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-dungeon",
+      "name": "Sleepy Dungeon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-forest",
+      "name": "Sleepy Forest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-general",
+      "name": "Sleepy General",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-iwbf",
+      "name": "Sleepy IWBF",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-mens-corner",
+      "name": "Sleepy Men's Corner",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-mystic-castle",
+      "name": "Sleepy Mystic Castle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-ocean-port",
+      "name": "Sleepy Ocean Port",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sleepy-womens-lib",
+      "name": "Sleepy Women's Lib",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "smack-down-hotel",
+      "name": "Smack Down Hotel",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "snowcrash",
+      "name": "Snowcrash",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "soaring-emporium",
+      "name": "Soaring Emporium",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "somewhere-else",
+      "name": "Somewhere Else",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "somewhere-in-time",
+      "name": "Somewhere In Time",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sommerland",
+      "name": "Sommerland",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "sommerland-ii",
+      "name": "Sommerland II",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "south-park",
+      "name": "South Park",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "southern-comfort",
+      "name": "Southern Comfort",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "southern-sanity",
+      "name": "Southern Sanity",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "southpark",
+      "name": "Southpark",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "southwest",
+      "name": "SouthWest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sp",
+      "name": "Snowplains",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "snowplains.org",
+          "port": 3456,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "space-runner",
+      "name": "Space Runner",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spaceboy-s-multiple-worlds-demon-knight",
+      "name": "Spaceboy's Multiple Worlds: Demon Knight",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spaceboy-s-multiple-worlds-planet-m",
+      "name": "Spaceboy's Multiple Worlds: Planet M",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spaceboy-s-multiple-worlds-tower-of-high-sorcery",
+      "name": "Spaceboy's Multiple Worlds: Tower of High Sorcery",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spaghetti-house",
+      "name": "Spaghetti House",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "speedway",
+      "name": "Speedway",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spellbinder",
+      "name": "Spellbinder",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "spellbound",
+      "name": "Spellbound",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spiderweb",
+      "name": "SpiderWeb",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spod-org",
+      "name": "Spod.org",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sprawls",
+      "name": "Sprawls",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "spy-vs-spy",
+      "name": "Spy vs Spy",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "st-james-haven",
+      "name": "St James' Haven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "stairway-to-heaven",
+      "name": "Stairway To Heaven",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "star",
+      "name": "Star",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "star-trek",
+      "name": "Star Trek",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "star-trek-resurrection",
+      "name": "Star Trek: Resurrection",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "star-wars-the-rebels",
+      "name": "Star Wars: The Rebels",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "starship",
+      "name": "StarShip",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "state-of-confusion-university",
+      "name": "State of Confusion University",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "sterling-black-dagger",
+      "name": "Sterling's Black Dagger",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sterling-mountain-ranch",
+      "name": "Sterling's Mountain Ranch",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "sterling-sacred-stone",
+      "name": "Sterling's Sacred Stone",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sterling-surfside-inn",
+      "name": "Sterling's Surfside Inn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "stevo-s-spodshack",
+      "name": "Stevo's Spodshack",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "stingray",
+      "name": "Stingray",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "stonewall-cafe",
+      "name": "The Stonewall Cafe (Women's Space)",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "storm-chaser-central",
+      "name": "Storm Chaser Central",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "strawberry-fields-forever",
+      "name": "Strawberry Fields Forever",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "street-dreams",
+      "name": "Street Dreams",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "suncastle",
+      "name": "SunCastle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "surfers",
+      "name": "Surfers",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "surfside-inn",
+      "name": "Surfside Inn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "swantis",
+      "name": "Swantis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "sweet-dreams",
+      "name": "Sweet Dreams",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "swix-chat",
+      "name": "SWiX-Chat",
+      "family": null,
+      "hosts": [
+        {
+          "host": "swix.ch",
+          "port": 2001,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "tadiiri",
+      "name": "Tadiiri",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tainted-love",
+      "name": "Tainted Love",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "taj-mahal",
+      "name": "Taj Mahal",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "talho",
+      "name": "Talho",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "talk-of-the-town",
+      "name": "Talk of the Town",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tanelorn",
+      "name": "Tanelorn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tanelorn-s-playground",
+      "name": "Tanelorn's Playground",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tardis",
+      "name": "Tardis",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tardis-2",
+      "name": "Tardis 2",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "tartu",
+      "name": "Tartu",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tasmania",
+      "name": "Tasmania",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "tavern-at-the-end-of-the-universe",
+      "name": "The Tavern (at the End of the Universe)",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "teardrop",
+      "name": "Teardrop",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tel-aran-rhiod",
+      "name": "Tel'aran'rhiod",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "telecafe",
+      "name": "Telecafe",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "temple",
+      "name": "Temple",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "temple-2k",
+      "name": "Temple 2K",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "temple-of-slack",
+      "name": "Temple of Slack",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "teranet",
+      "name": "Teranet",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "teranet-tera",
+      "name": "Teranet",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "terminal-v",
+      "name": "Terminal V",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "terminus",
+      "name": "Terminus",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "terrortower",
+      "name": "TeRRoRtoWeR",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tethys",
+      "name": "Tethys",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-19th-hole",
+      "name": "The 19th Hole",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-abyss",
+      "name": "The Abyss",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-airport",
+      "name": "The Airport",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-black-cat",
+      "name": "The Black Cat",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-blue-light-district",
+      "name": "The Blue Light District",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "the-borg-collective",
+      "name": "The Borg Collective",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-bottomless-pit",
+      "name": "The Bottomless Pit",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "pit.enyc.org.uk",
+          "port": 7422,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "the-camp-ground",
+      "name": "The Camp Ground",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-candy-store",
+      "name": "The Candy Store",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-castle",
+      "name": "The Castle",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-caverns",
+      "name": "The Caverns",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-caves",
+      "name": "The Caves",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-chatting-zone",
+      "name": "The Chatting Zone",
+      "family": null,
+      "hosts": [
+        {
+          "host": "thechattingzone.uk",
+          "port": 8342,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "the-city",
+      "name": "The City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-club",
+      "name": "The Club",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-concert",
+      "name": "The Concert",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-cruise",
+      "name": "The Cruise",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-crusade",
+      "name": "The Crusade",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-crypt",
+      "name": "The Crypt",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-crystal-labyrinth",
+      "name": "The Crystal Labyrinth",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-cult",
+      "name": "The Cult",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-dark-abyss",
+      "name": "The Dark Abyss",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-dark-ages",
+      "name": "The Dark Ages",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-dark-naga",
+      "name": "The Dark Naga",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-darkside-of-nothing",
+      "name": "The DarkSide of Nothing",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-dating-game",
+      "name": "The Dating Game",
+      "family": "nuts",
+      "hosts": [
+        {
+          "host": "the-dating-game.net",
+          "port": 5959,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "the-diner",
+      "name": "The Diner",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-dockyard",
+      "name": "The Dockyard",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-dominion",
+      "name": "The Dominion",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-downtown",
+      "name": "The Downtown",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-dreaming",
+      "name": "The Dreaming",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-dungeon",
+      "name": "The Dungeon",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-edge-of-darkness",
+      "name": "The Edge of Darkness",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-eleventh-kingdom",
+      "name": "The Eleventh Kingdom",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-elysium",
+      "name": "The Elysium",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-enchanted-village",
+      "name": "The Enchanted Village",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-family",
+      "name": "The Family",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-farm",
+      "name": "The Farm",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-forever-beyond",
+      "name": "The Forever Beyond",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-forum",
+      "name": "The Forum",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "the-funk",
+      "name": "The Funk",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-future",
+      "name": "The Future",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-gathering",
+      "name": "The Gathering",
+      "family": null,
+      "hosts": [
+        {
+          "host": "gathering.org.uk",
+          "port": 5000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "the-gimp",
+      "name": "The Gimp",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-globe",
+      "name": "The Globe",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-grange",
+      "name": "The Grange",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-green-room",
+      "name": "The Green Room",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-guide",
+      "name": "The Guide",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-hideout",
+      "name": "The Hideout",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-high-note",
+      "name": "The High Note",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-hive",
+      "name": "The Hive",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-hotel",
+      "name": "The Hotel",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-hotel-of-desire",
+      "name": "The Hotel of Desire",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-hundred-acre-woods",
+      "name": "The Hundred Acre Woods",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-icezone",
+      "name": "The Icezone",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-inner-circle",
+      "name": "The Inner Circle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-institution",
+      "name": "The Institution",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-island-of-livonia",
+      "name": "The Island of Livonia",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-jaffa-cake-talker",
+      "name": "The Jaffa Cake Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-jolly-butt",
+      "name": "The Jolly Butt",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-jungle",
+      "name": "The Jungle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-jyhad",
+      "name": "The Jyhad",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-kraal",
+      "name": "The Kraal",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-lair",
+      "name": "The Lair",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-land-of-mu",
+      "name": "The Land of Mu",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-leisure-zone",
+      "name": "The Leisure Zone",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-lonesome-october",
+      "name": "The Lonesome October",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-looney-bin",
+      "name": "The Looney Bin",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-lost-highway",
+      "name": "The Lost Highway",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-love-nest",
+      "name": "The Love Nest",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-lownge",
+      "name": "The Lownge",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-magic-toaster",
+      "name": "The Magic Toaster",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-magical-journey",
+      "name": "The Magical Journey",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-mansion",
+      "name": "The Mansion",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-masquerade",
+      "name": "The Masquerade",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-matrix",
+      "name": "The Matrix",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-meadow",
+      "name": "The Meadow",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-metaverse",
+      "name": "The Metaverse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-mine",
+      "name": "The Mine",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-mob",
+      "name": "The Mob",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-movie-megaplex",
+      "name": "The Movie Megaplex",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-necrolith",
+      "name": "The Necrolith",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-neon-umbra",
+      "name": "The Neon Umbra",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-neverending-story",
+      "name": "The Neverending Story",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-new-republic",
+      "name": "The New Republic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-new-world",
+      "name": "The New World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-oak-tree-house",
+      "name": "The Oak Tree House",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-observatory",
+      "name": "The Observatory",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-opium-den",
+      "name": "The Opium Den",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-order",
+      "name": "The Order",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-ottawa-fair",
+      "name": "The Ottawa Fair",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-outer-limits",
+      "name": "The Outer Limits",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-party",
+      "name": "The Party",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-phantom-menace",
+      "name": "The Phantom Menace",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-place-of-dolphins",
+      "name": "The Place of Dolphins",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-animals",
+      "name": "The Plane of Animals",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-darkness",
+      "name": "The Plane of Darkness",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-extroversion",
+      "name": "The Plane of Extroversion",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-love",
+      "name": "The Plane of Love",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-madness",
+      "name": "The Plane of Madness",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-magic",
+      "name": "The Plane of Magic",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-men",
+      "name": "The Plane of Men",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-peace",
+      "name": "The Plane of Peace",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-wisdom",
+      "name": "The Plane of Wisdom",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-plane-of-women",
+      "name": "The Plane of Women",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-playground",
+      "name": "The Playground",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-politburo",
+      "name": "The Politburo",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-polyester-lounge",
+      "name": "The Polyester Lounge",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-portal",
+      "name": "The Portal",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-portcullis",
+      "name": "The Portcullis",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-promised-land",
+      "name": "The Promised Land",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-pub",
+      "name": "The Pub",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-rainbow-room",
+      "name": "The Rainbow Room",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-realm-of-lothos",
+      "name": "The Realm of Lothos",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-reference-desk",
+      "name": "The Reference Desk",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-rose-maze",
+      "name": "The Rose Maze",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-seas",
+      "name": "The Seas",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "the-shadowgate",
+      "name": "The ShadowGate",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-slide",
+      "name": "The Slide",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-slime-pit",
+      "name": "The Slime Pit",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-slopes",
+      "name": "The Slopes",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "the-sport-zone",
+      "name": "The Sport Zone",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-storm",
+      "name": "The Storm",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-subway",
+      "name": "The Subway",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-sugar-shack",
+      "name": "The Sugar Shack",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-summercamp",
+      "name": "The Summercamp",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-sunsetstrip",
+      "name": "The SunsetStrip",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-sushi-bar",
+      "name": "The Sushi Bar",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-talker",
+      "name": "The Talker",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-talker-of-matti",
+      "name": "The Talker of Matti",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-tavern",
+      "name": "The Tavern",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-tedder",
+      "name": "The Tedder",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-tower",
+      "name": "The Tower",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-tropics",
+      "name": "The Tropics",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-urge",
+      "name": "The Urge",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "the-valley",
+      "name": "The Valley",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-village",
+      "name": "The Village",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-vineyard",
+      "name": "The Vineyard",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "the-void",
+      "name": "The Void",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-vortex",
+      "name": "The Vortex",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "the-whitehouse",
+      "name": "The Whitehouse",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-wilderness",
+      "name": "The Wilderness",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "the-zoo",
+      "name": "The Zoo",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "theatre-des-vampires",
+      "name": "Theatre Des Vampires",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "theatre-in-the-round",
+      "name": "Theatre in the Round",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "thebes",
+      "name": "Thebes",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "theme-park",
+      "name": "Theme Park",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tierra-promesa",
+      "name": "Tierra Promesa",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tilt",
+      "name": "TiLT",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "time-worlds",
+      "name": "Time Worlds",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "timeless",
+      "name": "Timeless",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tmp",
+      "name": "The Meeting Place",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tombstone",
+      "name": "Tombstone",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "toon-town",
+      "name": "Toon Town",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "tornado-alley",
+      "name": "Tornado Alley",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tower",
+      "name": "Tower",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "townsquare",
+      "name": "TownSquare",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "toy-story",
+      "name": "Toy Story",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "tpm-ii",
+      "name": "TPM-II",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "trauma-bay",
+      "name": "Trauma Bay",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "treetops",
+      "name": "TreeTops",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "trekker-s-rest",
+      "name": "Trekker's Rest",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "trouble",
+      "name": "Trouble",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "troubled-waters",
+      "name": "Troubled Waters",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "truefriends",
+      "name": "TrueFriends",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "mr-chatterbox.allness.net",
+          "port": 3000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        },
+        {
+          "host": "truefriends.org.uk",
+          "port": 3000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "trump",
+      "name": "FurryMUCK",
+      "family": null,
+      "hosts": [
+        {
+          "host": "furrymuck.com",
+          "port": 8888,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "tulac",
+      "name": "Tulac",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "turf",
+      "name": "Turf",
+      "family": null,
+      "hosts": [
+        {
+          "host": "turf.org",
+          "port": 4000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "tv-studio",
+      "name": "TV Studio",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "twd",
+      "name": "The World",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "slack.nosuchluck.net",
+          "port": 7979,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "twilight-zone",
+      "name": "Twilight Zone",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "tws",
+      "name": "TW's Talker",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "typo-town",
+      "name": "Typo Town",
+      "family": "nuts",
+      "hosts": [
+        {
+          "host": "typotown.net",
+          "port": 6666,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "tyson-s-corner",
+      "name": "Tyson's Corner",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "uber",
+      "name": "Uberworld",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "uberworld.org",
+          "port": 2020,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        },
+        {
+          "host": "uberworld.org",
+          "port": 2021,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "uglymug",
+      "name": "UglyMUG",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "under-the-big-top",
+      "name": "Under the Big Top",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "under-the-canopy",
+      "name": "Under the Canopy",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "under-the-sky",
+      "name": "Under the Sky",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "underground",
+      "name": "Underground",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "undersea-adventure",
+      "name": "Undersea Adventure",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "underworld",
+      "name": "Underworld",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "unforgiven",
+      "name": "Unforgiven",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "unicorn-haven",
+      "name": "Unicorn Haven",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "unitopia",
+      "name": "Unitopia",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "universe",
+      "name": "Universe",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "university",
+      "name": "University",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "unixpunx-chat",
+      "name": "unixpunx chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "unreal",
+      "name": "Unreal",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "up-above-it",
+      "name": "Up above it",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "uss-enterprise-ncc-1701-d",
+      "name": "USS Enterprise NCC-1701-D",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "utopia",
+      "name": "Utopia",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "utopia-parkway",
+      "name": "Utopia Parkway",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "val",
+      "name": "Valdemar",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "vampire-haven",
+      "name": "Vampire Haven",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "vanalinna",
+      "name": "Vanalinna",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "vega",
+      "name": "Vega$",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "vice-versa",
+      "name": "Vice Versa",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "virtual-city",
+      "name": "Virtual City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "virtual-oneonta",
+      "name": "Virtual Oneonta",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "virtual-world",
+      "name": "Virtual World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "vision-quest",
+      "name": "Vision Quest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "volcanic-isle",
+      "name": "Volcanic Isle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "walt",
+      "name": "Walt",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "wank",
+      "name": "FurToonia",
+      "family": "tinymud",
+      "hosts": [
+        {
+          "host": "ft.furtoonia.net",
+          "port": 9999,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "warrnambool",
+      "name": "Warrnambool",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "waste",
+      "name": "Cultural Wasteland",
+      "family": null,
+      "hosts": [
+        {
+          "host": "culturalwasteland.tv",
+          "port": 4000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "wastelands",
+      "name": "Wastelands",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "way-of-the-force",
+      "name": "Way of the Force",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "way-out-west",
+      "name": "Way Out West",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "weave-s-world",
+      "name": "Weave's World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "wentworth",
+      "name": "Wentworth",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "werewood-forest",
+      "name": "Werewood Forest",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "western-world",
+      "name": "Western World",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "whatever",
+      "name": "Whatever",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "whatsomatta-u",
+      "name": "Whatsomatta U",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "whispers-in-the-dark",
+      "name": "Whispers in the Dark",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "whitewolf",
+      "name": "Whitewolf",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "whodunit",
+      "name": "WhoDunIt",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "whole-year-inn",
+      "name": "Whole Year Inn",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "wild-bills-watering-hole",
+      "name": "Wild Bill's Watering Hole",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "wild-west",
+      "name": "Wild West",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "wilderland",
+      "name": "Wilderland",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "wilderness-chat",
+      "name": "Wilderness Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "windy-city",
+      "name": "Windy City",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "winter-s-edge",
+      "name": "Winter's Edge",
+      "family": null,
+      "hosts": [
+        {
+          "host": "winter.mushpark.com",
+          "port": 3000,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    },
+    {
+      "id": "wizard-s-castle",
+      "name": "Wizard's Castle",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "wjjm",
+      "name": "WJJM",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "woodstock",
+      "name": "Woodstock",
+      "family": "iforms",
+      "hosts": []
+    },
+    {
+      "id": "writers-bbs-chat",
+      "name": "Writer's BBS Chat",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "x-files",
+      "name": "X-Files",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "xanth",
+      "name": "Xanth",
+      "family": "diku",
+      "hosts": []
+    },
+    {
+      "id": "xonia",
+      "name": "Xonia",
+      "family": "ncohafmuta",
+      "hosts": []
+    },
+    {
+      "id": "xtc",
+      "name": "XTC",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "xtreme",
+      "name": "Xtreme",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "yat",
+      "name": "YAT",
+      "family": "nuts",
+      "hosts": []
+    },
+    {
+      "id": "yoe-cafe",
+      "name": "YOE Cafe",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "your-world",
+      "name": "Your World",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "yuss",
+      "name": "Yuss",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "zeta",
+      "name": "Zeta Aquilae",
+      "family": "ewtoo",
+      "hosts": []
+    },
+    {
+      "id": "zhanaroth",
+      "name": "Zhanaroth",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "zodiac",
+      "name": "Zodiac",
+      "family": null,
+      "hosts": []
+    },
+    {
+      "id": "zp",
+      "name": "zmc-place",
+      "family": "ewtoo",
+      "hosts": [
+        {
+          "host": "zmc-place.enyc.org.uk",
+          "port": 8682,
+          "lastUp": "2026-12-07T04:00:29.798Z"
+        }
+      ]
+    }
+  ]
+}

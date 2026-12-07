@@ -1,0 +1,35 @@
+{
+  "id": "hooters",
+  "name": "H(o)(o)TERS",
+  "formerNames": [
+    "Hooters",
+    "H(o)(o)TERS~2000"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": 2000,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "hooters.frequencyshift.com",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "tb.yi.org",
+      "port": 4321,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

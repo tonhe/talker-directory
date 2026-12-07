@@ -1,0 +1,24 @@
+{
+  "id": "fantasia-truth-or-dare",
+  "name": "Fantasia Truth or Dare",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Water fountains flank the grand open-air lounge, set overlooking the ocean and appointed with cozy love seats and exotic flower arrangements. The view is spectacular, and the atmosphere is relaxed so that you can take your time absorbing it all as you indulge in drinks and appetizers. As the sun sets, the pounding surf rolls in and the palm trees are silhouetted against the heavenly blue water of the ocean. Padded, high-backed stools sit in front of the bar to your right. The mood is sensual, romantic, almost magical.\nSomeone whispers, \"Care to play a game of Truth or Dare with a lovin' touch?\"",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "fantasia.galaxynet.com",
+      "port": 4005,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

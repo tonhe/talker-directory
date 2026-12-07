@@ -1,0 +1,24 @@
+{
+  "id": "xanth",
+  "name": "Xanth",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "rom",
+    "family": "diku"
+  },
+  "description": "Xanth: you have read the books by Piers Anthony, now come play the MUD loosely based on his series. 'Xanth' and all references to it are copyrighted by Piers Anthony and are used by us only by his permission.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 4279,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

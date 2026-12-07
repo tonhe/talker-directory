@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Talker",
+  "type": "object",
+  "required": ["id", "name", "formerNames", "mergedInto", "codebase", "description", "website", "opened", "closed", "hosts"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "name": {"type": "string"},
+    "formerNames": {"type": "array", "items": {"type": "string"}},
+    "mergedInto": {"type": ["string", "null"]},
+    "codebase": {
+      "type": "object",
+      "required": ["name", "family"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": ["string", "null"]},
+        "family": {"type": ["string", "null"]}
+      }
+    },
+    "description": {"type": ["string", "null"]},
+    "website": {"type": ["string", "null"]},
+    "opened": {"type": ["integer", "null"]},
+    "closed": {"type": ["integer", "null"]},
+    "hosts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["host", "port", "status", "lastChecked", "lastUp", "firstSeen"],
+        "additionalProperties": false,
+        "properties": {
+          "host": {"type": "string"},
+          "port": {"type": ["integer", "null"]},
+          "protocols": {"type": "array", "items": {"enum": ["ssh", "tls", "web"]}},
+          "status": {"enum": ["up", "unknown"]},
+          "lastChecked": {"type": ["string", "null"], "format": "date-time"},
+          "lastUp": {"type": ["string", "null"], "format": "date-time"},
+          "firstSeen": {"type": "string", "format": "date"}
+        }
+      }
+    }
+  }
+}

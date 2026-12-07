@@ -1,0 +1,24 @@
+{
+  "id": "nowhereland",
+  "name": "NoWhereLand",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": "NoWhereLand is a true time ncohafmuta based talker. Its theme is loosely based on The Beatles, their music and history. But being a Beatles fan is not required. We like to rap or chat about all sorts of things here.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "nowhereland.dune.net",
+      "port": 1234,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "dark-sun",
+  "name": "Dark Sun",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": 1999,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "funcity.ml.org",
+      "port": 1673,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

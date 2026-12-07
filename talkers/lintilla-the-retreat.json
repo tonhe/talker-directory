@@ -1,0 +1,27 @@
+{
+  "id": "lintilla-the-retreat",
+  "name": "Lintilla The Retreat",
+  "formerNames": [
+    "The Haven",
+    "The Biker's Haven"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "lintilla.df.lth.se",
+      "port": 5004,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

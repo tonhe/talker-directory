@@ -1,0 +1,24 @@
+{
+  "id": "the-playground",
+  "name": "The Playground",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": "http://www2.potsdam.edu/robarg80/playground/",
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "piglet.success.net",
+      "port": 2060,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

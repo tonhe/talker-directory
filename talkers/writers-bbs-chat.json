@@ -1,0 +1,24 @@
+{
+  "id": "writers-bbs-chat",
+  "name": "Writer's BBS Chat",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "http",
+    "family": null
+  },
+  "description": "A friendly place to meet authors and poets. Discussions range from using the Internet to pets to getting one's writing published for the first time. All are welcome to join in",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 3334,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

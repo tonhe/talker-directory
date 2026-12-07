@@ -1,0 +1,24 @@
+{
+  "id": "uglymug",
+  "name": "UglyMUG",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "UglyMUG is an online, interactive, user-extensible world. It is the longest running in the UK.\nHere people from around the world meet 24 hours a day, make friends, and form their own little communities. The landscape of Ugly is made of places that vary from the fantastic and enchanting, to the downright surreal and confusing. Ugly is not one specific game that can be described, rather it is a collection of the creative output of its players so it is constantly evolving.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "uglymug.org.uk",
+      "port": 6239,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "crystal-palace",
+  "name": "Crystal Palace",
+  "formerNames": [
+    "Palace",
+    "CP"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "acorn",
+    "family": null
+  },
+  "description": "The talkers are here to give a laid-back atmosphere for those over 18 years old. It focuses heavily on roleplaying one's personal life-style and interacting with others.",
+  "website": "http://cptalker.com:9901/cp",
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "cptalker.com",
+      "port": 9900,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 9900,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

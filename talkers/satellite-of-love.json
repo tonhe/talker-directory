@@ -1,0 +1,40 @@
+{
+  "id": "satellite-of-love",
+  "name": "Satellite of Love",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "haven",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "khazad-dum.ccsi.com",
+      "port": 1807,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "rootaction.net",
+      "port": 1807,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 3050,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

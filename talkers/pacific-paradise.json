@@ -1,0 +1,24 @@
+{
+  "id": "pacific-paradise",
+  "name": "Pacific Paradise",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "talkeros",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "maddhouse.com",
+      "port": 9900,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

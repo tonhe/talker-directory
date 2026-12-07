@@ -1,0 +1,43 @@
+{
+  "id": "uber",
+  "name": "Uberworld",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "Orbiting the UberHomePlanet DeathWorld, this satellite is the home and meeting place of thousands of UberCitizens.",
+  "website": "http://www.uberworld.org",
+  "opened": 1996,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "uberworld.ml.org",
+      "port": 2020,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "uberworld.org",
+      "port": 2020,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "uberworld.org",
+      "port": 2021,
+      "protocols": [
+        "tls"
+      ],
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

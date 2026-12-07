@@ -1,0 +1,34 @@
+{
+  "id": "the-plane-of-animals",
+  "name": "The Plane of Animals",
+  "formerNames": [
+    "POA"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "planes",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "planes.org",
+      "port": 4206,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "planes.org",
+      "port": 4208,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

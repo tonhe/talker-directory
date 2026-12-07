@@ -1,0 +1,24 @@
+{
+  "id": "bloodrose-manor",
+  "name": "Bloodrose Manor",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "BloodRose Manor is a talker designed for enjoyment of those who want to gather and have fun. It is also designed to be blind user friendly.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 7700,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

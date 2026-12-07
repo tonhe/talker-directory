@@ -1,0 +1,24 @@
+{
+  "id": "sommerland",
+  "name": "Sommerland",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "iforms",
+    "family": "iforms"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 5555,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "crystal-ball",
+  "name": "Crystal Ball",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 2030,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "realm-of-the-seeker",
+  "name": "Realm Of The Seeker",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": "Realm of the Seeker is based on the 'Sword of Truth' series of books by Terry Goodkind. Come join one of the most promising talkers online.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 8246,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "black-forest",
+  "name": "Black Forest",
+  "formerNames": [
+    "Blackforest"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "slack.net",
+      "port": 9050,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

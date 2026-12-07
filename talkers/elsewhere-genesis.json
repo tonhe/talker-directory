@@ -1,0 +1,24 @@
+{
+  "id": "elsewhere-genesis",
+  "name": "Elsewhere",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": "Elsewhere is a EW-too based talker. The name and theme come from Canadian singer Sarah McLachlan's song of the same title and was created as a place where people could go to have fun and enjoy friends. We've tried to create an atmosphere in the Orchids (our main room) that is comfortable for everyone.\nWe are very much like a family...that is growing every day. So come join the family!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "genesis.skl.com",
+      "port": 4444,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

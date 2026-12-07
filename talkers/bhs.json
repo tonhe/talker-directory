@@ -1,0 +1,24 @@
+{
+  "id": "bhs",
+  "name": "BHS",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "yerevan.acp.da.ru",
+      "port": 7777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

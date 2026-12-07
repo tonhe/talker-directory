@@ -1,0 +1,32 @@
+{
+  "id": "the-promised-land",
+  "name": "The Promised Land",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "talkeros",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 5999,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "rs6000.zgs.com",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rdw",
+  "name": "Red Dwarf",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "playground",
+    "family": "ewtoo"
+  },
+  "description": "Based on the TV program Red Dwarf",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "ewtoo.org",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "rdw.org.uk",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

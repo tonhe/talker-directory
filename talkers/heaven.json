@@ -1,0 +1,24 @@
+{
+  "id": "heaven",
+  "name": "Heaven",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "futurecode",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 2200,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

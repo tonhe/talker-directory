@@ -1,0 +1,40 @@
+{
+  "id": "val",
+  "name": "Valdemar",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "Welcome to Valdemar, a Fantasy Fiction talker for everyone! Faster and more flexible than web-chats, ideal for all ages and free.",
+  "website": null,
+  "opened": 1997,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "ewtoo.org",
+      "port": 2345,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "valdemar.ewtoo.org",
+      "port": 2345,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "valdemar.org",
+      "port": 2345,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

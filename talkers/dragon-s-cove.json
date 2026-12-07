@@ -1,0 +1,24 @@
+{
+  "id": "dragon-s-cove",
+  "name": "Dragon's Cove",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ramtits",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "leodas.com",
+      "port": 6980,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

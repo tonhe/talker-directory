@@ -1,0 +1,32 @@
+{
+  "id": "journeys",
+  "name": "Journeys",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": "Journeys is an all-ages talker based on travelling (Journeys:-). Everyone is welcome here to meet new people of all ages and backgrounds and enjoy themselves. Enjoy your Journeys!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 8999,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 9000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

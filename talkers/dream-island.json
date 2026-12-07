@@ -1,0 +1,32 @@
+{
+  "id": "dream-island",
+  "name": "Dream Island",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "One of the friendliest talkers on the net. We hope you enjoy your time here and hope you join our family as a member.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dream.custarg.org",
+      "port": 2222,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "dream.eni.net",
+      "port": 7777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

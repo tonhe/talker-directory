@@ -1,0 +1,26 @@
+{
+  "id": "lintilla-women-women",
+  "name": "Lintilla Women-Women",
+  "formerNames": [
+    "Lintilla Women to Women"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "lintilla.df.lth.se",
+      "port": 5001,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

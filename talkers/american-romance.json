@@ -1,0 +1,24 @@
+{
+  "id": "american-romance",
+  "name": "American Romance",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "American Romance is an over-18 talker. The theme of the talker is romantic places across the Americas. Enjoy laughter with friends or get away to a romantic setting.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 4305,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

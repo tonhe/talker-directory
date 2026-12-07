@@ -1,0 +1,24 @@
+{
+  "id": "the-lost-highway",
+  "name": "The Lost Highway",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "funcity.newaygo.mi.us",
+      "port": 6660,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

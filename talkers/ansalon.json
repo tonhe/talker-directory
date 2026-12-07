@@ -1,0 +1,26 @@
+{
+  "id": "ansalon",
+  "name": "Ansalon",
+  "formerNames": [
+    "Lands of Ansalon"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "pi.dune.net",
+      "port": 7679,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

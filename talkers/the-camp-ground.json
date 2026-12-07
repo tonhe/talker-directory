@@ -1,0 +1,24 @@
+{
+  "id": "the-camp-ground",
+  "name": "The Camp Ground",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "skl.com",
+      "port": 2267,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

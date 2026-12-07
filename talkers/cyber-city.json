@@ -1,0 +1,34 @@
+{
+  "id": "cyber-city",
+  "name": "Cyber City",
+  "formerNames": [
+    "CyberCity"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "Cyber City is based on the theme of what it would be like if people actually lived in Cyberspace. it is set up very much like a city. This talker is open to all ages, so come on in and enjoy the fun!",
+  "website": null,
+  "opened": 1998,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "lama.wild.net",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 3030,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

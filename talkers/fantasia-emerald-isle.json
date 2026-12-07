@@ -1,0 +1,32 @@
+{
+  "id": "fantasia-emerald-isle",
+  "name": "Fantasia Emerald Isle",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Sparkling water splashes over a stone ledge high overhead and into the waters of an emerald green lagoon. The call of an island bird can barely be deemed audible over the loud, seemingly primal roar of the crashing water. The water is warm and inviting, a sharp contrast to the brute power personified by the waterfall. Behind the curtain of water is what seems to be a cave in the rock face.\nThis world exists for lesbian and bi women.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "fantasia.galaxynet.com",
+      "port": 4010,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "lintilla.df.lth.se",
+      "port": 4010,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

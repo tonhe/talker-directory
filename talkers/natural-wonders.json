@@ -1,0 +1,24 @@
+{
+  "id": "natural-wonders",
+  "name": "Natural Wonders",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "paris",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 3210,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ballpark",
+  "name": "Ballpark",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "iforms",
+    "family": "iforms"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "armstrong.cs.buffalo.edu",
+      "port": 9595,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

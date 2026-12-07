@@ -1,0 +1,24 @@
+{
+  "id": "brew-city",
+  "name": "Brew City",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "Our talker is just a place to sit back and enjoy talking to your friends, with less lag than a bigger talker. We have a Milwaukee theme to ourselves, and yes beer is somewhat on the mind. We look to expand, and we look to become one of the better known places out there.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 6886,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

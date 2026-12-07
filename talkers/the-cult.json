@@ -1,0 +1,32 @@
+{
+  "id": "the-cult",
+  "name": "The Cult",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "sensisummink",
+    "family": "ewtoo"
+  },
+  "description": "The Cult is a semi-roleplaying talker written by james (Slaine), which is a heavily mutilated and improved version of SensiSummink 2.6b.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "cult.meep.org",
+      "port": 6666,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "cult.talkers.org",
+      "port": 6666,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

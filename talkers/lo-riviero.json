@@ -1,0 +1,24 @@
+{
+  "id": "lo-riviero",
+  "name": "Lo Riviero",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "exile",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 9920,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

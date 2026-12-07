@@ -1,0 +1,24 @@
+{
+  "id": "paris-by-night",
+  "name": "Paris By Night",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Who Never Dreamed of Visiting Paris, The Most Romantic City in the World?\nYou Are Looking For A Romantic Place? You Are Looking For A Funny Place? Come On Paris By Night, Chat in The Louvre, Meet In The Eiffel Tower, Have Fun in The Hotel…\nWe Are All Waiting For You!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 3210,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

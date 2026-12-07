@@ -1,0 +1,24 @@
+{
+  "id": "the-sugar-shack",
+  "name": "The Sugar Shack",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "The Sugar Shack... is a friendly, upbeat talker for all ages. Stop on in, or visit our homepage. All our users are guaranteed privacy and a harassment free environment.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "sugarshack.dune.net",
+      "port": 1313,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "star-trek-resurrection",
+  "name": "Star Trek: Resurrection",
+  "formerNames": [
+    "Beyond the Rim",
+    "Sci-Fi Chat"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": 2012,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "str.mushland.com",
+      "port": 1701,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

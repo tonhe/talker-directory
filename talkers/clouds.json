@@ -1,0 +1,32 @@
+{
+  "id": "clouds",
+  "name": "Clouds",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": 1998,
+  "hosts": [
+    {
+      "host": "clouds.megalinx.net",
+      "port": 5010,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "darkstar.cortland.edu",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

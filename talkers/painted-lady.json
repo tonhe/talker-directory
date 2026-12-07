@@ -1,0 +1,24 @@
+{
+  "id": "painted-lady",
+  "name": "Painted Lady",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 1839,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

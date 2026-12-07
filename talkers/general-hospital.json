@@ -1,0 +1,32 @@
+{
+  "id": "general-hospital",
+  "name": "General Hospital",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "slimepit",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": 1998,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "168.20.197.116",
+      "port": 1234,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 6020,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "amiga-forever",
+  "name": "Amiga Forever",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "The Amiga Forever talker, for amiga fans",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "amber.org.uk",
+      "port": 1200,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

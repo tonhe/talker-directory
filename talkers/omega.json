@@ -1,0 +1,24 @@
+{
+  "id": "omega",
+  "name": "Omega",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "rnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": 1998,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 3200,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

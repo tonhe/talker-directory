@@ -1,0 +1,26 @@
+{
+  "id": "house-of-pleasure-and-ecstacy",
+  "name": "House Of Pleasure And Ecstacy",
+  "formerNames": [
+    "Hope"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "chaos.talkermud.com",
+      "port": 6669,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

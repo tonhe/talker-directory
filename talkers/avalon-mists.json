@@ -1,0 +1,26 @@
+{
+  "id": "avalon-mists",
+  "name": "Avalon Mists",
+  "formerNames": [
+    "Alice in Avalon"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.jasc.net",
+      "port": 6900,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

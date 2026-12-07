@@ -1,0 +1,48 @@
+{
+  "id": "alice-s-looking-glass",
+  "name": "Alice's Looking Glass",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "A very friendly adult talker with a Lewis Carroll theme!",
+  "website": "http://alg.dune.net/",
+  "opened": 1997,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "alg.dune.net",
+      "port": 4405,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "dune.net",
+      "port": 4405,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 4405,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.net",
+      "port": 4405,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

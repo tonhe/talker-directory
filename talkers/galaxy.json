@@ -1,0 +1,24 @@
+{
+  "id": "galaxy",
+  "name": "Galaxy",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Many zany things accur on Galaxy, there are nice people to meet and good times to be had.\nGalaxy is new and just opened and like everything else it is always being updated and improved on.\nGalaxy's sole purpose is to provide a place where people can have a good time without having to worry about things getting out of hand. So give us a try and enjoy yourself.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "genesis.skl.com",
+      "port": 4040,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

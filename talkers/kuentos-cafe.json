@@ -1,0 +1,32 @@
+{
+  "id": "kuentos-cafe",
+  "name": "Kuentos Cafe",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "iforms",
+    "family": "iforms"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "buri.kuentos.guam.net",
+      "port": 3000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "huego.guam.net",
+      "port": 2000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

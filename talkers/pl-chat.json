@@ -1,0 +1,24 @@
+{
+  "id": "pl-chat",
+  "name": "PL Chat",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "UK Parent-Link chat rooms",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "amber.org.uk",
+      "port": 9990,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

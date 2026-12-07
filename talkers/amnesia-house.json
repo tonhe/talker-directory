@@ -1,0 +1,56 @@
+{
+  "id": "amnesia-house",
+  "name": "Amnesia House",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "The Amnesia House Talker (AH) is a fun place to log on and chat, because you can let anyone in the world read messages that you type.\nFeel free to strike up a conversation about absolutely any topic when you participate in this interactive public forum. You might decide to rendez-vous here to communicate with your friends, or introduce yourself to some of the regular users of this system.\nIf you're too busy to think up something witty to say, feel free to linger and let the others amuse you with their debate and banter.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "ah.cannock.ac.uk",
+      "port": 2222,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "ah.talkers.org",
+      "port": 2222,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "amnesiahouse.org",
+      "port": 2222,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "mytalker.org",
+      "port": 2222,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "trollied.org",
+      "port": 2222,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "republic",
+  "name": "Republic",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "republic",
+    "family": null
+  },
+  "description": "Republic is a talker with a difference. No superusers. No wizards. No staff. Just people.",
+  "website": "http://republic.snowplains.org:4002",
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "republic.snowplains.org",
+      "port": 4001,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "the-land-of-mu",
+  "name": "The Land of Mu",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "This is the Majestic land of Mu. A place for people of any race, religion, age, gender or sexual preference *grin* to gather and converse with one another. The Land of Mu is a thematic talker. Our theme is that of Magic and Mystery.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "mumu.oanet.com",
+      "port": 4321,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

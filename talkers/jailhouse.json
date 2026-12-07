@@ -1,0 +1,24 @@
+{
+  "id": "jailhouse",
+  "name": "Jailhouse",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "talkeros",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "snafu.net.au",
+      "port": 5500,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

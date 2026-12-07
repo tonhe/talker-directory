@@ -1,0 +1,24 @@
+{
+  "id": "cybereden",
+  "name": "CyberEden",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "rivendel",
+    "family": null
+  },
+  "description": "Welcome to CyberEden, a lost paradise on the edge of the galaxy.\nCyberEden was built in 1993 and financed by Rivendell International Communications. It is a fully functional CyberSpace station with both public and private rooms available. CyberEden also boasts an additional 20 rooms for your recreation pleasure. Other facilities include a pool room, a full service bar, training rooms, and a massage area.",
+  "website": null,
+  "opened": 1993,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "208.200.226.2",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

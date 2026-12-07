@@ -1,0 +1,24 @@
+{
+  "id": "fantastic-planet",
+  "name": "Fantastic Planet",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "talkeros",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 6050,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

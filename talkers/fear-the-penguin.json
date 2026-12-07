@@ -1,0 +1,24 @@
+{
+  "id": "fear-the-penguin",
+  "name": "Fear The Penguin",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "sensisummink",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "whispers.org",
+      "port": 9000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

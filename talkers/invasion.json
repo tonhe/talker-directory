@@ -1,0 +1,24 @@
+{
+  "id": "invasion",
+  "name": "Invasion",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "This is a talker where anything can happen, but watch out 'cause you could be abducted! This talker has it's own spaceship. You may go to Earth or Mars. Visit with the cute aliens. Keep watch though because they could be in disguise!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 9786,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

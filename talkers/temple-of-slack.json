@@ -1,0 +1,24 @@
+{
+  "id": "temple-of-slack",
+  "name": "Temple of Slack",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "haven",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "prairiedog.cs.indiana.edu",
+      "port": 2323,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

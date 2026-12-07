@@ -1,0 +1,24 @@
+{
+  "id": "comix",
+  "name": "Comix",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "Contrary to our name, which nobody wants to take credit for, we are not a comic book discussion group.\nWe are a small group who mostly login during US daytime hours to talk about the unimportant issues of the day and to mock the stupid. If you are stupid and have a tendency to become traumatized when textually ridiculed, please do not login. Otherwise, please feel free to drop in and waste some online time with us.\nQuick and clever wit not required, but helps.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "sunfire.org",
+      "port": 4321,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

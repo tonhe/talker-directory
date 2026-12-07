@@ -1,0 +1,24 @@
+{
+  "id": "universe",
+  "name": "Universe",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Theme: Our Universe!\nThe Big Bang marks the instant at which the universe began, when space and time came into existence and all the matter in the cosmos started to expand.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "universe.tirsek.com",
+      "port": 2631,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

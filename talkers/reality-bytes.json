@@ -1,0 +1,26 @@
+{
+  "id": "reality-bytes",
+  "name": "Reality Bytes",
+  "formerNames": [
+    "Reality Bites"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "servint.com",
+      "port": 8686,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

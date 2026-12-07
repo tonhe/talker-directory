@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talker directory</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; color: #222; background: #fff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  p.meta { color: #555; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid #ddd; vertical-align: top; }
+  th { font-weight: 600; }
+  code { font-size: 0.95em; }
+  a { color: #0645ad; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #ddd; background: #161616; }
+    p.meta { color: #aaa; }
+    th, td { border-color: #333; }
+    a { color: #8ab4f8; }
+  }
+</style>
+</head>
+<body>
+<h1>Talker directory</h1>
+<p class="meta" id="meta">Loading index.json</p>
+<p>Talkers the <a href="https://talkers.moopet.net/">active talker feed</a> lists as up. Every talker ever recorded has a file at <code>talkers/&lt;id&gt;.json</code>, and <a href="index.json">index.json</a> lists every one not merged into another. Data from moopet's talker archive (MIT).</p>
+<table>
+  <thead><tr><th>Talker</th><th>Family</th><th>Address</th></tr></thead>
+  <tbody id="rows"></tbody>
+</table>
+<script>
+(function () {
+  "use strict";
+  var meta = document.getElementById("meta");
+  var rows = document.getElementById("rows");
+
+  function cell(tr, node) {
+    var td = document.createElement("td");
+    td.appendChild(node);
+    tr.appendChild(td);
+  }
+
+  function text(s) { return document.createTextNode(s == null ? "" : String(s)); }
+
+  fetch("index.json", { cache: "no-cache" })
+    .then(function (r) {
+      if (!r.ok) { throw new Error("HTTP " + r.status); }
+      return r.json();
+    })
+    .then(function (index) {
+      var up = index.talkers.filter(function (t) { return t.hosts.length > 0; });
+      meta.textContent = up.length + " talkers up, checked " + (index.updated || "never") + ".";
+      up.forEach(function (t) {
+        var tr = document.createElement("tr");
+        var a = document.createElement("a");
+        a.href = "talkers/" + encodeURIComponent(t.id) + ".json";
+        a.textContent = t.name;
+        cell(tr, a);
+        cell(tr, text(t.family || ""));
+        var addrs = document.createElement("span");
+        t.hosts.forEach(function (h, i) {
+          if (i > 0) { addrs.appendChild(document.createElement("br")); }
+          var c = document.createElement("code");
+          c.textContent = h.port == null ? h.host : h.host + " " + h.port;
+          addrs.appendChild(c);
+        });
+        cell(tr, addrs);
+        rows.appendChild(tr);
+      });
+    })
+    .catch(function (e) { meta.textContent = "Could not load index.json: " + e.message; });
+}());
+</script>
+</body>
+</html>

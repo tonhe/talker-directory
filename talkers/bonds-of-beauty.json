@@ -1,0 +1,32 @@
+{
+  "id": "bonds-of-beauty",
+  "name": "Bonds of Beauty",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "maxnuts",
+    "family": "nuts"
+  },
+  "description": "Once upon a time, long ago in a far away land, a beautiful maiden was put to sleep by an evil spell. It was rumored that any man brave enough to fight the perils surrounding her castle and kiss the sleeping princess would be her one true love for the rest of their lives. And so begins the tale of Sleeping Beauty.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "beauty.binhost.com",
+      "port": 7878,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "beauty.dune.net",
+      "port": 7878,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

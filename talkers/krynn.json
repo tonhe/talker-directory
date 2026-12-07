@@ -1,0 +1,24 @@
+{
+  "id": "krynn",
+  "name": "Krynn",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": 2000,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "empia.co.uk",
+      "port": 4545,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

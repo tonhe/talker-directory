@@ -1,0 +1,24 @@
+{
+  "id": "mettal-after-dark",
+  "name": "Mettal After Dark",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": 2001,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "fruits.foobarhouse.com",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "the-summercamp",
+  "name": "The Summercamp",
+  "formerNames": [
+    "The Global Summer Camp"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "matrix",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "polypc47.chem.rug.nl",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

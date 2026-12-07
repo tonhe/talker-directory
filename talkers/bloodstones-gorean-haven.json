@@ -1,0 +1,24 @@
+{
+  "id": "bloodstones-gorean-haven",
+  "name": "Bloodstone's Gorean Haven",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "This is a strictly 18+ roleplay/learning talker, based on the John Norman series. If you are unfamiliar with the series, are 18+, and would like to know more, feel free to stop by and check us out.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 8114,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

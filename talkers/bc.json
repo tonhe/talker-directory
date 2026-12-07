@@ -1,0 +1,24 @@
+{
+  "id": "bc",
+  "name": "Blame Canada",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "Well, all talkers claim to have friendly staff members, friendly residents, friendly robots, etc. etc. We don't (claim it, that is). We encourage you to find out for yourself.\nWhat makes us different is that we're fond of Canada and Canadians... in fact, we even let them log on to the talker.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "blamecanada.bering.gl",
+      "port": 1977,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

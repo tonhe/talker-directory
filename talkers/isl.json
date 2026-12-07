@@ -1,0 +1,40 @@
+{
+  "id": "isl",
+  "name": "Island",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "Our talker is called Island, because we feel that we are an island amid the hordes of small, unprofessional, and unpredictible talkers. Since talkers essentially reflect the residents, we want to provide a great place to hang out, chat with friends, and make new friends.",
+  "website": "http://island.subnigra.com",
+  "opened": 1997,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "island.ekto.org",
+      "port": 8008,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "island.subnigra.com",
+      "port": 8000,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talkers.skl.com",
+      "port": 8000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "highlands",
+  "name": "Highlands",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "joot",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": 1998,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "flash.dalnet.se",
+      "port": 7777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "garfield.anderson.colimbus.oh.us",
+      "port": 9999,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "highlands.ml.org",
+      "port": 7777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "tb.dynip.com",
+      "port": 9999,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "www.signwave.com",
+      "port": 9999,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

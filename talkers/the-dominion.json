@@ -1,0 +1,24 @@
+{
+  "id": "the-dominion",
+  "name": "The Dominion",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": "The Dominion is a talker based on a medieval setting. The idea of Dominion is to provide a fun place to talk with other people, and to meet new people from all over the world. The medieval setting is reflected in various locations that you can visit, the main features being the Town and the Castle. Also, the various staff members of Dominion have titles based on the medieval genre, ranging from Scouts, who help new users become familiar with the system, through Chancellors, Guards, Knights, Lords, and Ladys up to the Archmage who is responsible for the system overall.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dominion.net.uk",
+      "port": 2468,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "the-plane-of-peace",
+  "name": "The Plane of Peace",
+  "formerNames": [
+    "POP",
+    "Dolphins",
+    "POD"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "planes",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "planes.org",
+      "port": 4209,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

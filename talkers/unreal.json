@@ -1,0 +1,32 @@
+{
+  "id": "unreal",
+  "name": "Unreal",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": "A place out of sync with reality",
+  "website": "http://www.users.globalnet.co.uk/~dcrsp/simple/me/unreal.html",
+  "opened": 1999,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "amber.org.uk",
+      "port": 7777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "unreal.snowplains.org",
+      "port": 7777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

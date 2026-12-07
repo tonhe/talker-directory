@@ -1,0 +1,24 @@
+{
+  "id": "ds-wonderland",
+  "name": "DS Wonderland",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "DS Wonderland is an adult oriented interactive world, where like-minded individuals come to discuss and experiment with female dominance and the BDSM scene. The staff is open and friendly, and willing to happily answer any questions you may have. We have fantastic games coded into the talker, such as trivia, a full working casino and lots of shops to choose from that offer plenty of clothing and fetish wear. Everyone 18+ is welcome, so stop by and chat with us today!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dswonderland.com",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

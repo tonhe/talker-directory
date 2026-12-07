@@ -1,0 +1,24 @@
+{
+  "id": "wank",
+  "name": "FurToonia",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "tinymuck",
+    "family": "tinymud"
+  },
+  "description": "FurToonia is a MUCK themed to furries, or anthropomorphic animals, and 'toons, and has a thriving anime district.\nOriginally designed back in 1994 around Toon characters and Furry animals, it has grown to become a HUGE world and surrounding Universe (w/ more worlds) with over 2500 characters of every type, over 68000 objects total, and themed areas for every taste.",
+  "website": "http://furtoonia.net/",
+  "opened": 1994,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "ft.furtoonia.net",
+      "port": 9999,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

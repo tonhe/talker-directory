@@ -1,0 +1,32 @@
+{
+  "id": "astral-planes",
+  "name": "Astral Planes",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pg96",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "215.233.242.2",
+      "port": 2323,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "madrory.com",
+      "port": 4444,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

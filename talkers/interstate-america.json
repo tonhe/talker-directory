@@ -1,0 +1,24 @@
+{
+  "id": "interstate-america",
+  "name": "Interstate America",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "Lonesome is a truck driver from Texas. We based this talker on his journeys. We welcome all travelers to come in and have some coffee, or just sit around to shoot the breeze. Ya may be surprised! Ya'll come see us!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 3300,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

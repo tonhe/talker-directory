@@ -1,0 +1,40 @@
+{
+  "id": "manor",
+  "name": "The Manor",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "sensisummink",
+    "family": "ewtoo"
+  },
+  "description": "The Manor is this great place enshrouded in a deep, strong, thick forest of trees... a place your friends brought you... down a twisting scenic brick trail which leads to a large semi medieval manor with aged paint and weathered bricks. Inside a comfortably muted atmosphere with sparse yet perfect natural lighting, and a large fireplace for night gatherings.\nNo electricity, no TV, no source for 'unpleasant' real life intrusion. The Manor is a scenic hideaway with aged rooms furnished with large overstuffed couches, tables that have settings for coffee or tea for the chatting acquaintances who reside in comfort, and happiness.",
+  "website": null,
+  "opened": 1997,
+  "closed": 2015,
+  "hosts": [
+    {
+      "host": "manor.omn.net",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "manor.talkers.uk.com",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "themanor.org",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

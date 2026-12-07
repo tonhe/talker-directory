@@ -1,0 +1,24 @@
+{
+  "id": "alcatraz",
+  "name": "Alcatraz",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "We have taken the average Ew-Too talker and set it up to resemble a prison. We have renamed the Admins to Warden... and SU's to Guards, etc. We have Smokes as our talker's currency to buy and manipulate cool stuff in our net world. We have cool socials and room descriptions that will make your Coed experience of our Prison life interesting to say the least. We also have a few games for you to play while at Alcatraz. There is Paper Rock Scissors, Dice, slots, familiars, and now you can even morph yourself into just about anything.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talkers.skl.com",
+      "port": 7777,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

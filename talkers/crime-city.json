@@ -1,0 +1,24 @@
+{
+  "id": "crime-city",
+  "name": "Crime City",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": 2000,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "averis.org",
+      "port": 9999,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

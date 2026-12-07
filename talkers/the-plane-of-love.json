@@ -1,0 +1,24 @@
+{
+  "id": "the-plane-of-love",
+  "name": "The Plane of Love",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "planes",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "planes.org",
+      "port": 4204,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

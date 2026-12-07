@@ -1,0 +1,26 @@
+{
+  "id": "deep-space-36",
+  "name": "Deep Space 36",
+  "formerNames": [
+    "DS36"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "worlds",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "globegate.utm.edu",
+      "port": 9624,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

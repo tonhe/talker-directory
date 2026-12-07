@@ -1,0 +1,48 @@
+{
+  "id": "sp",
+  "name": "Snowplains",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": "The theme of the talker (or MUG or MUSH or whatever you wish to call it, but it's not really a MUD) is, erm, a snowplain. The guides, superusers and admin are all penguins of varying sorts (Chocolate, Royal and King/Emperor as appropriate).",
+  "website": "http://www.snowplains.org",
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "mayhem.chu.cam.ac.uk",
+      "port": 3456,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "snowplains.enquiries.com",
+      "port": 3456,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "snowplains.org",
+      "port": 3456,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "squeak.fitz.cam.ac.uk",
+      "port": 3456,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

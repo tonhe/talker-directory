@@ -1,0 +1,40 @@
+{
+  "id": "the-gathering",
+  "name": "The Gathering",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "gatherer",
+    "family": null
+  },
+  "description": "The Gathering is a fun and exciting place where you can meet people from all around the world. But then aren't all talkers like that? What makes The Gathering so special is that there are no SuperUsers or whatever telling you want you can or cannot do. _YOU_ the users are the ones that do that.\nEvery user gets to decide if they don't want to hear someone, or if they should be allowed in the group with a unique democratic voting system. So come and try it today - you _KNOW_ you want to.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "137.73.8.13",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "gathering.org.uk",
+      "port": 5000,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "tg.spods.dcs.kcl.ac.uk",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

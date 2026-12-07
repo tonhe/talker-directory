@@ -1,0 +1,34 @@
+{
+  "id": "lighthouse",
+  "name": "Lighthouse",
+  "formerNames": [
+    "The Light House"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "jats",
+    "family": null
+  },
+  "description": "The LightHouse is a great fun place to hang out. With a fantastic web interface and an offline who, you can always see when your friends are on. There are lotsa people there to chat with. They are fun, intelligent and always there for you to lean on and get cheered up! Drop by, you won't regret it! Also the program their running JATS rocks! Offers lotsa commands and stuff for everyone!!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "mookie.com",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "pl122d.eecs.lehigh.edu",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

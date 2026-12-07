@@ -1,0 +1,32 @@
+{
+  "id": "flirt-town",
+  "name": "Flirt Town",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": "Adult talker (18+) based now in Washington DC area, theme is Washington.",
+  "website": null,
+  "opened": null,
+  "closed": 2019,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 3200,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talkercore.com",
+      "port": 3200,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

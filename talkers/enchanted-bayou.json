@@ -1,0 +1,24 @@
+{
+  "id": "enchanted-bayou",
+  "name": "Enchanted Bayou",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "Enchanted Bayou is a Louisiana Plantation that is always open to visitors.\nWe began this talker so we and all of our friends on the net had a friendly place where we could go and chat and have fun. We hope you find the place as enjoyable as we do. And like I said....we like visitors.\nSo come for a visit and if you like it there, stay a spell and enjoy the good down-home atmosphere.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "cafe.mudservices.com",
+      "port": 4567,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

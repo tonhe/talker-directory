@@ -1,0 +1,34 @@
+{
+  "id": "dimensions",
+  "name": "Dimensions",
+  "formerNames": [
+    "DM"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": "WELCOME to a place of peace in the center of the universe. In every direction, you see portals to other dimensions...\nSome lead to the future, some to the past, some to other existences. You may stand at a portal and watch the world pass by...\nOr you may sit and visit with others while time and the universe continue around you...",
+  "website": null,
+  "opened": 1997,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dimensions.eni.net",
+      "port": 4444,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "dm.trica.com",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

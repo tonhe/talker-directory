@@ -1,0 +1,24 @@
+{
+  "id": "cuban-bar",
+  "name": "Cuban Bar",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "The Cuban Bar is a telnet chat server created in 1995 at the University of Nijmegen by Patrick Hochstenbach (aka Fidel).\nThe service has been up and running, with some gaps, since this date.",
+  "website": "https://cubanbar.hochstenbach.net/",
+  "opened": 1995,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "cubanbar.hochstenbach.net",
+      "port": 1234,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

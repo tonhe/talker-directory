@@ -1,0 +1,24 @@
+{
+  "id": "sleepy-mystic-castle",
+  "name": "Sleepy Mystic Castle",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "mystic.sleepy.net",
+      "port": 5007,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "abbey-road",
+  "name": "Abbey Road",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "amnuts",
+    "family": "nuts"
+  },
+  "description": "Beatles, Classic Rock and music in general.",
+  "website": null,
+  "opened": 1995,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 2500,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.com",
+      "port": 2502,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "resort",
+  "name": "The Resort",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "summink",
+    "family": "ewtoo"
+  },
+  "description": "The Resort is a free, full featured virtual chat community, specially designed to be a fun, comfortable, and secure atmosphere to make new friends, and meet people.",
+  "website": "http://www.resort.org",
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "evans.cudenver.edu",
+      "port": 2323,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "evans.denver.colorado.edu",
+      "port": 2323,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "resort.org",
+      "port": 2323,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

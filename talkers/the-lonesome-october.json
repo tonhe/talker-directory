@@ -1,0 +1,24 @@
+{
+  "id": "the-lonesome-october",
+  "name": "The Lonesome October",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pg96",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dilbert.shawnee.edu",
+      "port": 3000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

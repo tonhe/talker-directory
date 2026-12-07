@@ -1,0 +1,24 @@
+{
+  "id": "volcanic-isle",
+  "name": "Volcanic Isle",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "joot",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "shell.acmenet.net",
+      "port": 7040,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

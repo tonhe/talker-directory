@@ -1,0 +1,32 @@
+{
+  "id": "darknyte-manor",
+  "name": "Darknyte Manor",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "peanuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "darkfantastic.net",
+      "port": 3333,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "darknyte.com",
+      "port": 3333,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

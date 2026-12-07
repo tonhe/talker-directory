@@ -1,0 +1,32 @@
+{
+  "id": "queen-vic",
+  "name": "Queen Vic",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "iforms",
+    "family": "iforms"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "qv.ml.org",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "vic.emap.com",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

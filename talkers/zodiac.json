@@ -1,0 +1,24 @@
+{
+  "id": "zodiac",
+  "name": "Zodiac",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "oot",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "abyss.bcl.net",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "the-cruise",
+  "name": "The Cruise",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "sensisummink",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": 1997,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "ohms.electronic.co.uk",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

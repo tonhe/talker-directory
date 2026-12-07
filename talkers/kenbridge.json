@@ -1,0 +1,32 @@
+{
+  "id": "kenbridge",
+  "name": "Kenbridge",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "oot",
+    "family": null
+  },
+  "description": "The Jungle is a fun and friendly place to chat!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "128.239.1.14",
+      "port": 9000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "msinets.com",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

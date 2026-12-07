@@ -1,0 +1,24 @@
+{
+  "id": "ice-fire",
+  "name": "Ice Fire",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "It is Ice Fire's mission to be a safe, comfortable BDSM oriented place to learn and play online. To accomplish this by providing the basics of reliable information, entertainment, friendship and respect.",
+  "website": null,
+  "opened": 1997,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.ironrose.org",
+      "port": 7000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

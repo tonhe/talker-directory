@@ -1,0 +1,32 @@
+{
+  "id": "turf",
+  "name": "Turf",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "A Mud/Talker based around the code of Merc and Envy, offering privacy for its residents, whilst retaining MUD features.",
+  "website": "http://www.turf.org",
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "figz.com",
+      "port": 3307,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "turf.org",
+      "port": 4000,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

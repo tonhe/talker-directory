@@ -1,0 +1,24 @@
+{
+  "id": "st-james-haven",
+  "name": "St James' Haven",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "haven",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "stjames.ml.org",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

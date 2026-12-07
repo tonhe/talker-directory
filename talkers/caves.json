@@ -1,0 +1,40 @@
+{
+  "id": "caves",
+  "name": "Caves",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "tombstone",
+    "family": null
+  },
+  "description": "Caves is a 3 year old talker based loosely on the neanderthal/dinosaur eras.\nIt is now out of its infancy, and is growing in size every day.\nIt is certainly small and friendly, and always welcomes any new users into its family like atmosphere.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "caves.ilserv.com",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "caves.tf",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "caves.uk.net",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

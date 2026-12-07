@@ -1,0 +1,24 @@
+{
+  "id": "seven-realms",
+  "name": "Seven Realms",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ramtits",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.org",
+      "port": 4500,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

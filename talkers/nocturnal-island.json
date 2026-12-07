@@ -1,0 +1,24 @@
+{
+  "id": "nocturnal-island",
+  "name": "Nocturnal Island",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "There have been people marooned on Nocturnal Island\nYou have entered Nocturnal Cove...",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "bbs.signwave.com",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "phase",
+  "name": "Phase",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "circle",
+    "family": "diku"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "spod.org",
+      "port": 5001,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

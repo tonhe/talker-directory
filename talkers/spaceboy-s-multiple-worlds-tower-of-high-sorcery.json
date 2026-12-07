@@ -1,0 +1,24 @@
+{
+  "id": "spaceboy-s-multiple-worlds-tower-of-high-sorcery",
+  "name": "Spaceboy's Multiple Worlds: Tower of High Sorcery",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "conan.ids.net",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

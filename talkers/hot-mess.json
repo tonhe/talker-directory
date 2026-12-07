@@ -1,0 +1,24 @@
+{
+  "id": "hot-mess",
+  "name": "Hot Mess",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": null,
+  "website": "https://hot-mess.net/",
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "hot-mess.net",
+      "port": 9900,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

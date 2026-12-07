@@ -1,0 +1,24 @@
+{
+  "id": "undersea-adventure",
+  "name": "Undersea Adventure",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "joot",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": 1998,
+  "closed": 1998,
+  "hosts": [
+    {
+      "host": "shell.acmenet.net",
+      "port": 7030,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

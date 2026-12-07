@@ -1,0 +1,34 @@
+{
+  "id": "typo-town",
+  "name": "Typo Town",
+  "formerNames": [
+    "TypoTown"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "mamnuts",
+    "family": "nuts"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "talker.com",
+      "port": 6666,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "typotown.net",
+      "port": 6666,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "the-concert",
+  "name": "The Concert",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ncohafmuta",
+    "family": "ncohafmuta"
+  },
+  "description": "Started long ago, and finally brought back. The Concert is a talker for music lovers of all types and ages. This talkr is great for any type of user, new or experienced, and all of the users here are great.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "gadget.newaygo.mi.us",
+      "port": 8000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "muc.muohio.edu",
+      "port": 6500,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

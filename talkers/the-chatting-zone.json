@@ -1,0 +1,50 @@
+{
+  "id": "the-chatting-zone",
+  "name": "The Chatting Zone",
+  "formerNames": [
+    "TCZ"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": null,
+    "family": null
+  },
+  "description": "With a highly international userbase, The Chatting Zone (TCZ) is a popular social mud with the option of exploring the many games and locations built by the userbase as well as creating your own. Many games are available to play, including Scrabble, LORD (RPG), GO, Poker, Boggle, Monopoly, Dominoes, Chess, Connect 4, Yahtzee, Lights Out, Bridge, Cribbage, Jeopardy and many, many more. Regular tournaments are held! A heavily used Bulletin Board System with many topics of discussion. The ability to create your own rooms/locations/games with the easy-to-learn/easy-to-master custom coding language.\nA 24-hour mud with a friendly and helpful admin team who are here to guide you through the first steps of being a newbie in a new world. Get chatting - Get on TCZ!",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "reliant.lasermoon.co.uk",
+      "port": 8342,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "tcz.anglianet.co.uk",
+      "port": 8342,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "tcz.galaxsw.co.uk",
+      "port": 8342,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "thechattingzone.uk",
+      "port": 8342,
+      "status": "up",
+      "lastChecked": "2026-12-07T04:00:29.798Z",
+      "lastUp": "2026-12-07T04:00:29.798Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

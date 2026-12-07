@@ -1,0 +1,64 @@
+{
+  "id": "caliburn",
+  "name": "Caliburn",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "nuts",
+    "family": "nuts"
+  },
+  "description": "You enter an old abandoned ruin at the edge of town. The ruin is on the edge of a lake that you have walked around many times. But as you enter one room, you see something you've never seen before. Through the crack in one wall, with a broken mirror still hanging there, you see an enchanted land. A land of mystery, of wizards and warlocks, of knights and ladies. A single signpost shows the way to this enchanted land, as you step through the portal. The name on the signpost?\nCaliburn.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "bbs.signwave.com",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "caliburn.signwave.com",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "galjoen.cs.vu.ml",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "kits.cs.vu.ml",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "server.seis.com",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "user1.megalinx.net",
+      "port": 8888,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

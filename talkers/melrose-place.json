@@ -1,0 +1,26 @@
+{
+  "id": "melrose-place",
+  "name": "Melrose Place",
+  "formerNames": [
+    "Melrose Chat"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "haven",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "curryco.com",
+      "port": 4616,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

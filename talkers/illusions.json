@@ -1,0 +1,32 @@
+{
+  "id": "illusions",
+  "name": "Illusions",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "haven",
+    "family": null
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "illusions.zeal.net",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "piglet.cc.utexas.edu",
+      "port": 6969,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

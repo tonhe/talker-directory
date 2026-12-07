@@ -1,0 +1,73 @@
+{
+  "codebases": [{"shortName": "pgplus", "name": "Playground Plus"}],
+  "groups": [],
+  "multiWorlds": [],
+  "resources": [],
+  "dataOrigins": [],
+  "talkers": [
+    {
+      "name": "Foo Talker",
+      "slug": "foo",
+      "aka": ["Old Foo", "foo-owner@example.com"],
+      "admins": ["Alice", "bob@example.org"],
+      "coders": ["Carol"],
+      "codebase": "PGPlus",
+      "description": "A test talker. Mail <a href=\"mailto:foo@example.com\">the admins</a> or write to staff@example.net.",
+      "notes": "First line<br>Second line<br />contact: notes@example.com",
+      "yearOpened": 1996,
+      "yearClosed": "2004",
+      "resources": [
+        {"type": "email", "url": "mailto:foo@example.com"},
+        {"type": "website", "url": "http://old.foo.example/", "broken": true},
+        {"type": "website", "url": "https://foo.example/"},
+        {"type": "wayback", "url": "https://web.archive.org/web/2000/foo.example"}
+      ],
+      "hosts": [
+        {"hostname": "Foo.Example", "port": 4000, "secure": true},
+        {"hostname": "alt.foo.example", "port": 2323}
+      ]
+    },
+    {
+      "name": "Bar",
+      "ewtooAbbr": "BAR",
+      "codebase": "nuts",
+      "note": "Typo field note.",
+      "hosts": [{"hostname": "bar.example", "port": 7000}]
+    },
+    {
+      "name": "Castle",
+      "codebase": "made-up-base",
+      "hosts": [{"hostname": "castle.one.example", "port": 5050}]
+    },
+    {
+      "name": "Castle",
+      "hosts": [{"hostname": "castle.two.example", "port": 5050}]
+    },
+    {
+      "name": "Shell Talker",
+      "ssh": true,
+      "hosts": [{"hostname": "shell.example", "port": 22}]
+    },
+    {
+      "name": "Blocked One",
+      "hosts": [{"hostname": "blocked.example", "port": 6000, "blocked": true}]
+    },
+    {
+      "name": "No Port",
+      "hosts": [{"hostname": "noport.example"}]
+    },
+    {
+      "name": "Shared A",
+      "hosts": [{"hostname": "shared.example", "port": 8000}]
+    },
+    {
+      "name": "Shared B",
+      "hosts": [{"hostname": "shared.example", "port": 8000, "web": true}]
+    },
+    {
+      "name": "Hidden Talker",
+      "hide": true,
+      "hosts": [{"hostname": "hidden.example", "port": 9000}]
+    }
+  ]
+}

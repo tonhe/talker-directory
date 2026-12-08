@@ -1,0 +1,56 @@
+{
+  "id": "surfers",
+  "name": "Surfers",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "ewtoo",
+    "family": "ewtoo"
+  },
+  "description": "A talker inhabited by a group of lazy long-haired, tanned layabouts who bum around on the beach all day desperately trying not to do any work.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "muscle.rai.kcl.ac.uk",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "nix.mechnet.liv.ac.uk",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "surfers.fysh.org",
+      "port": 4242,
+      "status": "up",
+      "lastChecked": "2026-12-08T04:00:24.640Z",
+      "lastUp": "2026-12-08T04:00:24.640Z",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "surfers.org",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "surfers.spods.co.uk",
+      "port": 4242,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

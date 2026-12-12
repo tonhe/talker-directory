@@ -1,0 +1,28 @@
+{
+  "id": "haven",
+  "name": "Haven",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "haven.enyc.org.uk",
+      "port": 7777,
+      "protocols": [
+        "ssh",
+        "tls"
+      ],
+      "status": "up",
+      "lastChecked": "2026-12-12T04:00:30.002Z",
+      "lastUp": "2026-12-12T04:00:30.002Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

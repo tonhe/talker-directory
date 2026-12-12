@@ -1,0 +1,44 @@
+{
+  "id": "ei",
+  "name": "Emerald Isle",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "wets",
+    "family": null
+  },
+  "description": "The Emerald Isle design is based on Kodiak Alaska. Kodiak Island's nickname is The Emerald Isle.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "emisle.com",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "emisle.hostdango.com",
+      "port": 443,
+      "protocols": [
+        "tls",
+        "web"
+      ],
+      "status": "up",
+      "lastChecked": "2026-12-12T04:00:30.002Z",
+      "lastUp": "2026-12-12T04:00:30.002Z",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "talker.org",
+      "port": 5000,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

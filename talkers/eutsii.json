@@ -1,0 +1,42 @@
+{
+  "id": "eutsii",
+  "name": "Enchantment Under The Sea",
+  "formerNames": [
+    "EUTS"
+  ],
+  "mergedInto": null,
+  "codebase": {
+    "name": "arien",
+    "family": null
+  },
+  "description": "Enchantment Under the Sea is the world's most popular NUTS based English language Talker -- Come join us under the sea! Meet hundreds of interesting and diverse users, play games, and get your own free email address and subdomain.\nMUD user friendly.",
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "dune.net",
+      "port": 1998,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "euts.org",
+      "port": 1997,
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "euts.org",
+      "port": 2000,
+      "status": "up",
+      "lastChecked": "2026-12-12T04:00:30.002Z",
+      "lastUp": "2026-12-12T04:00:30.002Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

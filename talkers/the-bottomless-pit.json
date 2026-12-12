@@ -1,0 +1,24 @@
+{
+  "id": "the-bottomless-pit",
+  "name": "The Bottomless Pit",
+  "formerNames": [],
+  "mergedInto": null,
+  "codebase": {
+    "name": "pgplus",
+    "family": "ewtoo"
+  },
+  "description": null,
+  "website": null,
+  "opened": null,
+  "closed": null,
+  "hosts": [
+    {
+      "host": "pit.enyc.org.uk",
+      "port": 7422,
+      "status": "up",
+      "lastChecked": "2026-12-12T04:00:30.002Z",
+      "lastUp": "2026-12-12T04:00:30.002Z",
+      "firstSeen": "2026-12-07"
+    }
+  ]
+}

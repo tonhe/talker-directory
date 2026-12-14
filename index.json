@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-13T04:00:39.760Z",
+  "updated": "2026-12-14T04:00:26.391Z",
   "talkers": [
     {
       "id": "bicol-channel",
@@ -12,7 +12,7 @@
         {
           "host": "bc.kelotz.net",
           "port": 2018,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -26,21 +26,7 @@
         {
           "host": "brigandine.org",
           "port": 9390,
-          "lastUp": "2026-12-13T04:00:39.760Z"
-        }
-      ]
-    },
-    {
-      "id": "burbs",
-      "name": "The 'Burbs",
-      "family": "ewtoo",
-      "file": "talkers/burbs.json",
-      "notes": "notes/burbs.md",
-      "hosts": [
-        {
-          "host": "burbs.org",
-          "port": 4567,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -54,21 +40,7 @@
         {
           "host": "chatmud.com",
           "port": 7777,
-          "lastUp": "2026-12-13T04:00:39.760Z"
-        }
-      ]
-    },
-    {
-      "id": "cotn",
-      "name": "Children of the Night",
-      "family": "nuts",
-      "file": "talkers/cotn.json",
-      "notes": "notes/cotn.md",
-      "hosts": [
-        {
-          "host": "cotn.subnigra.com",
-          "port": 6969,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -82,7 +54,7 @@
         {
           "host": "cptalker.com",
           "port": 9900,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -96,7 +68,7 @@
         {
           "host": "cubanbar.hochstenbach.net",
           "port": 1234,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -110,7 +82,7 @@
         {
           "host": "ds.enyc.org.uk",
           "port": 8688,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -124,7 +96,7 @@
         {
           "host": "emisle.hostdango.com",
           "port": 443,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -138,7 +110,7 @@
         {
           "host": "euts.org",
           "port": 2000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -152,7 +124,7 @@
         {
           "host": "foothills.chat",
           "port": 443,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -166,7 +138,7 @@
         {
           "host": "haven.enyc.org.uk",
           "port": 7777,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -180,7 +152,7 @@
         {
           "host": "hot-mess.net",
           "port": 9900,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -194,7 +166,7 @@
         {
           "host": "island.subnigra.com",
           "port": 8000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -208,7 +180,21 @@
         {
           "host": "republic.snowplains.org",
           "port": 4001,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
+        }
+      ]
+    },
+    {
+      "id": "resort",
+      "name": "The Resort",
+      "family": "ewtoo",
+      "file": "talkers/resort.json",
+      "notes": null,
+      "hosts": [
+        {
+          "host": "resort.org",
+          "port": 2323,
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -222,12 +208,12 @@
         {
           "host": "portugal-virtual.org",
           "port": 6969,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         },
         {
           "host": "selva.grogue.org",
           "port": 8888,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -241,7 +227,21 @@
         {
           "host": "snowplains.org",
           "port": 3456,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
+        }
+      ]
+    },
+    {
+      "id": "surfers",
+      "name": "Surfers",
+      "family": "ewtoo",
+      "file": "talkers/surfers.json",
+      "notes": "notes/surfers.md",
+      "hosts": [
+        {
+          "host": "surfers.fysh.org",
+          "port": 4242,
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -255,7 +255,7 @@
         {
           "host": "swix.ch",
           "port": 2001,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -269,7 +269,7 @@
         {
           "host": "pit.enyc.org.uk",
           "port": 7422,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -283,7 +283,7 @@
         {
           "host": "thechattingzone.uk",
           "port": 8342,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -297,7 +297,7 @@
         {
           "host": "the-dating-game.net",
           "port": 5959,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -311,7 +311,7 @@
         {
           "host": "gathering.org.uk",
           "port": 5000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -325,12 +325,12 @@
         {
           "host": "mr-chatterbox.allness.net",
           "port": 3000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         },
         {
           "host": "truefriends.org.uk",
           "port": 3000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -344,7 +344,7 @@
         {
           "host": "furrymuck.com",
           "port": 8888,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -358,7 +358,7 @@
         {
           "host": "turf.org",
           "port": 4000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -372,7 +372,7 @@
         {
           "host": "slack.nosuchluck.net",
           "port": 7979,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -386,7 +386,26 @@
         {
           "host": "typotown.net",
           "port": 6666,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
+        }
+      ]
+    },
+    {
+      "id": "uber",
+      "name": "Uberworld",
+      "family": "ewtoo",
+      "file": "talkers/uber.json",
+      "notes": "notes/uber.md",
+      "hosts": [
+        {
+          "host": "uberworld.org",
+          "port": 2020,
+          "lastUp": "2026-12-14T04:00:26.391Z"
+        },
+        {
+          "host": "uberworld.org",
+          "port": 2021,
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -400,7 +419,7 @@
         {
           "host": "ft.furtoonia.net",
           "port": 9999,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -414,7 +433,7 @@
         {
           "host": "culturalwasteland.tv",
           "port": 4000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -428,7 +447,7 @@
         {
           "host": "winter.mushpark.com",
           "port": 3000,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     },
@@ -442,7 +461,7 @@
         {
           "host": "zmc-place.enyc.org.uk",
           "port": 8682,
-          "lastUp": "2026-12-13T04:00:39.760Z"
+          "lastUp": "2026-12-14T04:00:26.391Z"
         }
       ]
     }

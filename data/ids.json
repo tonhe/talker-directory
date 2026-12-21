@@ -1747,6 +1747,7 @@
     "hosts": [
       "emisle.com:5000",
       "emisle.hostdango.com:443",
+      "emisle.hostdango.com:5000",
       "talker.org:5000"
     ],
     "name": "Emerald Isle"
@@ -2687,7 +2688,8 @@
   },
   "house-party": {
     "hosts": [
-      "moink.nmsu.edu:8000"
+      "moink.nmsu.edu:8000",
+      "yukari.univnorthco.edu:5000"
     ],
     "name": "House Party"
   },
@@ -3740,6 +3742,7 @@
   },
   "nowhereland": {
     "hosts": [
+      "216.172.181.2:9999",
       "nowhereland.dune.net:1234"
     ],
     "name": "NoWhereLand"
@@ -4106,6 +4109,7 @@
   },
   "post-partum": {
     "hosts": [
+      "oi.liquid.spod.org:3000",
       "stimpy.2y.net:3000"
     ],
     "name": "Post Partum"
@@ -4370,7 +4374,7 @@
   },
   "s2k": {
     "hosts": [
-      "atlantis.sk:",
+      "atlantis.sk:7000",
       "atlantis.talker.sk:",
       "sass.jg.ee:2010"
     ],

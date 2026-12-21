@@ -28,9 +28,20 @@
         "web"
       ],
       "status": "up",
-      "lastChecked": "2026-12-20T04:00:31.316Z",
-      "lastUp": "2026-12-20T04:00:31.316Z",
+      "lastChecked": "2026-12-21T04:00:23.337Z",
+      "lastUp": "2026-12-21T04:00:23.337Z",
       "firstSeen": "2026-12-07"
+    },
+    {
+      "host": "emisle.hostdango.com",
+      "port": 5000,
+      "protocols": [
+        "tls"
+      ],
+      "status": "unknown",
+      "lastChecked": null,
+      "lastUp": null,
+      "firstSeen": "2026-12-21"
     },
     {
       "host": "talker.org",

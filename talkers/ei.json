@@ -28,8 +28,8 @@
         "web"
       ],
       "status": "up",
-      "lastChecked": "2026-12-21T04:00:23.337Z",
-      "lastUp": "2026-12-21T04:00:23.337Z",
+      "lastChecked": "2026-12-22T04:00:24.333Z",
+      "lastUp": "2026-12-22T04:00:24.333Z",
       "firstSeen": "2026-12-07"
     },
     {
@@ -38,9 +38,9 @@
       "protocols": [
         "tls"
       ],
-      "status": "unknown",
-      "lastChecked": null,
-      "lastUp": null,
+      "status": "up",
+      "lastChecked": "2026-12-22T04:00:24.333Z",
+      "lastUp": "2026-12-22T04:00:24.333Z",
       "firstSeen": "2026-12-21"
     },
     {

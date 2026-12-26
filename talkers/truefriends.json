@@ -16,15 +16,15 @@
       "host": "mr-chatterbox.allness.net",
       "port": 3000,
       "status": "up",
-      "lastChecked": "2026-12-25T04:00:09.071Z",
-      "lastUp": "2026-12-25T04:00:09.071Z",
+      "lastChecked": "2026-12-26T04:00:32.342Z",
+      "lastUp": "2026-12-26T04:00:32.342Z",
       "firstSeen": "2026-12-07"
     },
     {
       "host": "truefriends.org.uk",
       "port": 3000,
-      "status": "up",
-      "lastChecked": "2026-12-25T04:00:09.071Z",
+      "status": "unknown",
+      "lastChecked": null,
       "lastUp": "2026-12-25T04:00:09.071Z",
       "firstSeen": "2026-12-07"
     }

@@ -2869,6 +2869,7 @@
   "isl": {
     "hosts": [
       "island.ekto.org:8008",
+      "island.mx:8000",
       "island.subnigra.com:8000",
       "talkers.skl.com:8000"
     ],
